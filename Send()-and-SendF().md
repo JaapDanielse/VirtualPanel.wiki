@@ -1,1 +1,0 @@
-Send() or Sendf() functions.
