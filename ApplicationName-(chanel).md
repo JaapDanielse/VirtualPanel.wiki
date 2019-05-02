@@ -1,11 +1,11 @@
 **Set the Application name and color in the right top corner of the panel.**<br>
 To identify your application on the panel you can set it to show your application.
 
-### Event name:
+### Chanel name:
 
 _**<class style="color:Blue;">ApplicationName</class>**_
 
-### Data:
+### Chanel Data:
 
 |data|value|
 |:-------|:-----------------------|
