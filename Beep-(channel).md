@@ -17,7 +17,7 @@ _The Beep__'x' _channels are reserved to the [Main Panel](https://github.com/Jaa
 |int16_t| Sounds specified frequency during 400 ms. |
 |ulong32_t| Sounds specified frequency during specified time. |
 
-**Helperfunction:**<br>
+**Sound helperfunction:**<br>
 ulong32_t _Sound(int freq, int dur)<br>
 
 ### Example:
