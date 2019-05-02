@@ -6,6 +6,15 @@
   * [Button_'x' (ch)](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-(channel))
   * [Slider_'x' (ch)](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-(channel))
   * [MaxSlider_'x' (ch)](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-(channel))
+  * Reset
+  * DynamicDisplay
+  * UnixTime
+  * Led_'x'
+  * Display_'x'
+  * PanelInput_'x'
+  * PanelInputLabel_'x'
+  * MinPanelInput_'x'
+  * MaxPanelInput_'x'
 * [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
 * [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)
 * [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
