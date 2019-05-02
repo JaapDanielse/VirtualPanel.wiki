@@ -20,3 +20,4 @@ _**<class style="color:Blue;">ApplicationName</class>**_
 ### See also:
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())
+[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())
