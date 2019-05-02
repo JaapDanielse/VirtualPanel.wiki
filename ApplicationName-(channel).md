@@ -7,10 +7,10 @@ _**<class style="color:Blue;">ApplicationName</class>**_
 
 ### Channel data:
 
-|data|value|
-|:-------|:-----------------------|
-|string | application name text |
-| color | text color |
+|name |type|description|
+|:------|:-------|:-----------------------|
+|name |string, char[]| application name text |
+|color |color, char[]| text color |
 
 ### Examples:
 
