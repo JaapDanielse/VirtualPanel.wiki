@@ -28,12 +28,12 @@ The panel has 17 buttons with each their own channel (Button_1 - Button_17).
 `Panel.Send(Button_1, "$RED); `<br>
 <br>
 `PanelCallback(event, type) {  `<br>
-  `switch(event) { //`<br>
-    `case Button_1:`<br>
-      `Panel.Send(Display_1, "button 1 pressed");`<br>
-      `break;`<br>
-   `}`<br>
-`}`<br>
+`  switch (event) { //`<br>
+&nbsp;&nbsp;`case Button_1:`<br>
+&nbsp;&nbsp;&nbsp;`Panel.Send(Display_1, "button 1 pressed");`<br>
+&nbsp;&nbsp;&nbsp;`break;`<br>
+&nbsp;&nbsp;  `}`<br>
+&nbsp;`}`<br>
 
 ### See also:
 
