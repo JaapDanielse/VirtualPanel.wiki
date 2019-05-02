@@ -5,6 +5,7 @@ To identify your application on the panel you can set it to show your applicatio
 
 
 `Panel.Send(ApplicationName, "MyApplication");`
+`Panel.Sendf(ApplicationName, "MyApplication");`
 
 Parameters:
 
@@ -13,3 +14,4 @@ Parameters:
 |string | application name text |
 | color | text color |
 
+For the string values the F() macro can be used.
