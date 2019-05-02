@@ -12,9 +12,10 @@ _The Button_'x' channels are reserved to the [Main Panel](https://github.com/Jaa
 |Type|Description|
 |:---------|:-----------------------|
 |bool| Sets button visible. |
-|string| Changes button name text. |
-|number| Changes button name text. |
+|string| Sets visible and changes button name text. |
+|number| Sets visible and changes button name text. |
 |[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
+|[Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text size)| Changes text size. |
 
 **Receive** 
 
@@ -40,5 +41,5 @@ _The Button_'x' channels are reserved to the [Main Panel](https://github.com/Jaa
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
 [Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
-[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())
-[Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
+[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
+[Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
