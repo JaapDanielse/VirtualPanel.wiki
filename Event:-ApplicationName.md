@@ -12,9 +12,7 @@ Parameters:
 |string | application name text |
 | color | text color |
 
-Example:
+Examples:
 
 `Panel.Send(ApplicationName, "MyApplication");`<br>
-`Panel.Sendf(ApplicationName, F("MyApplication"));`*<br>
-
-For the string values the F() macro can be used in both Send() and Sendf().
+`Panel.Sendf(ApplicationName, "MyApplication");`*<br>
