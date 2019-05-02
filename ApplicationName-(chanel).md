@@ -5,7 +5,7 @@ To identify your application on the panel you can set it to show your applicatio
 
 _**<class style="color:Blue;">ApplicationName</class>**_
 
-### Chanel Data:
+### Chanel data:
 
 |data|value|
 |:-------|:-----------------------|
@@ -15,7 +15,7 @@ _**<class style="color:Blue;">ApplicationName</class>**_
 ### Examples:
 
 `Panel.Send(ApplicationName, "MyApplication");`<br>
-`Panel.Sendf(ApplicationName, "MyApplication");`<br>
+`Panel.Sendf(ApplicationName, "MyApplication");`
 
 ### See also:
 
