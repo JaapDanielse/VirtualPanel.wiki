@@ -1,7 +1,9 @@
 **Controls visibility, text and color of buttons on the main panel**<br>
 The panel has 17 buttons with each their own channel (Button_1 - Button_17).
+When clicked a button generates a (void) button channel event.
+Sliders overlay with buttons. A set of three buttons can be replaced by a Slider.
 
-
+Button_'x' channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
 
 ### Channel data:
 
@@ -21,14 +23,13 @@ The panel has 17 buttons with each their own channel (Button_1 - Button_17).
 |void| When button is clicked. |
 
 
-### Examples:
-
+### Example:
 
 `Panel.Send(Button_1, "on\noff"); `<br>
 `Panel.Send(Button_1, "$RED); `<br>
 <br>
 `PanelCallback(event, type) {  `<br>
-`  switch (event) { //`<br>
+&nbsp;`switch (event) { //`<br>
 &nbsp;&nbsp;`case Button_1:`<br>
 &nbsp;&nbsp;&nbsp;`Panel.Send(Display_1, "button 1 pressed");`<br>
 &nbsp;&nbsp;&nbsp;`break;`<br>
