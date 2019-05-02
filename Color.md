@@ -1,4 +1,17 @@
+**To set colors on Display, Button, Led, GraphButton, GraphText, ,GraphPen, GraphValue and GraphLabel a set of color codes is available.**
 
-|Color|Color name|
-|:-----|:----------|
-|blue| $BLUE|
+|Color name|
+|:----------|
+| $DELETE*|
+| $OFF**|
+| $BLACK|
+| $GRAY|
+| $PURPLE|
+| $PINK|
+| $BROWN|
+| $BLUE|
+| $GREEN|
+| $YELLOW|
+| $ORANGE|
+| $RED|
+| $WHITE|
