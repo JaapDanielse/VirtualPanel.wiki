@@ -9,8 +9,8 @@ _**<class style="color:Blue;">ApplicationName</class>**_
 
 |data |type|description|
 |:------|:-------|:-----------------------|
-|name |char[]| application name text |
-|color |char[]| text color |
+|name |string| application name text |
+|color |string| text color |
 
 ### Examples:
 
