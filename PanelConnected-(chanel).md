@@ -1,30 +1,28 @@
-**Set the Application name and color in the right top corner of the panel.**<br>
-To identify your application on the panel you can set it to show your application.
+**On connection the pannel generates a (void) PannelConnected event **<br>
+This allows the arduino to initialize the pannel.<br>
+
+_The MaxSlider__'x' _channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 ### Channel data:
-
-**Send**
-
-|Type|Description|
-|:---------|:-----------------------|
-|string| Changes application name text. |
-|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
 
 **Receive** 
 
 |Type|Description|
 |:---------|:-----------------------|
-|void| When label is clicked. |
+|void| When connected. |
 
 
-### Examples:
+### Example:
 
-`Panel.Send(ApplicationName, "MyApplication");`<br>
-`Panel.Send(ApplicationName, "$BLACK");`<br>
-`Panel.Sendf(ApplicationName, "MyApplication %d", version);`
+`PanelCallback(event, type) {  `<br>
+&nbsp;`switch (event) { //`<br>
+&nbsp;&nbsp;`case PanelConnected:`<br>
+&nbsp;&nbsp;&nbsp;`Panel.Sendf(Button_1, "on\noff");`<br>
+&nbsp;&nbsp;&nbsp;`break;`<br>
+&nbsp;&nbsp;  `}`<br>
+&nbsp;`}`<br>
+
 
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())
