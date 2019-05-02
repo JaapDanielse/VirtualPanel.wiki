@@ -5,9 +5,9 @@ To identify your application on the panel you can set it to show your applicatio
 
 _**<class style="color:Blue;">ApplicationName</class>**_
 
-### Parameters:
+### Data:
 
-|parameter|value|
+|data|value|
 |:-------|:-----------------------|
 |string | application name text |
 | color | text color |
