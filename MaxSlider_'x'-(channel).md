@@ -18,6 +18,7 @@ _The MaxSlider__'x' _channels are reserved to the [Main Panel](https://github.co
 ### Example:
 
 `Panel.Send(Slider_1, "on\noff"); `<br>
+`Panel.Send(MaxSlider_1, 255); `<br>
 <br>
 `PanelCallback(event, type) {  `<br>
 &nbsp;`switch (event) { //`<br>
