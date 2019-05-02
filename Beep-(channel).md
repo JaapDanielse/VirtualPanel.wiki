@@ -1,12 +1,11 @@
-**Controls visibility, text and color of sliders on the main panel**<br>
-The panel has 5 sliders with each their own channel (Slider_1 - Slider_5).
-When changed a slider generates a (int16_t) slider channel event carrying the value of the slider in the
-Panel.vpr_int Panel variable.<br>
-The maximum value of a channel can be set using the MaxSlider_'x' channels (MaxSlider_1 -MaxSlider_5)<br>
-The (initial) value of a slider can be set by sending an int16_t value to it's chanel.<br>
-Sliders overlay with buttons. A set of three buttons can be replaced by a Slider.
+**Souds a Beep of the specified frequnecy on the PC (if audio is enabled)**<br>
+Uses the standard windows beep function to create tone.<br>
+The channel can be activated by a void which generates a 500 Hz tone during 400 ms.<br>
+Activated with a int16_t the frequency is determined by it's value wher the duration is still 400 ms.<br>
+When activated with a long32_t value which packs both frequency and duration both can be controlled.<br>
+To make this accessible a _Sound(freq,dur) helper funtion is avaqilable.<br>
 
-_The Slider__'x' _channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+_The Beep__'x' _channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 ### Channel data:
 
@@ -14,28 +13,18 @@ _The Slider__'x' _channels are reserved to the [Main Panel](https://github.com/J
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets slider visible. |
-|string| Sets visible and changes slider label text. |
-|int16_t| Sets slider initial value. |
+|void| Sounds 500 Hz during 400 ms. |
+|int16_t| Sounds specified frequency during 400 ms. |
+|ulong32_t| Sounds specified frequency during specified time. |
 
-**Receive** 
-
-|Type|Description|
-|:---------|:-----------------------|
-|int16_t| When slider is moved. |
-
+**Helperfunction:**<br>
+ulong32_t _Sound(int freq, int dur)<br>
 
 ### Example:
 
-`Panel.Send(Slider_1, "on\noff"); `<br>
-<br>
-`PanelCallback(event, type) {  `<br>
-&nbsp;`switch (event) { //`<br>
-&nbsp;&nbsp;`case Slider_1:`<br>
-&nbsp;&nbsp;&nbsp;`Panel.Sendf(Display_1, "Slider 1 value: %d", Panel.vpr_int);`<br>
-&nbsp;&nbsp;&nbsp;`break;`<br>
-&nbsp;&nbsp;  `}`<br>
-&nbsp;`}`<br>
+`Panel.Send(Beep); `<br>
+`Panel.Send(Beep, 300); `<br>
+`Panel.Send(Beep, _Sound(300, 500)); `<br>
 
 ### See also:
 
