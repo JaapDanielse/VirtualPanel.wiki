@@ -15,4 +15,4 @@ Parameters:
 Examples:
 
 `Panel.Send(ApplicationName, "MyApplication");`<br>
-`Panel.Sendf(ApplicationName, "MyApplication");`*<br>
+`Panel.Sendf(ApplicationName, "MyApplication");`<br>
