@@ -22,7 +22,17 @@
 * Special strings
   * [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
   * [Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
+  * Draw Pen size
+  * Graph Type
 * Functions
   * [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())
   * [Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())
   * [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())
+  * _Sound()
+  * _Point()
+  * _Line()
+  * _VPoint()
+  * _VLine()
+  * Panel.Delay()
+  * F() Macro
+  
