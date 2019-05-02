@@ -1,2 +1,4 @@
 
-sadasda
+|Color|Color name|
+|:-----|:----------|
+|blue| $BLUE|
