@@ -5,10 +5,10 @@
   </tr>
   <tr>
     <td>$BLUE</td>
-    <td style="background-color:DodgerBlue">test</td> 
+    <td><p style="background-color:DodgerBlue;">test</p></td> 
   </tr>
   <tr>
     <td>$BLUE</td>
-    <td style="background-color:DodgerBlue">&nbsp;</td> 
+    <td style="background-color:DodgerBlue;">&nbsp;</td> 
   </tr>
 </table>
