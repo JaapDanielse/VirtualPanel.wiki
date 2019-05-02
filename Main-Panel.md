@@ -9,4 +9,6 @@ In the picture the names of all main panel related events.
 
 ### Main Panel Events:
 
-[ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-(event))
+[ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-(event))<br>
+[Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-(channel))<br>
+[Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-(channel))<br>
