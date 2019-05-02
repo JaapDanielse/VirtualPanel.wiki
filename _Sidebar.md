@@ -1,7 +1,6 @@
 * [Home](https://github.com/JaapDanielse/VirtualPanel/wiki)<br>
  * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
   * [ApplicationName (channel)](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-(channel))
-
  * [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
  * [Info Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
 <br>
