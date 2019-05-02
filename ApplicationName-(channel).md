@@ -7,7 +7,7 @@ _**<class style="color:Blue;">ApplicationName</class>**_
 
 ### Channel data:
 
-|name |type|description|
+|data |type|description|
 |:------|:-------|:-----------------------|
 |name |string, char[]| application name text |
 |color |color string, char[]| text color |
