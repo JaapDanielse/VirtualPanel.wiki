@@ -15,7 +15,7 @@ _The Button_'x' channels are reserved to the [Main Panel](https://github.com/Jaa
 |string| Sets visible and changes button name text. |
 |number| Sets visible and changes button name text. |
 |[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
-|[Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text size)| Changes text size. |
+|[Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-size)| Changes text size. |
 
 **Receive** 
 
