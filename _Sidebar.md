@@ -16,9 +16,31 @@
   * MinPanelInput_'x'
   * MaxPanelInput_'x'
 * [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
+  * Graph
+  * GraphGrid
+  * GraphPen
+  * GraphDrawLine
+  * GraphDrawPixel
+  * GraphText
+  * GraphValue_'x'
+  * GraphValueCount_'x'
+  * GraphCaption_'x'
+  * Graph_Label_'x'
+  * GraphButton_'x'
+  * GraphClick / -RightClick / DoubleClick
 * [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)
 * [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
+  * Monitor
+  * MonitorField_'x'
+  * MonitorLogPanel
+  * MonitorInput_'x'
+  * MonitorInputLabel_'x'
+  * MinMonitorInput_'x'
+  * MaxMonitorInput_'x'
 * [Info-Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
+  * Info
+  * InfoTitle
+  * InfoText
 * Special strings
   * [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
   * [Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
