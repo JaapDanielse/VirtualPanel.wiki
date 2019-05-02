@@ -1,12 +1,10 @@
-**Controls visibility, text and color of sliders on the main panel**<br>
+**Sets maximum value of sliders on the main panel**<br>
 The panel has 5 sliders with each their own channel (Slider_1 - Slider_5).
-When changed a slider generates a (int16_t) slider channel event carrying the value of the slider in the
-Panel.vpr_int Panel variable.<br>
-The maximum value of a channel can be set using the MaxSlider_'x' channels (MaxSlider_1 -MaxSlider_5)<br>
-The (initial) value of a slider can be set by sending an int16_t value to it's chanel.<br>
-Sliders overlay with buttons. A set of three buttons can be replaced by a Slider.
+The maximum value of these sliders can be set using the MaxSlider_'x' channels (MaxSlider_1 -MaxSlider_5)<br>
+The slider output is always between 0 and the set maximum.<br>
+When the Slider maximum is set it's value is reset to 0. And its large change to 1/10th of the maximum value.<br>
 
-_The Slider__'x' _channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+_The MaxSlider__'x' _channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 ### Channel data:
 
@@ -14,15 +12,7 @@ _The Slider__'x' _channels are reserved to the [Main Panel](https://github.com/J
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets slider visible. |
-|string| Sets visible and changes slider label text. |
-|int16_t| Sets slider initial value. |
-
-**Receive** 
-
-|Type|Description|
-|:---------|:-----------------------|
-|int16_t| When slider is moved. |
+|int16_t| Sets slider maximum value. |
 
 
 ### Example:
