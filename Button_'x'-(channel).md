@@ -1,0 +1,42 @@
+**Controls visibility, text and color of buttons on the main panel**<br>
+The panel has 17 buttons with each their own channel (Button_1 - Button_17).
+
+
+
+### Channel data:
+
+**Send**
+
+|Type|Description|
+|:---------|:-----------------------|
+|bool| Sets button visible. |
+|string| Changes button name text. |
+|number| Changes button name text. |
+|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
+
+**Receive** 
+
+|Type|Description|
+|:---------|:-----------------------|
+|void| When button is clicked. |
+
+
+### Examples:
+
+
+`Panel.Send(Button_1, "on\noff"); `<br>
+`Panel.Send(Button_1, "$RED); `<br>
+<br>
+`PanelCallback(event, type) {  `<br>
+  `switch(event) { //`<br>
+    `case Button_1:`<br>
+      `Panel.Send(Display_1, "button 1 pressed");`<br>
+      `break;`<br>
+   `}`<br>
+`}`<br>
+
+### See also:
+
+[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
+[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
+[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())
