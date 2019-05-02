@@ -16,7 +16,7 @@ _**<class style="color:Blue;">ApplicationName</class>**_
 
 `Panel.Send(ApplicationName, "MyApplication");`<br>
 `Panel.Send(ApplicationName, "$BLACK");`<br>
-`Panel.Sendf(ApplicationName, "MyApplication");`
+`Panel.Sendf(ApplicationName, "MyApplication %d", version);`
 
 ### See also:
 
