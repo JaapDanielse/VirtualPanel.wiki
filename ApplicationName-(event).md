@@ -3,7 +3,7 @@ To identify your application on the panel you can set it to show your applicatio
 
 ### Event name:
 
-# _**ApplicationName**_
+_**<class style="color:Blue;">ApplicationName</class>**_
 
 ### Parameters:
 
@@ -16,3 +16,7 @@ To identify your application on the panel you can set it to show your applicatio
 
 `Panel.Send(ApplicationName, "MyApplication");`<br>
 `Panel.Sendf(ApplicationName, "MyApplication");`<br>
+
+### See also:
+
+[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())
