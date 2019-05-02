@@ -1,25 +1,20 @@
 **Set the Application name and color in the right top corner of the panel.**<br>
 To identify your application on the panel you can set it to show your application.
 
-
-### Channel name:
-
-_**<class style="color:Blue;">ApplicationName</class>**_
-
 ### Channel data:
 
 **Send**
 
-|type|description|
+|Type|Description|
 |:---------|:-----------------------|
-|string| application name text |
-|[color string](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| text color |
+|string| Changes application name text. |
+|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
 
-**Receive**
+**Receive** 
 
-|type|description|
+|Type|Description|
 |:---------|:-----------------------|
-|void| label clicked |
+|void| When label is clicked. |
 
 
 ### Examples:
