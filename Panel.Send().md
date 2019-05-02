@@ -1,1 +1,1 @@
-# Panel.Send() 
+Sending data to the panel
