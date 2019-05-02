@@ -3,7 +3,7 @@ The panel has 17 buttons with each their own channel (Button_1 - Button_17).
 When clicked a button generates a (void) button channel event.
 Sliders overlay with buttons. A set of three buttons can be replaced by a Slider.
 
-Button_'x' channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
+_The Button_'x' channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 ### Channel data:
 
@@ -41,3 +41,4 @@ Button_'x' channels are reserved to the [Main Panel](https://github.com/JaapDani
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
 [Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())
+[Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
