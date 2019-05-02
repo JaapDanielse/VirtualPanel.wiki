@@ -15,6 +15,7 @@ _**<class style="color:Blue;">ApplicationName</class>**_
 ### Examples:
 
 `Panel.Send(ApplicationName, "MyApplication");`<br>
+`Panel.Send(ApplicationName, "$BLACK");`<br>
 `Panel.Sendf(ApplicationName, "MyApplication");`
 
 ### See also:
