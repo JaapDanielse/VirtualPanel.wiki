@@ -2,9 +2,8 @@
 
 To identify your application on the panel you can set it to show your application.
 
-
-
 `Panel.Send(ApplicationName, "MyApplication");`
+
 `Panel.Sendf(ApplicationName, "MyApplication");`
 
 Parameters:
