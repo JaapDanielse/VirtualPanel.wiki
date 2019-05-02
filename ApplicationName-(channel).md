@@ -8,9 +8,9 @@ _**<class style="color:Blue;">ApplicationName</class>**_
 ### Channel data:
 
 |type|description|
-|:------|:-------|:-----------------------|
+|:---------|:-----------------------|
 |string| application name text |
-|color string| text color |
+|[color string](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| text color |
 
 ### Examples:
 
