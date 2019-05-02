@@ -1,11 +1,11 @@
 * [Home](https://github.com/JaapDanielse/VirtualPanel/wiki)<br>
 * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
-  * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-(chanel))
-  * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-(channel))
+  * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected)
+  * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName)
   * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-(channel))
-  * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-(channel))
-  * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-(channel))
-  * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-(channel))
+  * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x')
+  * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x')
+  * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x')
   * Reset
   * DynamicDisplay
   * UnixTime
