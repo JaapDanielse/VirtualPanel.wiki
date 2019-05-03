@@ -28,9 +28,9 @@ PanelCallback(event, type) {
     case UnixTime: 
       setTime(Panel.vpr_ulong); // setTime is a TimeLib function 
       break; 
-    } 
   } 
-
+} 
+````
 
 ### See also:
 
