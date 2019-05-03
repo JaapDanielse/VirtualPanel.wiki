@@ -16,7 +16,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 ### Example:
 
-`Panel.Send(Led_1, "$RED); `<br>
+`Panel.Send(Led_1, "$RED"); `<br>
 
 ### See also:
 
