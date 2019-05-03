@@ -9,7 +9,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 **Send**
 
-||Type|Description|
+|Type|Description|
 |:---------|:-----------------------|
 |void| Request Time. |
 
