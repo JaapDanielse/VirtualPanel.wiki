@@ -9,17 +9,21 @@ The panel allows to select controls from an existing set of displays, LED’s, b
 A button click or Scroll-bar change causes an event in the Arduino code.<br>
 This way  you can set up control and output with a minimum of easy understandable extra code.<br>
 <br>
-The main Panel features 4 displays,  13 led’s, 17 buttons and 5 sliders. However, you need to trade in 3 buttons for each slider.<br>
-This is, of course, a choice which might not create the most elegant UI, but it is simple and fast to implement. 
-And it is, in many cases, a better solution than the Serial Monitor.<br>
-<br>
-Next to the main panel there are some auxiliary panels:
+The VirtualPanel application features 5 panels with different functions: 
+
+* Main Panel - Basic set of Buttons, Displays, Led's and Sliders.<br>This panel is always visible.
 * Monitor Panel - Additional display space (for instance for debugging)<br> and a scroll box for logging.
 * Graph Panel - Graph and draw functionality.
 * Info Panel - Informational text on your experiment.
 * Message Log Panel - Messages log of communication between Arduino and VirtualPanel.
 
-The panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
+The Main Panel and Graph Panel feature a predefined set of controls that can be selected from the Arduino.<br>
+The Monitor- and Info Panel have a defined appearance where the the Arduino controlles the content.<br>
+The Message Log Panel simply log all messages.<br>
+This setup is, of course, a choice which might not create the most elegant UI, but it is simple and fast to implement. 
+And it is, in many cases, a better solution than the Serial Monitor.<br>
+<br>
+On start the panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
 
 ### Programming
 
