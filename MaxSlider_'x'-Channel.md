@@ -34,4 +34,4 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 [Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
 [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
-[Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x')<br>
+[Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)<br>
