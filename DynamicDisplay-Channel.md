@@ -1,6 +1,8 @@
-**The Reset channel**<br>
-sadadad<br>
-
+** Setup (send) and request (receive) a display updates for dynamic values (sensor input, process status) from the panel **<br>
+The DynamicDisplay event requests updates at a configurable regular interval<br>
+Where updating from a process or sensor retrieval can be so fast that the comunication gets congested 
+DynamicDisplay requests an update at a suitable pace.<br>
+<br>
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
@@ -10,15 +12,16 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|void| Sounds 500 Hz during 400 ms. |
-|int16_t| Sounds specified frequency during 400 ms. |
+|bool| Switches DynamicDisplay event generation on or off. |
+|int16_t| Sets the event interval in ms.* |
 |ulong32_t| Sounds specified frequency during specified time. |
+* Default 100 ms.
 
-The Frequency of the beep ranges from 37 to 32767 hertz.<br>
-The Duration is measurend in milliseconds.<br>
+**Receive**
 
-**Sound helperfunction:**<br>
-ulong32_t _Sound(int freq, int dur)<br>
+|Type|Description|
+|:---------|:-----------------------|
+|void| Request for display update. |
 
 ### Example:
 
