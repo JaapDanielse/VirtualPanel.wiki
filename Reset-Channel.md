@@ -12,7 +12,9 @@ Resets the Main Panel, the Graph Panel and the Monitor Panel.
 
 ### Example:
 
-`Panel.Send(Reset); `<br>
+```C
+Panel.Send(Reset);
+```
 
 ### See also:
 
