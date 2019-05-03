@@ -1,4 +1,4 @@
-# VirtualPanel
+## VirtualPanel
 Virtual Panel is a combination of a small windows application  and a Arduino library.<br>
 This combination makes it easy to setup control over experiments and display results on the Panel by only writing Arduino code.<br>
 <br>
@@ -21,7 +21,7 @@ Next to the main panel there are some auxiliary panels:
 
 The panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
 
-## Programming
+### Programming
 
 The main idea of VirtualPanel is to keep things as simple as possible but at the same time create many possibilities. 
 As an illustration the code needed to set a basic program using the panel as controler.<br>
@@ -66,9 +66,13 @@ Ok, it is no more than a button controlling a led and a display-line.
 It is also real small in terms of code lines (40).
 You can find this program in the Examples directory of the Arduino VirtualPanel Library together 
 with a whole list of other examples and showcases.<br>
-The last includes a set functional instruments such as a Oscilloscope and a Logic analyser based on VirtualPanel running on the AVR processor architecture. This is used in (amoungst others) the UNO, NANO and MEGA 2560<br>
+The last includes a set functional instruments such as a Frequency counter, an Oscilloscope and a Logic Analyzer.
 The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266 and ESP32.
 
+### Considerations
+There are many pro's and con's regarding the way I set up VirtualPanel. I have had many discussions on this topic.
+I can understand different viewpoints and I took these to heart as much as posible. In some cases however choices needed to be made. I created a page to explain the why of those choices:<br> 
+[Considerations](https://github.com/JaapDanielse/VirtualPanel/wiki/Considerations)<br>
 
 ### See also:
 
