@@ -10,7 +10,6 @@
   * [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
   * [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
   * [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
-  * Display_'x'
   * [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
   * PanelInput_'x'
   * [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)
