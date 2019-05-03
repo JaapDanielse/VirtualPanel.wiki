@@ -12,7 +12,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets Led's visibility. |
+|bool| Sets Led visibility. |
 |[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes Led color. |
 
 ### Example:
