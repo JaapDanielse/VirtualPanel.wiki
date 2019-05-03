@@ -15,8 +15,9 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes Led color. |
 
 ### Example:
-
-`Panel.Send(Led_1, "$RED");`<br>
+```C
+Panel.Send(Led_1, "$RED");
+```
 
 ### See also:
 
