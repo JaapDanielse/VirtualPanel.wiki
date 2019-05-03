@@ -11,13 +11,13 @@ This way  you can set up control and output with a minimum of easy understandabl
 <br>
 The main Panel features 4 displays,  13 led’s, 17 buttons and 5 sliders. However, you need to trade in 3 buttons for each slider.<br>
 This is, of course, a choice which might not create the most elegant UI, but it is simple and fast to implement. 
-And it is, in many cases, a better sulution than the monitor panel.<br>
+And it is, in many cases, a better solution than the Serial Monitor.<br>
 <br>
 Next to the main panel there are some auxiliary panels:
-* A Monitor panel for additional display space (for instance for debugging)<br> and a scroll box for logging.
-* A Graph panel supporting graph and draw functionality.
-* A Info panel to add information text on your experiment.
-* And the message log panel where all messages between Arduino and Panel listed.
+* Monitor Panel - Additional display space (for instance for debugging)<br> and a scroll box for logging.
+* Graph Panel - Graph and draw functionality.
+* Info Panel - Informational text on your experiment.
+* Message Log Panel - Messages log of communication between Arduino and VirtualPanel.
 
 The panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
 
@@ -68,11 +68,6 @@ You can find this program in the Examples directory of the Arduino VirtualPanel 
 with a whole list of other examples and showcases.<br>
 The last includes a set functional instruments such as a Frequency counter, an Oscilloscope and a Logic Analyzer.
 The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266 and ESP32.
-
-### Considerations
-There are many pro's and con's regarding the way I set up VirtualPanel. I have had many discussions on this topic.
-I can understand different viewpoints and I took these to heart as much as posible. In some cases however choices needed to be made. I created a page to explain the why of those choices:<br> 
-[Considerations](https://github.com/JaapDanielse/VirtualPanel/wiki/Considerations)<br>
 
 ### See also:
 
