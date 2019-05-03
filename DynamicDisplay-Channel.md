@@ -33,8 +33,8 @@ PanelCallback(event, type) {
     case DynamicDisplay:
       Panel.Sendf(Display_1, "Sensor value: %d", SensorValue);
       break;
-    }
- }
+  }
+}
 ```
 
 ### See also:
