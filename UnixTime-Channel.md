@@ -1,6 +1,7 @@
-**The Reset channel**<br>
-sadadad<br>
-
+**UnixTime request and receives a Unix time code**<br>
+When using "real time" in an application this channel provides the means to retrieve the current time from the panel.<br>
+This results in a uint32_t (long) event on the same channel which contains the local unix time code from the PC where the panel is running.<br>
+The uint32_t is compatible with the standard Arduino TimeLib library<br>
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
@@ -8,23 +9,27 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 **Send**
 
+||Type|Description|
+|:---------|:-----------------------|
+|void| Request Time. |
+
+**Receive** 
+
 |Type|Description|
 |:---------|:-----------------------|
-|void| Sounds 500 Hz during 400 ms. |
-|int16_t| Sounds specified frequency during 400 ms. |
-|ulong32_t| Sounds specified frequency during specified time. |
-
-The Frequency of the beep ranges from 37 to 32767 hertz.<br>
-The Duration is measurend in milliseconds.<br>
-
-**Sound helperfunction:**<br>
-ulong32_t _Sound(int freq, int dur)<br>
-
+|uint32_t| (local) Unix time code. |
 ### Example:
 
-`Panel.Send(Beep); `<br>
-`Panel.Send(Beep, 300); `<br>
-`Panel.Send(Beep, _Sound(300, 500)); `<br>
+`Panel.Send(UnixTime); `<br>
+<br>
+`PanelCallback(event, type) {  `<br>
+&nbsp;`switch (event) { //`<br>
+&nbsp;&nbsp;`case UnixTime:`<br>
+&nbsp;&nbsp;&nbsp;`setTime(Panel.vpr_ulong); // setTime is a TimeLib function`<br>
+&nbsp;&nbsp;&nbsp;`break;`<br>
+&nbsp;&nbsp;  `}`<br>
+&nbsp;`}`<br>
+
 
 ### See also:
 
