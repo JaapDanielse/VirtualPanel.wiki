@@ -25,9 +25,11 @@ ulong32_t _Sound(int freq, int dur)<br>
 
 ### Example:
 
-`Panel.Send(Beep); `<br>
-`Panel.Send(Beep, 300); `<br>
-`Panel.Send(Beep, _Sound(300, 500)); `<br>
+```C
+Panel.Send(Beep);
+Panel.Send(Beep, 300);
+Panel.Send(Beep, _Sound(300, 500));
+```
 
 ### See also:
 
