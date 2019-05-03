@@ -25,15 +25,18 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 ### Example:
 
-`Panel.Send(DynamicDisplay, 100); `<br>
-<br>
-`PanelCallback(event, type) {  `<br>
-&nbsp;`switch (event) { //`<br>
-&nbsp;&nbsp;`case DynamicDisplay:`<br>
-&nbsp;&nbsp;&nbsp;`Panel.Sendf(Display_1, "Sensor value: %d", SensorValue);`<br>
-&nbsp;&nbsp;&nbsp;`break;`<br>
-&nbsp;&nbsp;  `}`<br>
-&nbsp;`}`<br>
+```C
+Panel.Send(DynamicDisplay, 100);
+
+PanelCallback(event, type) {
+  switch (event) {
+    case DynamicDisplay:
+      Panel.Sendf(Display_1, "Sensor value: %d", SensorValue);
+      break;
+    }
+ }
+```
+
 ### See also:
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
