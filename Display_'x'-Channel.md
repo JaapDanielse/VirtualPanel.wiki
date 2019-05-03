@@ -32,7 +32,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ```C
 Panel.Send(Display_1, "$BLACK"); 
 Panel.Send(Display_1, "$SMALL"); 
-Panel.Sendf(Display_1, F("Sensor value: %d"), SensorValue ); 
+Panel.Sendf(Display_1, F("Sensor value: %d//%d"), SensorValue, ValueCount ); 
 
 Panel.Send(Display_1, "Double click me!"); 
 
@@ -45,7 +45,7 @@ PanelCallback(event, type) {
 } 
 ```
 
-As shown for Display_1 the Sendf() function is particularly usefull for displaying (mutiple) values and text.<br>
+As shown for Display_1 the Sendf() function is particularly usefull for displaying (mutiple) values and text.
 The F() macro helps reserving variable memory.<br> 
 
 
