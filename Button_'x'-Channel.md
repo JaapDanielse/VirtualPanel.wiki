@@ -35,8 +35,8 @@ PanelCallback(event, type) {
     case Button_1:
       Panel.Send(Display_1, "button 1 pressed");
       break;
-    }
   }
+}
 ```
 ### See also:
 
