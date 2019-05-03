@@ -12,6 +12,7 @@ Next to the main panel there are some auxiliary panels:
 * A Graph panel supporting graph and draw functionality.
 * A Info panel to add information text on your experiment.
 * And the message log panel where all messages between Arduino and Panel listed.
+
 The panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
 
 ### See also:
