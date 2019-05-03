@@ -12,7 +12,7 @@ This way  you can set up control and output with a minimum of easy understandabl
 The main Panel features 4 displays,  13 led’s, 17 buttons and 5 sliders. However, you need to trade in 3 buttons for each slider.<br>
 <br>
 Next to the main panel there are some auxiliary panels:
-* A Monitor panel for additional display space for instance for debugging and a scroll box for logging.
+* A Monitor panel for additional display space (for instance for debugging) and a scroll box for logging.
 * A Graph panel supporting graph and draw functionality.
 * A Info panel to add information text on your experiment.
 * And the message log panel where all messages between Arduino and Panel listed.
@@ -21,4 +21,8 @@ The panel automatically looks for a Virtual Panel enabled Arduino board and conn
 
 ### See also:
 
-[Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
+* [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
+* [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
+* [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
+* [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)
+* [Info-Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
