@@ -7,7 +7,6 @@
   * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)
   * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-Channel)
   * [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset-Channel)
-  * DynamicDisplay
   * [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
   * UnixTime
   * [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
