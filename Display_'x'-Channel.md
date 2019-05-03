@@ -26,16 +26,18 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 ### Example:
 
-`Panel.Send(Button_1, "on\noff"); `<br>
-`Panel.Send(Button_1, "$RED); `<br>
-<br>
-`PanelCallback(event, type) {  `<br>
-&nbsp;`switch (event) { //`<br>
-&nbsp;&nbsp;`case Button_1:`<br>
-&nbsp;&nbsp;&nbsp;`Panel.Send(Display_1, "button 1 pressed");`<br>
-&nbsp;&nbsp;&nbsp;`break;`<br>
-&nbsp;&nbsp;  `}`<br>
-&nbsp;`}`<br>
+```C
+Panel.Send(Button_1, "on\noff"); 
+Panel.Send(Button_1, "$RED); 
+
+PanelCallback(event, type) { 
+  switch (event) { 
+    case Button_1: 
+      Panel.Send(Display_1, "button 1 pressed"); 
+      break; 
+  } 
+} 
+```
 
 ### See also:
 
