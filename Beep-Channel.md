@@ -5,7 +5,7 @@ Activated with a int16_t the frequency is determined by it's value wher the dura
 When activated with a long32_t value which packs both frequency and duration both can be controlled.<br>
 To make this accessible a _Sound(freq,dur) helper funtion is avaqilable.<br>
 
-_The Beep__'x' _channel is reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+_Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 ### Channel data:
 
