@@ -1,5 +1,5 @@
 **Set the label of PanelInputs on the main panel**<br>
-The panel has 2 Inputs each with their own channel (Input_1 - Input_2).<br>
+The panel has 2 Inputs each with their own channel (PanelInput_1 - PanelInput_2).<br>
 With PanelInputLabel_1 and PanelInputLabel_2 the labels for these inputs can be set.
 
 ![](https://user-images.githubusercontent.com/21175753/57162018-5313e400-6ded-11e9-82d9-61e0c334519f.png)
