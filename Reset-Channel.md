@@ -1,5 +1,5 @@
-** **<br>
-<br>
+**The Reset channel**<br>
+sadadad<br>
 
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
