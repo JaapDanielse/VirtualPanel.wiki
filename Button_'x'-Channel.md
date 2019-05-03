@@ -28,7 +28,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 ```C
 Panel.Send(Button_1, "on\noff"); 
-Panel.Send(Button_1, "$RED); 
+Panel.Send(Button_1, "$RED"); 
 
 PanelCallback(event, type) { 
   switch (event) { 
