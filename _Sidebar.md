@@ -63,4 +63,6 @@
   * _VLine()
   * Panel.Delay()
   * F() Macro
+  * [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
+
   
