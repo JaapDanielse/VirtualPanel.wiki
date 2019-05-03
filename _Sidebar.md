@@ -1,29 +1,29 @@
 * [Home](https://github.com/JaapDanielse/VirtualPanel/wiki)<br>
 * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
-  * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected)
-  * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName)
-  * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep)
-  * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x')
-  * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x')
-  * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x')
+  * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)
+  * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
+  * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
+  * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
+  * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)
+  * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-Channel)
   * Reset
-  * [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset)
+  * [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset-Channel)
   * DynamicDisplay
-  * [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay)
+  * [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
   * UnixTime
-  * [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime)
+  * [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
   * Led_'x'
-  * [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x')
+  * [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
   * Display_'x'
-  * [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x')
+  * [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
   * PanelInput_'x'
-  * [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x')
+  * [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)
   * PanelInputLabel_'x'
-  * [PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x')
+  * [PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel)
   * MinPanelInput_'x'
-  * [MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x')
+  * [MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel)
   * MaxPanelInput_'x'
-  * [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x')
+  * [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)
 * [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
   * [](https://github.com/JaapDanielse/VirtualPanel/wiki/)
   * Graph
