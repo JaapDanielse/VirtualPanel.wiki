@@ -20,15 +20,16 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |uint32_t| (local) Unix time code. |
 ### Example:
 
-`Panel.Send(UnixTime); `<br>
-<br>
-`PanelCallback(event, type) {  `<br>
-&nbsp;`switch (event) { //`<br>
-&nbsp;&nbsp;`case UnixTime:`<br>
-&nbsp;&nbsp;&nbsp;`setTime(Panel.vpr_ulong); // setTime is a TimeLib function`<br>
-&nbsp;&nbsp;&nbsp;`break;`<br>
-&nbsp;&nbsp;  `}`<br>
-&nbsp;`}`<br>
+```C
+Panel.Send(UnixTime); 
+
+PanelCallback(event, type) {  
+  switch (event) {  
+    case UnixTime: 
+      setTime(Panel.vpr_ulong); // setTime is a TimeLib function 
+      break; 
+    } 
+  } 
 
 
 ### See also:
