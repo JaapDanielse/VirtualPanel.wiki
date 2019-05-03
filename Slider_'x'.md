@@ -6,7 +6,7 @@ The maximum value of a channel can be set using the MaxSlider_'x' channels (MaxS
 The (initial) value of a slider can be set by sending an int16_t value to it's chanel.<br>
 Sliders overlay with buttons. A set of three buttons can be replaced by a Slider.
 
-_The Slider__'x' _channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+_Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 ### Channel data:
 
