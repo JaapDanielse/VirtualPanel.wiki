@@ -1,6 +1,8 @@
 **Set the Application name and color in the right top corner of the panel.**<br>
 To identify your application on the panel you can set it to show your application.
 
+_Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+
 ### Channel data:
 
 **Send**
