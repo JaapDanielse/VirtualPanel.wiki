@@ -2,7 +2,7 @@
 * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
   * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected)
   * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName)
-  * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-(channel))
+  * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep)
   * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x')
   * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x')
   * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x')
