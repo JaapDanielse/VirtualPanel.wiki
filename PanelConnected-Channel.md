@@ -14,14 +14,15 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 ### Example:
 
-`PanelCallback(event, type) {  `<br>
-&nbsp;`switch (event) { //`<br>
-&nbsp;&nbsp;`case PanelConnected:`<br>
-&nbsp;&nbsp;&nbsp;`Panel.Sendf(Button_1, "on\noff");`<br>
-&nbsp;&nbsp;&nbsp;`break;`<br>
-&nbsp;&nbsp;  `}`<br>
-&nbsp;`}`<br>
-
+```C
+PanelCallback(event, type) { 
+  switch (event) {
+    case PanelConnected:
+      Panel.Sendf(Button_1, "on\noff");
+      break;
+  }
+}
+```
 
 ### See also:
 
