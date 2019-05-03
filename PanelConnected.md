@@ -1,7 +1,7 @@
 **On connection the pannel generates a (void) PannelConnected event **<br>
 This allows the arduino to initialize the panel.<br>
 
-_The MaxSlider channel is reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+_The PanelConnected channel is reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 ### Channel data:
 
