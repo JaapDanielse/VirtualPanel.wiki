@@ -23,7 +23,7 @@ The panel automatically looks for a Virtual Panel enabled Arduino board and conn
 
 ## Programming
 
-The main idea of VirtualPanel is to keep things as simple as possible but at the same time create many possibilities.<br>
+The main idea of VirtualPanel is to keep things as simple as possible but at the same time create many possibilities. 
 As an illustration the code needed to set a basic program using the panel as controler.<br>
 
 ```C
@@ -44,7 +44,7 @@ void loop() {
   delay(250);
 }
 
-void PanelCallback(int event, int type) 
+void PanelCallback(int event, int type) // Panel callback routine
 { 
   switch (event) {
 
@@ -64,6 +64,9 @@ void PanelCallback(int event, int type)
   }
 }
 ```
+
+Just 40 lines of code including blank lines.
+
 
 ### See also:
 
