@@ -20,10 +20,11 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 
 ### Examples:
-
-`Panel.Send(ApplicationName, "MyApplication");`<br>
-`Panel.Send(ApplicationName, "$BLACK");`<br>
-`Panel.Sendf(ApplicationName, "MyApplication %d", version);`
+```C
+Panel.Send(ApplicationName, "MyApplication");
+Panel.Send(ApplicationName, "$BLACK");
+Panel.Sendf(ApplicationName, "MyApplication %d", version);
+```
 
 ### See also:
 
