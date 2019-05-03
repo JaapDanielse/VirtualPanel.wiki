@@ -1,4 +1,5 @@
-**Controls visibility, text and color of buttons on the main panel**<br>
+**Controls visibility, of PanelInputs on the main panel**<br>
+The panel has 2 Inputs each with 
 The panel has 17 buttons with each their own channel (Button_1 - Button_17).
 When clicked a button generates a (void) button channel event.
 Sliders overlay with buttons. A set of three buttons can be replaced by a Slider.
