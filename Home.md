@@ -33,31 +33,33 @@ bool    Power = false;
 int16_t Value = 0;
 
 void setup() {
-  Panel.Init(); // 
+  Panel.Init(); // Initialize the panel communifcations
 }
 
 void loop() {
-  Panel.Receive(); // handle panel events form the panel (must be in the loop)
-  if (Power) Value = random(1,100); else Value = 0; // my own proces
-  Panel.Send(Display_1,Value); 
+  Panel.Receive(); // Handle incoming panel data (must be in the loop)
+
+  if (Power) Value = random(1,100); else Value = 0; // My (dummy) proces
+  Panel.Send(Display_1,Value); // Send to the panel
   delay(250);
 }
 
 void PanelCallback(int event, int type) 
 { 
   switch (event) {
-    case PanelConnected:
-      Panel.Send(ApplicationName,"Minimal");
-      Panel.Send(Led_1,"$OFF");
-      Panel.Send(Button_3,"on/off");
+
+    case PanelConnected: // Event received when connected to the panel
+      Panel.Send(ApplicationName,"Minimal"); // Set the application name
+      Panel.Send(Led_1,"$OFF"); // Led 1 off
+      Panel.Send(Button_3,"on/off"); // Button 3 visible, text "on\noff"
     break;
 
-    case Button_3:
-      Power = !Power;
+    case Button_3: // Event received when button 3 is clicked
+      Power = !Power; // Toggle power status
       if (Power)
-        Panel.Send(Led_1,"$RED");
+        Panel.Send(Led_1,"$RED"); // Set led 1 to "Red" when Power
       else
-        Panel.Send(Led_1,"$OFF");
+        Panel.Send(Led_1,"$OFF"); // Set led 1 to "Off" (Black) when not Power
     break;
   }
 }
