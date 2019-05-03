@@ -26,8 +26,8 @@ PanelCallback(event, type) {
     case Slider_1: 
       Panel.Sendf(Display_1, "Slider 1 value: %d", Panel.vpr_int); 
       break; 
-    } 
   } 
+} 
 ```
 
 ### See also:
