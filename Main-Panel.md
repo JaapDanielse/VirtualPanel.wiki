@@ -7,7 +7,7 @@ Groups of three buttons can be traded for one of five sliders (4 vertical and 1 
 
 In the image the names of all Main Panel controls and related channel names.
 
-### Main Panel Events:
+### Main Panel Channels:
 
   * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)
   * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
