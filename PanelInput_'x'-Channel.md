@@ -1,5 +1,5 @@
 **Controls visibility, of PanelInputs on the main panel**<br>
-The panel has 2 Inputs each with their own channel (Input_1 - Input_2).<br>
+The panel has 2 Inputs each with their own channel (PanelInput_1 - PanelInput_2).<br>
 These allow input of numbers or text. Using additional channels the input label, minimum - and maximum values or string lenght can be set.<br>
 The inputs each overlap two Main Panel Displays: <br>
 Input_1:  Display_1 and Display_3<br> 
