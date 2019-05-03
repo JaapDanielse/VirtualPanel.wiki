@@ -2,10 +2,15 @@
 The panel has 2 Inputs each with their own channel (Input_1 - Input_2).<br>
 These allow input of numbers or text. Using additional channels the input label, minimum - and maximum values or string lenght can be set.<br>
 The inputs each overlap two Main Panel Displays: <br>
-Input_1:  Display_1 and _3<br> 
-Input_2:  Display_2 and _4<br>
+Input_1:  Display_1 and Display_3<br> 
+Input_2:  Display_2 and Display_4<br>
 
 ![](https://user-images.githubusercontent.com/21175753/57162018-5313e400-6ded-11e9-82d9-61e0c334519f.png)
+
+An input can be activated as volatile (it disappears when a value is submitted or cancelled) or 
+it can be activated as non-volatile it remains visible all the time.<br>
+The input maintains the type sent to it and checks if the value is valid for its type.<br>
+When a value is invallid the value it is displayed in red.<br>
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
@@ -15,34 +20,45 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets button visible. |
-|string| Sets visible and changes button name text. |
-|number| Sets visible and changes button name text. |
-|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
-|[Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-size)| Changes text size. |
+|bool| Sets button non-volatile (true) or volatile (false*). |
+|number**| Sets input initial value. |
+|string| Sets input initial text. |
+<br>
+* Default
+* The sent type is maintained when submitted 
 
 **Receive** 
 
 |Type|Description|
 |:---------|:-----------------------|
-|void| When button is clicked. |
-
+|void| When input is cancelled. |
+|number*| When Input is submitted. |
+|string*| When Input is submitted. |
+* Same as input
 
 ### Example:
 
-`Panel.Send(Button_1, "on\noff"); `<br>
-`Panel.Send(Button_1, "$RED); `<br>
-<br>
-`PanelCallback(event, type) {  `<br>
-&nbsp;`switch (event) { //`<br>
-&nbsp;&nbsp;`case Button_1:`<br>
-&nbsp;&nbsp;&nbsp;`Panel.Send(Display_1, "button 1 pressed");`<br>
-&nbsp;&nbsp;&nbsp;`break;`<br>
-&nbsp;&nbsp;  `}`<br>
-&nbsp;`}`<br>
+```C
+Panel.Send(PanelInput_1, true);
+Panel.Send(PanelInputLabel_1, "Frequency (Hz)");
+Panel.Send(MinPanelInput_1, (int16_t)1);
+Panel.Send(MaxPanelInput_1, (int16_t)10000);
+Panel.Send(PanelInput_1, (int16_t)1000);
+
+PanelCallback(event, type) {
+  switch (event) {
+    case PanelInput_1:
+      if (type==vp_void) Panel.Send(Display_2, "Input cancelled");
+      if (type==vp_int) Panel.Sendf(Display_2, "Frequency %d Hz", Panel.vpr_int);
+      break;
+  }
+}
+```
 
 ### See also:
-
+[PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel)<br>
+[MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel)<br>
+[MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)<br>
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
 [Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
