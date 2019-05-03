@@ -10,7 +10,7 @@ A button click or Scroll-bar change causes an event in the Arduino code.<br>
 This way  you can set up control and output with a minimum of easy understandable extra code.<br>
 <br>
 The main Panel features 4 displays,  13 led’s, 17 buttons and 5 sliders. However, you need to trade in 3 buttons for each slider.<br>
-This is, of course, a choice which might not create the most elegant UI, but it is simple and fast to implement.<br>
+This is, of course, a choice which might not create the most elegant UI, but it is simple and fast to implement. 
 And it is, in many cases, a better sulution than the monitor panel.<br>
 <br>
 Next to the main panel there are some auxiliary panels:
@@ -65,7 +65,12 @@ void PanelCallback(int event, int type) // Panel callback routine
 }
 ```
 
-Just 40 lines of code including blank lines.
+Ok, it is no more than a button controlling a led and a display line. 
+It is also real small in terms of code lines (40).
+You can find this program in the Examples directory of the Arduino VirtualPanel Library together 
+with a whole list of other examples and showcases.<br>
+The last includes a set functional instruments such as a Oscilloscope and a Logic analyser based on VirtualPanel running on the AVR processor architecture. This is used in (amoungst others) the UNO, NANO and MEGA 2560<br>
+The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266 and ESP32.
 
 
 ### See also:
