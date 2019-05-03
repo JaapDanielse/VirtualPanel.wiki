@@ -1,7 +1,7 @@
 **Controls visibility, text and color of displays on the main panel**<br>
 The panel has 4 displays with each their own channel (Display_1 - Display_4).
-Display 1 and 2 (on the right side) can be used over the full width of the display pane.
-Displays 3 and 4 cover only half the width of the pane.<br>
+Display 1 and 2 (on the right side) can be used over the full width of the display pane
+(But than overlap Display_3 and _4). Displays 3 and 4 cover only half the width of the pane.<br>
 <br>
 When double clicked the displays generate a void event on their channel which can be used e.g.
 to activate an input control.
