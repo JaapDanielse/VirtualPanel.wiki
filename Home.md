@@ -4,13 +4,15 @@ This combination makes it easy to setup control over experiments and display res
 The panel allows to select controls from an existing set of displays, LED’s, buttons, sliders and more.<br>
 A button click or Scroll-bar change causes an event in the Arduino code.<br>
 This way  you can set up control and output with a minimum of easy understandable extra code.<br>
-The main Panel features 4 displays,  13 led’s, 17 buttons and 5 sliders. However, you need to trade in 3 buttons for each slider.
+<br>
+The main Panel features 4 displays,  13 led’s, 17 buttons and 5 sliders. However, you need to trade in 3 buttons for each slider.<br>
+<br>
 Next to the main panel there are some auxiliary panels:
 * A Monitor panel for additional display space for instance for debugging and a scroll box for logging.
 * A Graph panel supporting graph and draw functionality.
 * A Info panel to add information text on your experiment.
 * And the message log panel where all messages between Arduino and Panel listed.
-The panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.
+The panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
 
 ### See also:
 
