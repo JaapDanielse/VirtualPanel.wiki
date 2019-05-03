@@ -23,9 +23,10 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |bool| Sets button non-volatile (true) or volatile (false*). |
 |number**| Sets input initial value. |
 |string| Sets input initial text. |
-<br>
-* Default
-* The sent type is maintained when submitted 
+
+`  * Default`<br>
+` ** The sent type is maintained when submitted `<br>
+
 
 **Receive** 
 
@@ -34,16 +35,17 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |void| When input is cancelled. |
 |number*| When Input is submitted. |
 |string*| When Input is submitted. |
-* Same as input
+
+` * Same as input`<br>
 
 ### Example:
 
 ```C
-Panel.Send(PanelInput_1, true);
-Panel.Send(PanelInputLabel_1, "Frequency (Hz)");
-Panel.Send(MinPanelInput_1, (int16_t)1);
-Panel.Send(MaxPanelInput_1, (int16_t)10000);
-Panel.Send(PanelInput_1, (int16_t)1000);
+Panel.Send(PanelInput_1, true); // set non-volatile
+Panel.Send(PanelInputLabel_1, "Frequency (Hz)"); // set label
+Panel.Send(MinPanelInput_1, (int16_t)1); // set minimum value
+Panel.Send(MaxPanelInput_1, (int16_t)10000); // set maximum value
+Panel.Send(PanelInput_1, (int16_t)1000); // set initial value
 
 PanelCallback(event, type) {
   switch (event) {
