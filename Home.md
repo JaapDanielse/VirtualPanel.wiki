@@ -44,28 +44,25 @@ void loop() {
   delay(250);
 }
 
-void PanelCallback(int event, int type) // Panel callback routine
-{ 
+void PanelCallback(int event, int type) { // Panel callback routine
   switch (event) {
-
     case PanelConnected: // Event received when connected to the panel
       Panel.Send(ApplicationName,"Minimal"); // Set the application name
       Panel.Send(Led_1,"$OFF"); // Led 1 off
       Panel.Send(Button_3,"on/off"); // Button 3 visible, text "on\noff"
-    break;
-
+      break;
     case Button_3: // Event received when button 3 is clicked
       Power = !Power; // Toggle power status
       if (Power)
         Panel.Send(Led_1,"$RED"); // Set led 1 to "Red" when Power
       else
         Panel.Send(Led_1,"$OFF"); // Set led 1 to "Off" (Black) when not Power
-    break;
+      break;
   }
 }
 ```
 
-Ok, it is no more than a button controlling a led and a display line. 
+Ok, it is no more than a button controlling a led and a display-line. 
 It is also real small in terms of code lines (40).
 You can find this program in the Examples directory of the Arduino VirtualPanel Library together 
 with a whole list of other examples and showcases.<br>
