@@ -6,7 +6,6 @@
   * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x')
   * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x')
   * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x')
-  * [](https://github.com/JaapDanielse/VirtualPanel/wiki/)
   * Reset
   * [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset)
   * DynamicDisplay
