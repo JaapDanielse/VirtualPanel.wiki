@@ -4,7 +4,7 @@ The maximum value of these sliders can be set using the MaxSlider_'x' channels (
 The slider output is always between 0 and the set maximum.<br>
 When the Slider maximum is set it's value is reset to 0. And its large change to 1/10th of the maximum value.<br>
 
-_The MaxSlider__'x' _channels are reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+_Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 ### Channel data:
 
