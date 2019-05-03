@@ -1,5 +1,6 @@
-**Controls visibility, text and color of buttons on the main panel**<br>
-The panel has 17 buttons with each their own channel (Button_1 - Button_17).
+**Controls visibility and color of Led's on the main panel**<br>
+The panel has 13 Led's with each their own channel (Led_1 - Led_13).
+
 When clicked a button generates a (void) button channel event.
 Sliders overlay with buttons. A set of three buttons can be replaced by a Slider.
 
@@ -11,31 +12,12 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets button visible. |
-|string| Sets visible and changes button name text. |
-|number| Sets visible and changes button name text. |
-|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
-|[Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-size)| Changes text size. |
-
-**Receive** 
-
-|Type|Description|
-|:---------|:-----------------------|
-|void| When button is clicked. |
-
+|bool| Sets Led's visibility. |
+|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes Led color. |
 
 ### Example:
 
-`Panel.Send(Button_1, "on\noff"); `<br>
-`Panel.Send(Button_1, "$RED); `<br>
-<br>
-`PanelCallback(event, type) {  `<br>
-&nbsp;`switch (event) { //`<br>
-&nbsp;&nbsp;`case Button_1:`<br>
-&nbsp;&nbsp;&nbsp;`Panel.Send(Display_1, "button 1 pressed");`<br>
-&nbsp;&nbsp;&nbsp;`break;`<br>
-&nbsp;&nbsp;  `}`<br>
-&nbsp;`}`<br>
+`Panel.Send(Led_1, "$RED); `<br>
 
 ### See also:
 
