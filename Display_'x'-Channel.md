@@ -45,7 +45,7 @@ PanelCallback(event, type) {
 } 
 ```
 
-As shown for Display_1 the Sendf() function is particularly usefull for displaying (mutiple) values and text.
+As shown for Display_1 the Sendf() function is particularly useful for displaying (multiple) values and text.
 The F() macro helps reserving variable memory.<br> 
 
 
