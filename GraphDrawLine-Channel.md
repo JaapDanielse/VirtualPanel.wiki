@@ -1,4 +1,4 @@
-**Grid**<br>
+**GraphDrawLine**<br>
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
@@ -8,32 +8,23 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets button visible. |
-|string| Sets visible and changes button name text. |
-|number| Sets visible and changes button name text. |
-|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
-|[Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-size)| Changes text size. |
+|void| Line start. |
+|uint16_t*| Line point: 2x byte(x,y). |
+|uint32_t**| Line: 4x byte (Fx,Fy,Tx,Ty). |
 
-**Receive** 
-
-|Type|Description|
-|:---------|:-----------------------|
-|void| When button is clicked. |
+` * Use helper function _Point() or _VPoint()`<br>
+`** Use helper function _Line() or _VLine()`<br>
 
 
 ### Example:
 
 ```C
-Panel.Send(Button_1, "on\noff"); 
-Panel.Send(Button_1, "$RED"); 
+Panel.Send(GraphDrawLine, _Line(FromX, FromY, ToX, ToY)); 
 
-PanelCallback(event, type) { 
-  switch (event) { 
-    case Button_1:
-      Panel.Send(Display_1, "button 1 pressed");
-      break;
-  }
-}
+Panel.Send(GraphDrawLine); 
+Panel.Send(GraphDrawLine, _Point(X1, Y1)); 
+Panel.Send(GraphDrawLine, _Point(X2, Y2)); 
+Panel.Send(GraphDrawLine, _Point(X3, Y3)); 
 ```
 ### See also:
 
