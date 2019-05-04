@@ -9,6 +9,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 |Type|Description|
 |:---------|:-----------------------|
 |bool| Sets Graph Panel visible(true) or Invisible (false). |
+|$CLEAR string| Clears (black) Graph pane. |
 
 
 ### Example:
