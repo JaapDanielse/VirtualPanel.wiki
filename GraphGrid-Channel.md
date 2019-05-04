@@ -14,16 +14,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.Send(Button_1, "on\noff"); 
-Panel.Send(Button_1, "$RED"); 
-
-PanelCallback(event, type) { 
-  switch (event) { 
-    case Button_1:
-      Panel.Send(Display_1, "button 1 pressed");
-      break;
-  }
-}
+Panel.Send(GraphGrid, 5); 
 ```
 ### See also:
 
