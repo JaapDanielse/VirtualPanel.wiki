@@ -21,7 +21,7 @@
   * [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)
 * [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
 * [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)
-* Graph Panel Control Channels
+* Graph Panel Channels
   * [Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel)
   * [GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)
   * [GraphPen](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphPen-Channel)
