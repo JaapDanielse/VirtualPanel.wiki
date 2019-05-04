@@ -1,5 +1,6 @@
 * [Home](https://github.com/JaapDanielse/VirtualPanel/wiki)<br>
 * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
+* Main Panel Reserved Channels
   * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)
   * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
   * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
