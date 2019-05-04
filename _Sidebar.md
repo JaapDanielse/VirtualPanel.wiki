@@ -19,33 +19,20 @@
   * [MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel)
   * [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)
 * [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
-  * Graph
   * [Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel)
-  * GraphGrid
   * [GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)
-  * GraphPen
   * [GraphPen](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphPen-Channel)
-  * GraphDrawLine
   * [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)
-  * GraphDrawPixel
   * [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)
-  * GraphText
   * [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)
-  * GraphValue_'x'
   * [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)
-  * GraphValueCount_'x'
   * [GraphValueCount_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValueCount_'x'-Channel)
-  * GraphCaption_'x'
   * [GraphCaption_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphCaption_'x'-Channel)
-  * Graph_Label_'x'
   * [Graph_Label_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph_Label_'x'-Channel)
-  * GraphButton_'x'
   * [GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
-  * GraphClick
   * [GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
   * [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
   * [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
-
 * [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)
 * [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
   * Monitor
