@@ -1,4 +1,4 @@
-## VirtualPanel
+# VirtualPanel
 Virtual Panel is a combination of a small windows application  and a Arduino library.<br>
 This combination makes it easy to setup control over experiments and display results on the Panel by only writing Arduino code.<br>
 <br>
