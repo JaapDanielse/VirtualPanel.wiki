@@ -1,6 +1,6 @@
 **Controls visibility, of PanelInputs on the main panel**<br>
 The panel has 2 Inputs each with their own channel (PanelInput_1 - PanelInput_2).<br>
-These allow input of numbers or text. Using additional channels the input label, minimum - and maximum values or string lenght can be set.<br>
+These allow input of numbers or text. Using additional channels the input label, minimum - and maximum values or string length can be set.<br>
 The inputs each overlap two Main Panel Displays: <br>
 Input_1:  Display_1 and Display_3<br> 
 Input_2:  Display_2 and Display_4<br>
@@ -10,7 +10,7 @@ Input_2:  Display_2 and Display_4<br>
 An input can be activated as volatile (it disappears when a value is submitted or cancelled) or 
 it can be activated as non-volatile it remains visible all the time.<br>
 The input maintains the type sent to it and checks if the value is valid for its type.<br>
-When a value is invallid the value it is displayed in red.<br>
+When a value is invalid the value it is displayed in red.<br>
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
