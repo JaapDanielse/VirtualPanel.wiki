@@ -30,15 +30,18 @@ On start the panel automatically looks for a Virtual Panel enabled Arduino board
 
 The main idea of VirtualPanel is to keep things as simple as possible but at the same time create many possibilities.
 There are basically two functions supported by the library: Get data to the panel and receive data from the panel.<br>
+<br>
 **Sending data to the panel**<br>
 The function call for sending data tot the panel is Panel.Send(). This function has overloads for void, bool, string, byte, int16, uint16, int32, uint32 and float. A secondary function Sendf() is provided to handle (printf) formatted strings. This is convenient for Display data where often text and (multiple) variables are mixed.<br>
 To tell the panel what to do a set of channels to each of the controls is provided. You will find a page for each channel and a specification of the data you can send over the channel.<br>
+<br>
 **Receiving data from the panel**<br>
 To get data from the panel the Panel.Receive() function must be called regularly.Preferably from loop().
 The receive function will read the incoming messages, decode them and forward a event call to the PanelCallback() function in your Arduino code. This Callback has two parameters, the channel-Id and the data type transferred.<br>
 In most cases there is no need to check the type because only one or at least a known type is transferred.<br>
 In handling the event using a switch function on the event (channel) is very efficient.<br>
-<br> 
+<br>
+**Code example**<br> 
 As an illustration the code needed to set a basic program using the panel as controller.<br>
 
 ```C
