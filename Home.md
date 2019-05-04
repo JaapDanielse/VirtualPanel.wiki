@@ -18,7 +18,7 @@ The VirtualPanel application features 5 panels with different functions:
 * [Message Log Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel) - Messages log of communication between Arduino and VirtualPanel.
 
 The Main Panel and Graph Panel feature a predefined set of controls that can be selected from the Arduino.<br>
-The Monitor- and Info Panel have a defined appearance where the the Arduino controlles the content.<br>
+The Monitor- and Info Panel have a defined appearance where the the Arduino controls the content.<br>
 The Message Log Panel simply log all messages.<br>
 
 This setup is, of course, a choice which might not create the most elegant UI, but it is simple and fast to implement. 
@@ -29,14 +29,17 @@ On start the panel automatically looks for a Virtual Panel enabled Arduino board
 ### Programming
 
 The main idea of VirtualPanel is to keep things as simple as possible but at the same time create many possibilities.
-There are basically two functions supported by the library: Get data to the panel and receive data from the panel.
+There are basically two functions supported by the library: Get data to the panel and receive data from the panel.<br>
+**Sending data to the panel**<br>
 The function call for sending data tot the panel is Panel.Send(). This function has overloads for void, bool, string, byte, int16, uint16, int32, uint32 and float. A secondary function Sendf() is provided to handle (printf) formatted strings. This is convenient for Display data where often text and (multiple) variables are mixed.<br>
-To tell the panel what to do a set of channels to each of the controls is provided. You will find a page for each channel and a specification of the data you can send over the channel.
+To tell the panel what to do a set of channels to each of the controls is provided. You will find a page for each channel and a specification of the data you can send over the channel.<br>
+**Receiving data from the panel**<br>
 To get data from the panel the Panel.Receive() function must be called regularly.Preferably from loop().
-The receive function will read the incomming messages, decode them and forward a call to the PanelCallback() function in your arduino code. This Callback has two parameters, the channel-Id and the data type transferred.<br>
-In most cases the channel id is sufficient  
- 
-As an illustration the code needed to set a basic program using the panel as controler.<br>
+The receive function will read the incoming messages, decode them and forward a event call to the PanelCallback() function in your Arduino code. This Callback has two parameters, the channel-Id and the data type transferred.<br>
+In most cases there is no need to check the type because only one or at least a known type is transferred.<br>
+In handling the event using a switch function on the event (channel) is very efficient.<br>
+<br> 
+As an illustration the code needed to set a basic program using the panel as controller.<br>
 
 ```C
 #include "VirtualPanel.h" // Includes VirtualPanel Lib
@@ -45,13 +48,13 @@ bool    Power = false;
 int16_t Value = 0;
 
 void setup() {
-  Panel.Init(); // Initialize the panel communifcations
+  Panel.Init(); // Initialize the panel communications
 }
 
 void loop() {
   Panel.Receive(); // Handle incoming panel data (must be in the loop)
 
-  if (Power) Value = random(1,100); else Value = 0; // My (dummy) proces
+  if (Power) Value = random(1,100); else Value = 0; // My (dummy) process
   Panel.Send(Display_1,Value); // Send to the panel
   delay(250);
 }
