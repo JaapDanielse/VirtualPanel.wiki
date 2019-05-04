@@ -15,7 +15,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |:---------|:-----------------------|
 |void| Sounds 500 Hz during 400 ms. |
 |int16_t| Sounds specified frequency* during 400 ms. |
-|ulong32_t| Sounds specified frequency* during specified time*. |
+|ulong32_t| Sounds specified frequency* during specified time**. |
 
 ` * The Frequency of the beep ranges from 37 to 32767 hertz.`<br>
 `** The Duration is measured in milliseconds.`<br>
