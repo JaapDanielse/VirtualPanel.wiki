@@ -8,9 +8,10 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 
 |Type|Description|
 |:---------|:-----------------------|
+|bool| Sets visible (true) or invisible (false). |
 |string| Sets visible and changes display text. |
 |number| Sets visible and changes display text. |
-|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color*. |
+|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Set color bar color*. |
 
 `* Default white`<br>
 
