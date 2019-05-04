@@ -1,6 +1,6 @@
-**Sets the maximum value or stringlength of the PanelInputs on the main panel**<br>
+**Sets the maximum value or string length of the PanelInputs on the main panel**<br>
 The panel has 2 Inputs each with their own channel (PanelInput_1 - PanelInput_2).<br>
-The MaxPanelInput_1 and MaxPanelInput_2 set the maximum value or string lengh for PanelInput_1 and _2<br>
+The MaxPanelInput_1 and MaxPanelInput_2 set the maximum value or string length for PanelInput_1 and PanelInput_2<br>
 
 ![](https://user-images.githubusercontent.com/21175753/57162018-5313e400-6ded-11e9-82d9-61e0c334519f.png)
 
@@ -16,9 +16,9 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |Type|Description|
 |:---------|:-----------------------|
 |number*| Sets input minimum value. |
-|int16_t| For text input, sets input minimal string lenth. |
+|int16_t| For text input, sets input minimal string length. |
 
-` * Any type capable of containing the disired minimum value`<br>
+` * Any type capable of containing the desired maximum value`<br>
 
 
 ### Example:
