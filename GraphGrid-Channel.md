@@ -8,18 +8,8 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets button visible. |
-|string| Sets visible and changes button name text. |
-|number| Sets visible and changes button name text. |
-|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
-|[Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-size)| Changes text size. |
-
-**Receive** 
-
-|Type|Description|
-|:---------|:-----------------------|
-|void| When button is clicked. |
-
+|bool| Sets grid visiblity. |
+|int16_t| Sets the number of vertical grid sections. |
 
 ### Example:
 
