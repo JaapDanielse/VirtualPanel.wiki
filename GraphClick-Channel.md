@@ -1,1 +1,39 @@
-GraphClick
+**GraphClick, GraphRightClick, GraphDoubleClick**<br>
+
+_Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+
+### Channel data:
+
+**Receive**
+
+|Type|Description|
+|:---------|:-----------------------|
+|uint16_t*| Line point: 2x byte(x,y). |
+
+` * Can be used directly with GraphDrawPixel or GraphDrawLine`<br>
+
+### Example:
+
+```C
+void PanelCallback(int event, int type) {
+  switch (event) 
+  {
+    case GraphClick:
+      Panel.Send(GraphDrawPixel, Panel.vpr_uint); // set pixel
+      Panel.Send(GraphDrawLine, Panel.vpr_uint);  // draw line from pixel to pixel
+      break;
+
+    case GraphDoubleClick:
+      Panel.Send(Graph,"$CLEAR"); // clear graph pane.
+      break;
+
+    case GraphRightClick:
+      Panel.Send(GraphDrawLine); // start a new line.
+    break;
+```
+### See also:
+
+[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
+[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
+[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
+[Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
