@@ -52,7 +52,7 @@
 * Special strings
   * [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
   * [Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
-  * Draw Pen size
+  * [Pen size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-size)
   * Graph Type
 * Functions
   * [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())
