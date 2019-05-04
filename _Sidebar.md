@@ -31,7 +31,7 @@
   * [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)
   * [GraphValueCount_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValueCount_'x'-Channel)
   * [GraphCaption_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphCaption_'x'-Channel)
-  * [GraphLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph_Label_'x'-Channel)
+  * [GraphLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphLabel_'x'-Channel)
   * [GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
   * [GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
   * [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
