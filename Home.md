@@ -11,11 +11,16 @@ This way  you can set up control and output with a minimum of easy understandabl
 <br>
 The VirtualPanel application features 5 panels with different functions: 
 
-* [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel) - Basic set of Buttons, Displays, Led's and Sliders.<br>This panel is always visible.
-* [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel) - Additional display space (for instance for debugging)<br> and a scroll box for logging.
-* [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel) - Graph and draw functionality.
-* [Info-Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel) - Informational text on your experiment.
-* [Message Log Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel) - Messages log of communication between Arduino and VirtualPanel.
+* [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>Basic set of Buttons, Displays, Led's and 
+  Sliders.<br>This panel is always visible.
+* [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)<br>
+  Additional display space (for instance for debugging)<br> and a scroll box for logging.
+* [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
+  Graph and draw functionality.
+* [Info-Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)<br>
+  Informational text on your experiment.
+* [Message Log Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)<br>
+  Messages log of communication between Arduino and VirtualPanel.
 
 The Main Panel and Graph Panel feature a predefined set of controls that can be selected from the Arduino.<br>
 The Monitor- and Info Panel have a defined appearance where the the Arduino controls the content.<br>
