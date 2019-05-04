@@ -1,4 +1,5 @@
 * [Home](https://github.com/JaapDanielse/VirtualPanel/wiki)<br>
+* [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
 * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
 * [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
 * Main Panel Channels
