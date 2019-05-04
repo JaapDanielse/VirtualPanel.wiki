@@ -6,8 +6,6 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 
 **Send**
 
-**Send**
-
 |Type|Description|
 |:---------|:-----------------------|
 |string| Sets visible and changes display text. |
