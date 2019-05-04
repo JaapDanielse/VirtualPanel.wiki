@@ -1,4 +1,4 @@
-* [Home](https://github.com/JaapDanielse/VirtualPanel/wiki)<br>
+* [Home](https://github.com/JaapDanielse/VirtualPanel/wiki)
 * [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
   * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)
   * [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset-Channel)
