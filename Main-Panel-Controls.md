@@ -39,7 +39,7 @@ Reserved Channels: [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wik
 
 ### Inputs
 The main panel has two inputs. These can be used to request user input in a number value or text form.<br>
-The inputs handle any number type and when submitted generate an event of the same type on the PanelInput_'x' channel.<br>
+The inputs handle any number type and when submitted generate an event of the same type on the PanelInput_'x' channel. 
 The Label of an input can be set. A minimum and maximum value can be assigned to an input, when used with a text input
 this is interpreted as the minimum and maximum sting lenght.<br>
 Reserved Channels: [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel),
