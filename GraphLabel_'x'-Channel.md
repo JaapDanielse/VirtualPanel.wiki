@@ -19,7 +19,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.Sendf(GraphCaption, "Average value %d", AverageValue); 
+Panel.Sendf(GraphLabel_1, "Average value %d", AverageValue); 
 ```
 ### See also:
 
