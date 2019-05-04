@@ -8,25 +8,25 @@ Channel names in blue. Numbered channels: first number in blue "to range" betwee
 ### Application Name
 On the panel the application name can be set to identify the Arduino application running.<br>
 Next to the text the text size and color can be set.<br>
-Reserved Channels: [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
+Reserved Channel: [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
 <br>
 
 ### Displays
 The panel has four displays (1-4) which can be used to output a string or numeric value<br>
 Displays 1 and 2 can be used over the full width of the display pane. In this case they overlap displays 3 and 4 which cover only half the pane. Next to the text the text size and color can be set.<br>
 When a display is double clicked a (void) event over the Display_'x' channel is generated.
-Reserved Channels: [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
+Reserved Channel: [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
 <br>
 
 ### Buttons
 There are 17 buttons. A button can be activated and deactivated. The button text, text size and color can be set.<br>
 When a button is clicked a (void) event over the Button_'x' channel generated.<br>
-Reserved Channels: [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
+Reserved Channel: [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
 <br>
 
 ### Led's
 There are 13 Led's. A Led can be activated and deactivated. The Led color can be set.<br>
-Reserved Channels: [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
+Reserved Channel: [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
 <br>
 
 ### Sliders
