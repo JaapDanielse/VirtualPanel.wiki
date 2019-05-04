@@ -1,37 +1,51 @@
 * [Home](https://github.com/JaapDanielse/VirtualPanel/wiki)<br>
 * [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
-* [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
-* [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
-* Main Panel Channels
   * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)
-  * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
-  * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
-  * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
-  * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)
-  * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-Channel)
   * [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset-Channel)
   * [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
   * [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
-  * [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
+  * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
+* [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
+* [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
+* Main Panel Channels
+  * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
   * [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
+  * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
+  * [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
+  * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)
+  * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-Channel)
   * [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)
   * [PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel)
   * [MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel)
   * [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)
 * [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
-  * [](https://github.com/JaapDanielse/VirtualPanel/wiki/)
   * Graph
+  * [Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel)
   * GraphGrid
+  * [GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)
   * GraphPen
+  * [GraphPen](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphPen-Channel)
   * GraphDrawLine
+  * [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)
   * GraphDrawPixel
+  * [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)
   * GraphText
+  * [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)
   * GraphValue_'x'
+  * [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)
   * GraphValueCount_'x'
+  * [GraphValueCount_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValueCount_'x'-Channel)
   * GraphCaption_'x'
+  * [GraphCaption_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphCaption_'x'-Channel)
   * Graph_Label_'x'
+  * [Graph_Label_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph_Label_'x'-Channel)
   * GraphButton_'x'
-  * GraphClick / -RightClick / DoubleClick
+  * [GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
+  * GraphClick
+  * [GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
+  * [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
+  * [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
+
 * [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)
 * [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
   * Monitor
