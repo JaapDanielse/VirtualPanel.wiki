@@ -8,12 +8,11 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 
 |Type|Description|
 |:---------|:-----------------------|
-
 |byte| Graph Value (0-255). |
 |[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
 |[Pen size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-size)| Changes pen size. |
 |Type| "$ROLLING"* or "$STATIC". |
-|clear| "$CLEAR" Clear sent values. |
+|Clear| "$CLEAR" Clear sent values. |
 
 ` * Default`<br>
 
