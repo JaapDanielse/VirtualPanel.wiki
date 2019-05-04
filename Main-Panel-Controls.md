@@ -30,12 +30,18 @@ Reserved Channels: [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/L
 <br>
 
 ### Sliders
-There are five sliders 
+There are five sliders four vertical, one horizontal. The sliders overlap with groups of three buttons.<br>
+A slider value start at the bottom or left with zero. The maximum value can be set. Moving the slider generates a (series of) vp_int event over the Slider channel.<br>
+The sliders < > markers can be used for single value changes.<br>
 Reserved Channels: [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel), 
 [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-Channel)
 <br>
 
 ### Inputs
+The main panel has two inputs. These can be used to request user input in a number value or text form.<br>
+The inputs handle any number type and when submitted generate an event of the same type on the PanelInput_'x' channel.<br>
+The Label of an input can be set. A minimum and maximum value can be assigned to an input, when used with a text input
+this is interpreted as the minimum and maximum sting lenght.<br>
 Reserved Channels: [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel),
 [PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel),
 [MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel),
