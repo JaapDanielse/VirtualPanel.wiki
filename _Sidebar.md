@@ -67,7 +67,7 @@
   * F() Macro
   * [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 * Examples
-  * [Basics](https://github.com/JaapDanielse/VirtualPanel/wiki/Basics)
-  * [Frequency Counter](https://github.com/JaapDanielse/VirtualPanel/wiki/Frequency-Counter)
-  * [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope)
-  * [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer)
+  * [Basics](https://github.com/JaapDanielse/VirtualPanel/wiki/Basics-Examples)
+  * [Frequency Counter](https://github.com/JaapDanielse/VirtualPanel/wiki/Frequency-Counter-Example)
+  * [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example)
+  * [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
