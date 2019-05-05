@@ -2,7 +2,7 @@
 
 ![OscilloscopeQuickRefL](https://user-images.githubusercontent.com/21175753/57192166-aab96900-6f2d-11e9-9f25-e23c43e8606f.png)
 
-Quick Reference guide in pdf:<br>
+[Oscilloscope_QuickReference.pdf]
 (https://github.com/JaapDanielse/VirtualPanel/files/3145495/Oscilloscope_QuickReference.pdf)
 
 ## Controls
@@ -61,11 +61,10 @@ The screen is divided into sections (6 horizontal / 5 vertical) by a grid. Grid 
 ### Time (t/div)
 Time is displayed horizontally.<br>
 The amount of time depends on the setting of time per division (grid section) <br>
-
- 
+![PanelOneGraphImage2](https://user-images.githubusercontent.com/21175753/57193750-ffb1ab00-6f3e-11e9-82a6-fdd41e54065d.png)
 50 Hz at 50ms/div<br>
 
- 
+![PanelOneGraphImage1](https://user-images.githubusercontent.com/21175753/57193759-10fab780-6f3f-11e9-8b15-c333bbc38376.png)
 50 Hz at 10mS/div. (2.8V)<br>
 
 Time per division can be set at:<br>
@@ -74,7 +73,7 @@ Attenuation (V/div)<br>
 Volts are displayed vertically.<br>
 The display size depends on the attenuator setting in mV or V/div. Attenuation can be set to 2 V/div, 1 V/div or 500, 200 and 100 mV/div. <br>
 
- 
+![PanelOneGraphImage3](https://user-images.githubusercontent.com/21175753/57193753-02ac9b80-6f3f-11e9-8cd7-a86324aef220.png) 
 Same wave but now 2.0 V/div instead of 1.0 V/div. (2.8V)<br>
 
 In this showcase application the AVR AD converter uses the USB 5V supply voltage as reference. Therefore the input signal should lie between 0V and 5V.<br>
@@ -114,14 +113,12 @@ Rising: A trigger occurs on a rising voltage when the set trigger level is reach
 Falling: A trigger occurs on a falling voltage when the set trigger level is reached.<br>
 
 **Mode Auto:** trace is displayed even if no trigger is found.<br>  
-
 **Mode Normal:** trace is only displayed if a trigger point is found.<br>
-
 **Mode Single event:** Waits for (first) trigger, displays and activates pause. This is used to view voltage changes during switch on or switch off (e.g.).<br>
-
+![OscilloscopeSingleEvent](https://user-images.githubusercontent.com/21175753/57193793-8b2b3c00-6f3f-11e9-82ca-a1b2703b69dc.png)
  
-**Power supply switch on.**
-Measurements (in blue) show it takes ±27 mS to stabilize.<br>
+_Power supply switch on.<br>_
+_Measurements (in blue) show it takes ±27 mS to stabilize.<br>_
 
 ### Measurements (Volt/Time)
 (De)activate measurements.<br>
