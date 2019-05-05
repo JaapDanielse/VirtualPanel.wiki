@@ -2,10 +2,10 @@
 
 ![OscilloscopeQuickRefL](https://user-images.githubusercontent.com/21175753/57192166-aab96900-6f2d-11e9-9f25-e23c43e8606f.png)
 
-[Oscilloscope_QuickReference.pdf]
-(https://github.com/JaapDanielse/VirtualPanel/files/3145495/Oscilloscope_QuickReference.pdf)
+Oscilloscope_QuickReference.pdf:
+https://github.com/JaapDanielse/VirtualPanel/files/3145495/Oscilloscope_QuickReference.pdf
 
-## Controls
+## Reference
 
 ### Trigger mode
 auto:  display new trace regardless of trigger.<br>
@@ -47,7 +47,7 @@ Show or hide info panel<br>
 ### Image
 Saves graph screen as a .png<br>
 
-## VP-(AVR)Oscilloscope
+## Documentation
 This example/showcase oscilloscope application is built on the standard hardware functions of the AVR processor types used in the Arduino Uno, Nano and Mega.<br>
 It samples at a maximum rate of 20K samples/sec. (50 μS / sample) And (without additional hardware) can measure 0 to 5 volts.<br>
 
@@ -61,37 +61,35 @@ The screen is divided into sections (6 horizontal / 5 vertical) by a grid. Grid 
 ### Time (t/div)
 Time is displayed horizontally.<br>
 The amount of time depends on the setting of time per division (grid section) <br>
-![PanelOneGraphImage2](https://user-images.githubusercontent.com/21175753/57193750-ffb1ab00-6f3e-11e9-82a6-fdd41e54065d.png)
-50 Hz at 50ms/div<br>
 
-![PanelOneGraphImage1](https://user-images.githubusercontent.com/21175753/57193759-10fab780-6f3f-11e9-8b15-c333bbc38376.png)
-50 Hz at 10mS/div. (2.8V)<br>
+![PanelOneGraphImage2](https://user-images.githubusercontent.com/21175753/57193750-ffb1ab00-6f3e-11e9-82a6-fdd41e54065d.png)<br>
+_50 Hz at 50ms/div_<br>
+
+![PanelOneGraphImage1](https://user-images.githubusercontent.com/21175753/57193759-10fab780-6f3f-11e9-8b15-c333bbc38376.png)<br>
+_50 Hz at 10mS/div. (2.8V)_<br>
 
 Time per division can be set at:<br>
 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000 milliseconds per division. This influences the time per frame.<br>
-Attenuation (V/div)<br>
+
+### Attenuation (V/div)<br>
 Volts are displayed vertically.<br>
 The display size depends on the attenuator setting in mV or V/div. Attenuation can be set to 2 V/div, 1 V/div or 500, 200 and 100 mV/div. <br>
 
-![PanelOneGraphImage3](https://user-images.githubusercontent.com/21175753/57193753-02ac9b80-6f3f-11e9-8cd7-a86324aef220.png) 
-Same wave but now 2.0 V/div instead of 1.0 V/div. (2.8V)<br>
+![PanelOneGraphImage3](https://user-images.githubusercontent.com/21175753/57193753-02ac9b80-6f3f-11e9-8cd7-a86324aef220.png)<br>
+_Same wave but now 2.0 V/div instead of 1.0 V/div. (2.8V)_<br>
 
-In this showcase application the AVR AD converter uses the USB 5V supply voltage as reference. Therefore the input signal should lie between 0V and 5V.<br>
-The voltage setting allows you to vertically shrink or enlarge the image to a convenient size.<br>
+In this showcase application the AVR AD converter uses the USB 5V supply voltage as reference. Therefore the input signal should lie between 0V and 5V. The voltage setting allows you to vertically shrink or enlarge the image to a convenient size.<br>
 
 ### Input protection
-The addition of a 10kOhm resistor in series with the input source provides an overvoltage protection for the input pin between -10V and +15V.<br>
-Processor input clamping diodes should withstand 1mA – through 10k = 10V with reference to GND or +5V.<br>
+The addition of a 10kOhm resistor in series with the input source provides an overvoltage protection for the input pin between -10V and +15V. Processor input clamping diodes should withstand 1mA – through 10k = 10V with reference to GND or +5V.<br>
 
 ### A simple input circuit
 2 resistors (of 2MOhm each) bias the AD input pin to 2.5V (half the AD-converter reference voltage).<br>
 
-In this case only AC voltages can be measured<br>
-To separate the AC signal from the incoming signal a 0,1 μF capacitor is connected <br>
-as shown in the circuit diagram.<br>
+In this case only AC voltages can be measured. To separate the AC signal from the incoming signal a 0,1 μF capacitor is connected as shown in the circuit diagram.<br>
 
 If DC voltages are to be measured, the upper 2MΩ resistor has to be disconnected from the 5V supply and paralleled with
-the 2MΩ resistor to ground (with a switch) (see diagram).<br>
+the 2MΩ resistor to ground (with a switch) (see diagram). 
 In both AC and DC configurations the AD-input resistance is 1MΩ (which is standard to oscilloscopes).<br>
 
 ### Attenuator 1X / 10X
@@ -114,7 +112,9 @@ Falling: A trigger occurs on a falling voltage when the set trigger level is rea
 
 **Mode Auto:** trace is displayed even if no trigger is found.<br>  
 **Mode Normal:** trace is only displayed if a trigger point is found.<br>
-**Mode Single event:** Waits for (first) trigger, displays and activates pause. This is used to view voltage changes during switch on or switch off (e.g.).<br>
+**Mode Single event:** Waits for (first) trigger, displays and activates pause.<br>
+This is used to view voltage changes during switch on or switch off (e.g.).<br>
+
 ![OscilloscopeSingleEvent](https://user-images.githubusercontent.com/21175753/57193793-8b2b3c00-6f3f-11e9-82ca-a1b2703b69dc.png)
  
 _Power supply switch on.<br>_
@@ -122,8 +122,7 @@ _Measurements (in blue) show it takes ±27 mS to stabilize.<br>_
 
 ### Measurements (Volt/Time)
 (De)activate measurements.<br>
-Use left- and right mouse click to set measurement points.<br>
-(See image above in blue)<br>
+Use left- and right mouse click to set measurement points (See image above in blue).<br>
 
 
 2IΔ 2019
