@@ -1,4 +1,4 @@
-# VirtualPanel - (AVR) Oscilloscope example / Showcase
+#(AVR) Oscilloscope example / Showcase
 
 ![OscilloscopeQuickRefL](https://user-images.githubusercontent.com/21175753/57192166-aab96900-6f2d-11e9-9f25-e23c43e8606f.png)
 
