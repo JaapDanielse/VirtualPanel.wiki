@@ -92,7 +92,7 @@ Ok, it is no more than a button controlling a led and a display-line.
 It is also real small in terms of code lines (40).
 You can find this program in the Examples directory of the Arduino VirtualPanel Library together 
 with a whole list of other examples and showcases.<br>
-The last includes a set functional instruments such as a Frequency counter, an Oscilloscope and a Logic Analyzer.
+The last includes a set of limited but functional instruments such as a Frequency counter, an Oscilloscope and a Logic Analyzer.
 The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266 and ESP32.
 
 ### See also:
