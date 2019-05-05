@@ -24,10 +24,9 @@ Pause is automatically invoked by single  event trigger mode.<br>
 Selectable settings are 100, 200, 500 mV and 1* or 2 V/div.<br>
 *default
 
-
 ### Time Base (t/div)
 Select the displayed time per division: 1, 2, 5, 10*, 20, 50, 100, 200 or 500 ms and 1, 2 or 5 s per division.<br>
-* default.<br>
+*default
 
 ### Position (x/y)
 Position wave in frame vertical and set frame in time (shift)<br>
@@ -44,6 +43,5 @@ Show or hide info panel<br>
 
 ### Image
 Saves graph screen as a .png<br>
-
 
 2IΔ 2019<br>
