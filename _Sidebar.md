@@ -55,6 +55,8 @@
   * [Pen size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-size)
   * Graph Type
 * Functions
+  * [Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init())
+  * [Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive())
   * [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())
   * [Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())
   * [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())
@@ -64,10 +66,9 @@
   * _VPoint()
   * _VLine()
   * Panel.Delay()
-  * F() Macro
   * [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 * Examples
-  * [Basics](https://github.com/JaapDanielse/VirtualPanel/wiki/Basics-Examples)
+  * [Basic Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples)
   * [Frequency Counter](https://github.com/JaapDanielse/VirtualPanel/wiki/Frequency-Counter-Example)
   * [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example)
   * [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
