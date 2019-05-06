@@ -1,4 +1,4 @@
-**Graph Pen**<br>
+**GraphPen sets the color and thickness of line and pixel**<br>
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
@@ -20,5 +20,6 @@ Panel.Send(GraphPen, "$GREEN");
 ### See also:
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
 [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
+[GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
+[GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)<br>
