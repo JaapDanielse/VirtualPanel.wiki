@@ -38,7 +38,7 @@ There are basically two functions supported by the library: Get data to the pane
 <br>
 **Include and Init**<br>
 The first thing is, of course to copy the VirtualPanel library in the Arduino\libraries directory.
-Then put #include "VirtualPanel.h" in the source of your program and Panel.Init(); in the Setup() section.
+Then put #include "VirtualPanel.h" in the source of your program and Panel.Init(); in the Setup() section.<br>
 <br>
 **Channels**<br>
 To tell the panel what to do a set of channels to each of the controls is provided. You will find a page for each channel and a specification of the data you can send over the channel.<br>
