@@ -36,6 +36,10 @@ On start the panel automatically looks for a Virtual Panel enabled Arduino board
 The main idea of VirtualPanel is to keep things as simple as possible but at the same time create many possibilities.
 There are basically two functions supported by the library: Get data to the panel and receive data from the panel.<br>
 <br>
+**Include and Init**<br>
+The first thing is, of course to copy the VirtualPanel library in the Arduino\libraries directory.
+Then put #include "VirtualPanel.h" in the source of your program and Panel.Init(); in the Setup() section.
+<br>
 **Channels**<br>
 To tell the panel what to do a set of channels to each of the controls is provided. You will find a page for each channel and a specification of the data you can send over the channel.<br>
 Each Panel has its own set of (reserved) channels. In the pages describing each panel you will find a list. The channels are also listed in the wiki sidebar.<br>
