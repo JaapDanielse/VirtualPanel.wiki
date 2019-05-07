@@ -1,4 +1,5 @@
-**GraphPen sets the color and thickness of line and pixel**<br>
+**GraphPen sets the color and thickness of GraphDrawLine and GraphDrawpixel**<br>
+
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
