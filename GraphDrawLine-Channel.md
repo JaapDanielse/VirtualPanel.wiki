@@ -1,4 +1,11 @@
-**GraphDrawLine**<br>
+**With GraphDrawLine you can draw lines on the graph pane.**<br>
+There are two ways to draw a line, one by drawing a line from point to point in one operation.
+The other to draw a multi point line from point to point.
+For the first method a helper function _Line() is available.
+This function uses 4 bytes (Xfrom, Yfrom, Xto, Yto) as input and a unsigned int32 (long) as result. 
+For the second method is a helper function _Point() this takes 2 bytes (X, Y) as input at a unsigned int16 as 
+result. 
+Two additional function _VLine() and _VPoint() map the Y values to GraphValue values to match the difference is in aspect ratio. 
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
@@ -29,6 +36,10 @@ Panel.Send(GraphDrawLine, _Point(X3, Y3));
 ### See also:
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
-[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
+[GraphPen](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphPen-Channel)<br>
+[GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
+[GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)<br>
+[GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
+[GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
+[GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
 [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
