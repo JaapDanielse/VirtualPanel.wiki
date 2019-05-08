@@ -19,7 +19,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 |uint16_t*| Line point: 2x byte(x,y). |
 |uint32_t**| Line: 4x byte (Fx,Fy,Tx,Ty). |
 |[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes pixel color. |
-|[Draw Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Draw-size)| Changes pixel size. |
+|[Pen Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-size)| Changes pixel size. |
 
 ` * Use helper function _Point() or _VPoint()`<br>
 `** Use helper function _Line() or _VLine()`<br>
