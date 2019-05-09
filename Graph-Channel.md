@@ -19,7 +19,7 @@ Panel.Send(Graph, true);
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
+[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
 [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
 [Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel)<br>
 [GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)<br>
