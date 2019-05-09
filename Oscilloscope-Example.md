@@ -5,6 +5,8 @@
 Oscilloscope_QuickReference.pdf:
 https://github.com/JaapDanielse/VirtualPanel/files/3145495/Oscilloscope_QuickReference.pdf
 
+This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega.
+
 ## Reference
 
 ### Trigger mode
