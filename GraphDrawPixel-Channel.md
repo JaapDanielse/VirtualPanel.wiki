@@ -11,7 +11,6 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 |void| Line start. |
 |uint16_t*| Line point: 2x byte(x,y). |
 |[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes pixel color. |
-|[Pen Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-size)| Changes pixel size. |
 ` * Use helper function _Point() or _VPoint()`<br>
 
 
