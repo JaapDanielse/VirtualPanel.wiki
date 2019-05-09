@@ -55,11 +55,11 @@
   * [Pen size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-size)
   * Graph Type
 * Functions
-  * [Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init())
-  * [Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive())
-  * [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())
-  * [Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())
-  * [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())
+  * [Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function)
+  * [Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function)
+  * [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)
+  * [Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)
+  * [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)
   * _Sound()
   * _Point()
   * _Line()
