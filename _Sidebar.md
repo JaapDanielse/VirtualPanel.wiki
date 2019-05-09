@@ -65,7 +65,7 @@
   * _Line()
   * _VPoint()
   * _VLine()
-  * Panel.Delay()
+  * [Panel.Delay()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Delay()-Function)
   * [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 * Examples
   * [Basic Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples)
