@@ -18,6 +18,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
+Panel.Send(GraphText, "$WHITE"); 
 Panel.Send(GraphText, _Point(X, Y)); 
 Panel.Send(GraphText, "My Graph Text"); 
 ```
