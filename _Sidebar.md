@@ -50,9 +50,9 @@
   * InfoTitle
   * InfoText
 * Special strings
-  * [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
-  * [Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
-  * [Pen size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-size)
+  * [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)
+  * [Text Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-Size)
+  * [Pen Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-Size)
   * Graph Type
 * Functions
   * [Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function)
