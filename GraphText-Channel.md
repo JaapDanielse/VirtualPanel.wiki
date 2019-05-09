@@ -9,8 +9,9 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 |Type|Description|
 |:---------|:-----------------------|
 |void| Line start. |
-|uint16_t*| Line point: 2x byte(x,y). |
+|uint16_t*| Set text position on point: 2x byte(x,y).  |
 |string| Text. |
+|[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Sets (next) text color. |
 
 ` * Use helper function _Point() or _VPoint()`<br>
 
