@@ -15,5 +15,6 @@
 | $ORANGE|
 | $RED|
 | $WHITE|
+
 ` * draw only`<br>
-`** Led only`<br>
+`** Led and Graph Label only`<br>
