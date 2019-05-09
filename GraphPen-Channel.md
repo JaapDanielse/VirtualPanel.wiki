@@ -20,7 +20,7 @@ Panel.Send(GraphPen, "$GREEN");
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
+[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
 [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
 [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
 [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)<br>
