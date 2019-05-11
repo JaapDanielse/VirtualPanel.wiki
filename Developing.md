@@ -1,10 +1,9 @@
 # Creating a panel for your experiment
 
 **Quick Reference Guide** (4 pages with the most important data)
-[VirtualPanel_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169469/VirtualPanel_QuickReference.pdf)
-
+[VirtualPanel_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169469/VirtualPanel_QuickReference.pdf)<br>
 **Panel Layout Forms** (to help you design a layout for your panel)
-[PanelLayoutForms.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169472/PanelLayoutForms.pdf)
+[PanelLayoutForms.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169472/PanelLayoutForms.pdf)<br>
 
 ## Getting started
 The first thing is, of course, setting up the library in your Arduino environment.
