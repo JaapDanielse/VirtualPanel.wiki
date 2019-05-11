@@ -1,18 +1,19 @@
+# Creating a panel for your experiment
 
+**Quick Reference Guide** (4 pages with the most important data)
 
+**Panel Layout sheet** (to help you design a layout for your panel)
 
+## Getting started
+The first thing is, of course, setting up the library in your Arduino environment.
+Download the library for GitHub, Unzip and copy the VirtualPanel folder to your Arduino/libraries folder and restart 
+your Arduino IDE (if needed).<br>
+You will find a number of examples in the Arduino/libraries/VirtualPanel/examples. 
+Load the first example (A-Button) See: Documentation page on this, load it in your arduino and start the panel application. You will find this in the VirtualPanel folder named VirtualPanel.exe and ArduinoPort.dll (together the windows application) in the VirtualPanel folder.<br>
+You can start this directly from there or setup a shortcut on a convenient place like your desktop.
+If all goes well the panel will connect to the Arduino which will setup it's layout.<br>
 
-### Getting started
-
-
-
-
-
-
-
-
-### Programming
-
+## Programming
 The main idea of VirtualPanel is to keep things as simple as possible but at the same time create many possibilities.
 There are basically two functions supported by the library: Get data to the panel and receive data from the panel.<br>
 <br>
