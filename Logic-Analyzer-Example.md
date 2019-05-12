@@ -11,8 +11,6 @@ But, although (very) limited in its possibilities (only 4 channels and relativel
 If you get the idea of a Logic Analyzer using this one, it may be time to buy a real one :).<br>
 
 ## Reference
- 
-Controls
 
 ### Capture
 Starts data capture.<br>
