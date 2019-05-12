@@ -10,7 +10,7 @@ It is primarily intended to show the VirtualPanel's possibilities.<br>
 But, although (very) limited in its possibilities this sketch lets you experiment
 with a real working oscilloscope built on just the Arduino hardware. Using a few resistors and a small capacitor
 (_see schematics below_) enhances the possibilities.<br>
-If you get the idea of an oscilloscope using this it may be time to buy a real one :). They are not too expensive.<br>
+If you get the idea of an oscilloscope using this one, it may be time to buy a real one :).<br>
 
 ## Reference
 
