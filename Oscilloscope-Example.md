@@ -2,10 +2,14 @@
 
 ![OscilloscopeQuickRefL](https://user-images.githubusercontent.com/21175753/57192166-aab96900-6f2d-11e9-9f25-e23c43e8606f.png)
 
-Oscilloscope_QuickReference.pdf:
-https://github.com/JaapDanielse/VirtualPanel/files/3145495/Oscilloscope_QuickReference.pdf
+[Oscilloscope_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3170451/Oscilloscope_QuickReference.pdf)
 
 This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega.
+
+Although (very) limited in its possibilities this sketch (in combination with VirtualPanel) lets you experiment
+with a real working oscilloscope built on just the Arduino hardware. Using a few resistors and a small capacitor
+(_see schematics below_) enhances the possibilities.<br>
+If you get the idea of an oscilloscope using this it may be time to buy a real one :). They are not too expensive.<br>
 
 ## Reference
 
