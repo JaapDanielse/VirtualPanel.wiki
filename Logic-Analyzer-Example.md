@@ -2,12 +2,12 @@
 
 ![LogicAnalyzerQuickRefL](https://user-images.githubusercontent.com/21175753/57586726-42085880-74fa-11e9-9ccc-c0e2cf2977c8.png)
 
-[LogicAnalyzer_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3170454/LogicAnalyzer_QuickReference.pdf)
+[LogicAnalyzer_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3170475/LogicAnalyzer_QuickReference.pdf)
 
 This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega.
 
 Although (very) limited in its possibilities (only 4 channels and relatively slow) this sketch (in combination with VirtualPanel) lets you experiment with a real working Logic Analyzer  built on just the Arduino hardware.<br>
-If you get the idea of a Logic Analyzer using this it may be time to buy a real one :). They are not too expensive.<br>
+If you get the idea of a Logic Analyzer using this, it may be time to buy a real one :). They are not too expensive.<br>
 
 
 ## Reference
