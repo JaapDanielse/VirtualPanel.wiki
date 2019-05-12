@@ -14,8 +14,8 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |:---------|:-----------------------|
 |bool| Switches DynamicDisplay event generation on or off. |
 |int16_t| Sets the event interval in ms.* |
-<br>
-`* Default 250 ms.`
+
+` * Default 250 ms.`
 
 **Receive**
 
