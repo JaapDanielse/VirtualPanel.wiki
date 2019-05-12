@@ -19,8 +19,9 @@ The main idea of VirtualPanel is to keep things as simple as possible but at the
 There are basically two functions supported by the library: Get data to the panel and receive data from the panel.<br>
 <br>
 **Include and Init**<br>
-The first thing is, of course to copy the VirtualPanel library in the Arduino\libraries directory.
-Then put #include "VirtualPanel.h" in the source of your program and Panel.Init(); in the Setup() section.<br>
+Put a #include "VirtualPanel.h" statement in top of the source of your program to include the library into your program.
+Now you need to initialize the library port object by adding Panel.Init(); in the Setup() section.<br>
+The connection with the port uses the underlying ArduinoPort library. For use with virtual panel this is initialized on 115200 baud on serial port 0 (the one connected to USB).<br>
 <br>
 **Channels**<br>
 To tell the panel what to do a set of channels to each of the controls is provided. You will find a page for each channel and a specification of the data you can send over the channel.<br>
@@ -78,13 +79,51 @@ Ok, it is no more than a button controlling a led and a display-line.
 It is also real small in terms of code lines (40).
 You can find this program in the Examples directory of the Arduino VirtualPanel Library together 
 with a whole list of other examples and showcases.<br>
-The last includes a set of limited but functional instruments such as a Frequency counter, an Oscilloscope and a Logic Analyzer.
-The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266 and ESP32.
+The last includes a set of limited but functional instruments such as a Frequency counter, an Oscilloscope and a Logic Analyzer.<br>
+
+### Best practices
+I found that starting with the basics of whatever experiment you want to do is often easier using just the Serial Monitor.
+Once you have this running adding control using the panel is straight forward.<br>
+As an example this color mixer using a NeoPixel (multicolor LED).
+
+```C
+#include <Adafruit_NeoPixel.h> // NeoPixel library
+
+#define NEOPIXPIN 14 // NeoPixels Data pin
+#define NEOPIXCNT 1  // NeoPixels Pixel Count
+
+Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NEOPIXCNT, NEOPIXPIN, NEO_GRB + NEO_KHZ800);
+
+void setup() {
+  pixels.begin(); // Init NeoPixel library.
+  pixels.setPixelColor(0, pixels.Color(255,0,0)); // Output the pixel values (R,G,B) So just red here.
+  pixels.show(); // Show 
+}
+
+void loop() {
+}
+```
+
+This is a good starting point to set up a panel and define the control you want. Everything works and 
+it is apparent what kind of control is desirable and how to set this up.<br>
+I made a panel with an on/off button, three sliders (R,G,B) and a display showing the values including 
+a overall brightness value. I will post the result elsewhere but you can imagine what it looks like.<br>
+ 
+To help you design a suitable panel layout you can use the Panel Layout Forms (top of this page).<br>
+
 
 ### See also:
 
-* [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
-* [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
-* [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
-* [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)
-* [Info-Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
+* [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
+* [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
+* [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
+* [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)
+* [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls)
+* [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel-Controls)
+* [Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function)
+* [Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function)
+* [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)
+* [Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)
+* [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)
+
+
