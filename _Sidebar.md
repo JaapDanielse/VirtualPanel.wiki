@@ -37,8 +37,9 @@
   * [GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
   * [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
   * [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
-* [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)
 * [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
+* [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
+* Monitor Panel Channels
   * Monitor
   * MonitorField_'x'
   * MonitorLogPanel
@@ -47,9 +48,12 @@
   * MinMonitorInput_'x'
   * MaxMonitorInput_'x'
 * [Info-Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
+* [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls)
+* Info Panel Channels
   * Info
   * InfoTitle
   * InfoText
+* [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel-Controls)
 * Special strings
   * [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)
   * [Text Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-Size)
