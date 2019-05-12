@@ -53,7 +53,7 @@
   * Info
   * InfoTitle
   * InfoText
-* [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel-Controls)
+* [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)
 * Special strings
   * [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)
   * [Text Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-Size)
