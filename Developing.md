@@ -96,8 +96,8 @@ Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NEOPIXCNT, NEOPIXPIN, NEO_GRB + NEO
 
 void setup() {
   pixels.begin(); // Init NeoPixel library.
-  pixels.setPixelColor(0, pixels.Color(255,0,0)); // Output the pixel values (R,G,B) So just red here.
-  pixels.show(); // Show 
+  pixels.setPixelColor(0, pixels.Color(255,0,0)); // Output. (R,G,B) So just red here.
+  pixels.show(); // Show on the (Led) pixel
 }
 
 void loop() {
