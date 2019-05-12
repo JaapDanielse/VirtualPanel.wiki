@@ -70,6 +70,7 @@
   * _Line()
   * _VPoint()
   * _VLine()
+  * _FString()
   * [Panel.Delay()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Delay()-Function)
   * [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 * Examples
