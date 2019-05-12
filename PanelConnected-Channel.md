@@ -1,4 +1,4 @@
-** On connection the panel generates a (void) PannelConnected event **<br>
+**On connection the panel generates a (void) PannelConnected event**<br>
 This allows the Arduino to initialize the panel.<br>
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
