@@ -15,7 +15,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |bool| Switches DynamicDisplay event generation on or off. |
 |int16_t| Sets the event interval in ms.* |
 <br>
-* Default 250 ms.
+`* Default 250 ms.`
 
 **Receive**
 
@@ -39,7 +39,7 @@ PanelCallback(event, type) {
 
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
-[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
+[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)<br>
+[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
 [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
