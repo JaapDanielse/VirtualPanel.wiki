@@ -5,8 +5,9 @@
 [Oscilloscope_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3170451/Oscilloscope_QuickReference.pdf)
 
 This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega.
+It is primarily intended to show the VirtualPanel's possibilities.<br>
 
-Although (very) limited in its possibilities this sketch (in combination with VirtualPanel) lets you experiment
+But, although (very) limited in its possibilities this sketch lets you experiment
 with a real working oscilloscope built on just the Arduino hardware. Using a few resistors and a small capacitor
 (_see schematics below_) enhances the possibilities.<br>
 If you get the idea of an oscilloscope using this it may be time to buy a real one :). They are not too expensive.<br>
@@ -31,11 +32,11 @@ Pause is automatically invoked by single  event trigger mode.<br>
 
 ### Input Attenuation (V/div)
 Selectable settings are 100, 200, 500 mV and 1* or 2 V/div.<br>
-*default
+`*default`<br>
 
 ### Time Base (t/div)
 Select the displayed time per division: 1, 2, 5, 10*, 20, 50, 100, 200 or 500 ms and 1, 2 or 5 s per division.<br>
-*default
+`*default`<br>
 
 ### Position (x/y)
 Position wave in frame vertical and set frame in time (shift)<br>
