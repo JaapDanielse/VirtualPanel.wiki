@@ -1,4 +1,4 @@
-**To set colors on Display, Button, Led, GraphButton, GraphText, ,GraphPen, GraphValue and GraphLabel a set of color codes is available.**
+Color special strings can be used to set colors on Display, Button, Led, GraphButton, GraphText, ,GraphPen, GraphValue and GraphLabel <br>
 
 |Color name|
 |:----------|
