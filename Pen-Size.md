@@ -1,0 +1,13 @@
+Pen size special string can be used for GraphDrawLine and GraphValue.
+
+|size string|meaning |
+|------|---------------------|
+|$1PX| One pixel line width|
+|$2PX| Two pixel line width|
+|$3PX| Three pixel line width|
+|$4PX| Four pixel line width|
+
+
+### See also
+[GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)<br>
+[GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
