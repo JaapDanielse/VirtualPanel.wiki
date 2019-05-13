@@ -25,7 +25,6 @@
 * Graph Panel Channels
   * [Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel)
   * [GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)
-  * [GraphPen](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphPen-Channel)
   * [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)
   * [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)
   * [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)
