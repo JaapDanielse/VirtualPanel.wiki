@@ -1,34 +1,45 @@
 ### Graph (panel)
+Panel itself can be set visible and invisible from the sketch.<br>
 Reserved Channel: [Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel)
 <br>
 
-
 ### Grid
+On the graph pane a grid can be activated to give visual aid to displayed graph values.
+The graph is defined in the number of vertical divisions. The horizontal divisions are calculated 
+to be as close to square as possible. In practice this means the vertical count times 1.2 gives the horizontal count.
+e.g.5 vertical means 6 horizontal.<br>
 Reserved Channel: [GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)
 <br>
 
 ### Graph values
+
 Reserved Channel: 
 [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel),
 [GraphValueCount_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValueCount_'x'-Channel)
 <br>
 
 ### Captions
+To give easy access to text in the graph there are two fixed text positions: top left and bottom left of the graph pane.
+Next to this text can be placed through GraphText. 
 Reserved Channel: 
 [GraphCaption_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphCaption_'x'-Channel)
 <br>
 
 ### Labels
+Labels are display sections that can be selected on the graph panel. The labels can be associated to a graph by setting a color bar in the front.<br>
 Reserved Channel: 
 [Graph_Label_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph_Label_'x'-Channel)
 <br>
 
 ### Buttons
+Similar to the buttons in the main panel.<br>
 Reserved Channel: 
 [GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
 <br>
 
 ### Drawing (point, Line, Text)
+Next to the graph functions there are drawing functions. This include writing a line section, writing consecutive line points, a single pixel and a text on a specific place on the pane.<br>
+A set of helper functions aid in packing point or line coordinates in one data structure.<br>
 Reserved Channels: 
 [GraphPen](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphPen-Channel),
 [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel),
@@ -38,6 +49,7 @@ Reserved Channels:
 
 ### Click
 Reserved Channels:
+Clicking the mouse in the graph pane generates events in the sketch that can be used to draw or measure (see: oscilloscope and Logic analyzer examples).<br>
 [GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel),
 [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel),
 [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
