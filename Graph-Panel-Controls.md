@@ -12,7 +12,8 @@ Reserved Channel: [GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/
 <br>
 
 ### Graph values
-
+The graph panel supports 5 simultaneous graphs and two _types_ of graph: Static, displayed when all values are transferred and rolling: which moves from left to right as values come in. All values are bytes (0-255). The number of values from left to right can be set.
+Sending a color string as value will set the graph color.
 Reserved Channel: 
 [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel),
 [GraphValueCount_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValueCount_'x'-Channel)
