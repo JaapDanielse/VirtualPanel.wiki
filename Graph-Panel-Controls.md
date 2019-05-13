@@ -1,3 +1,8 @@
+### Panel Overview
+Overview of the graph panel controls. Channel names in blue.
+
+![GraphPanel-i](https://user-images.githubusercontent.com/21175753/57582174-bffc3d80-74c1-11e9-8c91-42ed958e73b2.png)
+
 ### Graph (panel)
 Panel itself can be set visible and invisible from the sketch.<br>
 Reserved Channel: [Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel)
