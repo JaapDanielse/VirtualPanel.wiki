@@ -4,9 +4,9 @@ The function declaration is:<br>
 `  Panel.Sendf( int Channel-ID, char *format, ..);`
 
 The output is always a string which is sent to the specified channel.<br>
-Sendf uses the standard printf formatting convention.
+Sendf uses the standard printf formatting convention but with some limitations:
 
-_%[flags][width][length]specifier_
+_%[flags][width]specifier_
 
 **specifiers**
 
@@ -30,25 +30,23 @@ _%[flags][width][length]specifier_
 | 0 | pad zero’s|
 <br>
 
-Float is not supported on AVR (Uno, Nano, Mega … )<br>
-Then use: **dtostrf()**<br>
-`char outstr[10];`
-`dtostrf(floatNumber, length, decimals, outstr);`<br>
-and Panel.sendf using “%s”<br>
+Sendf("%d", 10);    >  10
+Sendf("%04d", 10);  >  0010
+Sendf("%+04d", 10); >  +0010
 
+The float (%f) is not supported on AVR (Uno, Nano, Mega … ) architecture.<br>
+To print a float use Send(); or translate to a string using the standard dtostrf() function.<br>
 
-Or the **_FString()** helper function.
-`char * _FString(floatNumber, length, decimals);`<br>
-again with Panel.sendf using “%s”
+Within VirtualPanel a helper function is available that wraps dtostrf() as a char * function that can be used 
+directly in the Sendf(). Furthermore it implements leading zero's instead of spaces.<br>
 
-**Example:**
-`Panel.Sendf(Display_1, “Value %s” , _FString(FloatValue, 5, 2);`
-Prints FloatValue using 5 chars, 3 of which are a ‘.’ and 2 decimals.<br>
+`Panel.Sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2);   >  "Value  0123.45"`  
+Note that the "." count sin the string length.
 
 ### F() Macro
 In both Send() and Sendf() the F() macro for strings is allowed. This will force the string to be placed in program memory.
-**Example:**
-Panel.Sendf(Display_1, F(“Value %d”), 10);
+
+`Panel.Sendf(Display_1, F(“Value %d”), 10);`
 
 ### Examples:
 
