@@ -63,7 +63,7 @@ Panel.Sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2); // output
 ```
 
 ### See also:
-[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)
-[_FString()](https://github.com/JaapDanielse/VirtualPanel/wiki/_FString()-Function)
-[F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
+[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[_FString()](https://github.com/JaapDanielse/VirtualPanel/wiki/_FString()-Function)<br>
+[F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)<br>
 
