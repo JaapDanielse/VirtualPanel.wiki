@@ -1,7 +1,7 @@
 The Panel.Sendf() function alows you to send formatted string data to the Panel.
 The function declaration is:<br>
 
-`  Panel.Sendf( int Channel-ID, char *format, ..);`
+`  Panel.Sendf( int Channel-ID, char *format, ...);`
 
 The output is always a string which is sent to the specified channel.<br>
 
@@ -44,7 +44,7 @@ directly in the Sendf(). Furthermore it implements leading zero's instead of spa
 
 `char * _FString(floatNumber, StringSize, Decimals)`
 
-Example: `Panel.Sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2);` results in "Value  0123.45"`  
+So `Panel.Sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2);` results in "Value  0123.45"  
 Note that the "." count sin the string length.
 
 ### F() Macro
@@ -58,12 +58,12 @@ In both Send() and Sendf() the F() macro for strings is allowed. This will force
 Panel.Sendf (Display_1, “Test %d”, 10) // output: Test 10
 Panel.Sendf(Display_1, “Test %03d”, 10) // output: Test 010
 Panel.Sendf(Display_1, “Test %+d”, 10) // output: Test +10
-Panel.Sendf(Display_1, F(“Value %d”), 10); // output Value 10
-Panel.Sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2); // output Value  0123.45
+Panel.Sendf(Display_1, F(“Value %d”), 10); // output: Value 10
+Panel.Sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2); // output: Value  0123.45
 ```
 
 ### See also:
 [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)
-[Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)
-
+[_FString()](https://github.com/JaapDanielse/VirtualPanel/wiki/_FString()-Function)
+[F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 
