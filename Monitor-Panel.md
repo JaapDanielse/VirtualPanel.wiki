@@ -1,5 +1,6 @@
-Monitor
+The Monitor panel supports an extra set of small displays (monitor fields) which are very convenient for debugging purposes.
+Next to these a log pane is available which can be addressed separately.
 
 ![MonitorPanel](https://user-images.githubusercontent.com/21175753/57582200-35680e00-74c2-11e9-98bf-cc76cc39b50c.png)
 
-
+The conten of the log pane can be "hold" and written to a file using fixed butons<br>
