@@ -59,7 +59,7 @@ Panel.Sendf (Display_1, “Test %d”, 10) // output: Test 10
 Panel.Sendf(Display_1, “Test %03d”, 10) // output: Test 010
 Panel.Sendf(Display_1, “Test %+d”, 10) // output: Test +10
 Panel.Sendf(Display_1, F(“Value %d”), 10); // output: Value 10
-Panel.Sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2); // output: Value  0123.45
+Panel.Sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2); // : Value  0123.45
 ```
 
 ### See also:
