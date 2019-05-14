@@ -42,7 +42,7 @@ PanelCallback(event, type) {
 
 ### See also:
 [MonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInput_'x'-Channel)<br>
-[MinMonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinMonitorInput_'x'-Channel)<br>
+[MonitorInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInputLabel_'x'-Channel)<br>
 [MaxMonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxMonitorInput_'x'-Channel)<br>
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
 [Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
