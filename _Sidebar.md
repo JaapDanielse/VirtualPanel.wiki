@@ -49,9 +49,9 @@
 * [Info-Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)
 * [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls)
 * Info Panel Channels
-  * Info
-  * InfoTitle
-  * InfoText
+  * [Info](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Channel)
+  * [InfoTitle](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoTitle-Channel)
+  * [InfoText](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoText-Channel)
 * [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)
 * Special strings
   * [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)
