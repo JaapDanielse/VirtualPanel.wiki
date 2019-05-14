@@ -10,7 +10,7 @@ it can be activated as non-volatile it remains visible all the time.<br>
 The input maintains the type sent to it and checks if the value is valid for its type.<br>
 When a value is invalid the value it is displayed in red.<br>
 
-_Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+_Reserved to the [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)_
 
 ### Channel data:
 
