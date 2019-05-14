@@ -6,6 +6,10 @@ It can however, if needed be called from other parts of your application. For th
 [Panel.Delay()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Delay()-Function) function.<br>
 The receive function must be called on a regular basis to enable control from the panel.
 
+### Declaration
+
+`void Panel.Receive();`
+
 ### Example
 
 ```C
