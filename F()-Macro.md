@@ -1,0 +1,13 @@
+For both the send() and sendf() functions, overloads have been created to support the standard Arduno F() macro
+for strings. This will allow you to maintain string data in the program memory rather than in the ram memory.
+
+### Example:
+
+`Panel.Sendf(Display_1, F(“Value %d”), 10);`
+
+
+### See also:
+
+[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)<br>
+[Adafruit Learn](https://learn.adafruit.com/memories-of-an-arduino/optimizing-sram)<br>
