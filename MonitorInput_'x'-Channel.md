@@ -3,7 +3,7 @@ The panel has 6 Inputs each with their own channel (MonitorInput_1 - MonitorInpu
 These allow input of numbers or text. Using additional channels the input label, minimum - and maximum values or string length can be set.<br>
 The inputs each overlap their corresponding Field: MonitorInput_1 overlaps MonitorField_1<br>
 
-![image](https://user-images.githubusercontent.com/21175753/57720612-7e66c080-7682-11e9-9b8c-7833d0d8e67a.png)
+![image](https://user-images.githubusercontent.com/21175753/57720772-d4d3ff00-7682-11e9-8c0e-7fc01831823c.png)<br>
 
 An input can be activated as volatile (it disappears when a value is submitted or cancelled) or 
 it can be activated as non-volatile it remains visible all the time.<br>
@@ -62,5 +62,5 @@ PanelCallback(event, type) {
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
 [Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
-[Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
-[Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
+[Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)<br>
+[Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)<br>
