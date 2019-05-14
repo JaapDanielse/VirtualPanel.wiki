@@ -1,5 +1,6 @@
 The Panel.Sendf() function alows you to send formatted string data to the Panel.
-The function declaration is:<br>
+
+### Declaration
 
 `  Panel.Sendf( int Channel-ID, char *format, ...);`
 
