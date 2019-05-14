@@ -1,0 +1,66 @@
+**Controls visibility, of MonitorInputs on the monitor panel**<br>
+The panel has 6 Inputs each with their own channel (MonitorInput_1 - MonitorInput_6).<br>
+These allow input of numbers or text. Using additional channels the input label, minimum - and maximum values or string length can be set.<br>
+The inputs each overlap their corresponding Field: MonitorInput_1 overlaps MonitorField_1<br>
+
+![image](https://user-images.githubusercontent.com/21175753/57720612-7e66c080-7682-11e9-9b8c-7833d0d8e67a.png)
+
+An input can be activated as volatile (it disappears when a value is submitted or cancelled) or 
+it can be activated as non-volatile it remains visible all the time.<br>
+The input maintains the type sent to it and checks if the value is valid for its type.<br>
+When a value is invalid the value it is displayed in red.<br>
+
+_Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+
+### Channel data:
+
+**Send**
+
+|Type|Description|
+|:---------|:-----------------------|
+|bool| Sets button non-volatile (true) or volatile (false*). |
+|number**| Sets input initial value. |
+|string| Sets input initial text. |
+
+`  * Default`<br>
+` ** The sent type is maintained when submitted `<br>
+
+
+**Receive** 
+
+|Type|Description|
+|:---------|:-----------------------|
+|void| When input is cancelled. |
+|number*| When Input is submitted. |
+|string*| When Input is submitted. |
+
+` * Same as input`<br>
+
+### Example:
+
+```C
+Panel.Send(MonitorInput_1, true); // set non-volatile
+Panel.Send(MonitorLabel_1, "Frequency (Hz)"); // set label
+Panel.Send(MinMonitorInput_1, (int16_t)1); // set minimum value
+Panel.Send(MaxMonitorInput_1, (int16_t)10000); // set maximum value
+Panel.Send(MonitorInput_1, (int16_t)1000); // set initial value
+
+PanelCallback(event, type) {
+  switch (event) {
+    case MonitorInput_1:
+      if (type==vp_void) Panel.Send(Display_1, "Input cancelled");
+      if (type==vp_int) Panel.Sendf(Display_1, "Frequency %d Hz", Panel.vpr_int);
+      break;
+  }
+}
+```
+
+### See also:
+[MonitorInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInputLabel_'x'-Channel)<br>
+[MinMonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinMonitorInput_'x'-Channel)<br>
+[MaxMonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxMonitorInput_'x'-Channel)<br>
+[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
+[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
+[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
+[Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
+[Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
