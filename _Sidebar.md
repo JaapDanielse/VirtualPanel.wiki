@@ -57,7 +57,7 @@
   * [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)
   * [Text Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-Size)
   * [Pen Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-Size)
-  * [Graph Type](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph Type)
+  * [Graph Type](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Type)
 * Functions
   * [Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function)
   * [Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function)
