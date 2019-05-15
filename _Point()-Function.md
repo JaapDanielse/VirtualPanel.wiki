@@ -1,4 +1,4 @@
-The _Point function allows you to pack an X (byte) and a Y (byte) into a unsigned int (uint16_t) to enable sending a point coordinate as one entity.
+The _Point function allows you to pack the X an Y values (byte) into a unsigned int (uint16_t) to enable sending a point coordinate as one entity.
 
 ### Declaration
 
@@ -7,8 +7,9 @@ The _Point function allows you to pack an X (byte) and a Y (byte) into a unsigne
 ### Example
 
 ```C
-byte X=10, Y=5;
-Panel.Send(GraphPixel, _Point( X, Y); // 
+byte X=10;
+byte Y=5;
+Panel.Send(GraphPixel, _Point(X, Y); // Set a pixel on 10, 5
 ```
 
 ### See also
