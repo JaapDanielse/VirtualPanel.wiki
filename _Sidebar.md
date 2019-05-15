@@ -2,11 +2,17 @@
 * [Developing](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing)
 * [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
 * Application Control Channels
+
+* <details><summary>Application Control Channels</summary>
+
   * [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)
   * [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset-Channel)
   * [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
   * [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
   * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
+
+</details>
+
 * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
 * [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
 * Main Panel Channels
