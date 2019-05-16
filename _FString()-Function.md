@@ -11,7 +11,7 @@ The length property includes the '.' an the decimals.<br>
 
 ```C
 float FloatValue = 123.456
-Panel.Sendf(Display_1, “Value %s”, _FString(FloatValue, 7, 2);  // output: 0123.45
+Panel.Sendf(Display_1, “Value %s”, _FString(FloatValue, 7, 2);  // output: "Value 0123.45"
 ```
 Prints FloatValue using 5 chars, 3 of which are a ‘.’ and 2 decimals
 
