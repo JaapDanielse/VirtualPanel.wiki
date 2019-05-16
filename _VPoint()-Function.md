@@ -10,7 +10,7 @@ In this function however the Y value is mapped to a GraphValue coordinate (0-255
 ```C
 byte X=10;
 byte Y=5;
-Panel.Send(GraphPixel, _Point(X, Y); // Set a pixel on 10, 5
+Panel.Send(GraphPixel, _VPoint(X, Y); // Set a pixel on 10, 5
 ```
 
 ### See also
