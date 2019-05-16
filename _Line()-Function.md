@@ -16,4 +16,5 @@ Panel.Send(GraphLine, _Line(XFrom, YFrom, XTo, YTo); // Draw a line from 10, 10 
 
 ### See also
 
+[GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
 [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
