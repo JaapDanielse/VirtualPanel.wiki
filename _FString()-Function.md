@@ -2,6 +2,7 @@ Helper function to translate a float to a string.
 This function is a wrapper for the standard dtostrf() funtcion but since it has  a char pointer output it can be used directly in Panel.Sendf(). Furthermore instead of preceding spaces it delivers preceding zero's<br>
 If the length value is set to 0 it will simply print the value without preceing zero's. 
 The length property includes the '.' an the decimals.<br>
+__FString() cannot be used on DUE_
 
 ### Declaration
 
