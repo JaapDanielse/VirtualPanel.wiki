@@ -93,7 +93,7 @@ New components:<br>
 ***
 
 ### Clock (G)
-Bit of a side-step to demonstrate the use of the real time in a Sketch using VirtualPanel as time source.
+Bit of a side-step to demonstrate the use of the real time in a Sketch using VirtualPanel as time source.<br>
 New components:<br>
 * Requesting a Unix timestamp (`UnixTime` (channel))
 * Receiving and using a Unix timestamp using (`UnixTime` (channel) and `TimeLib.h` (library))
@@ -103,17 +103,26 @@ New components:<br>
 ***
 
 ### Rolling Graph (H)
-* [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)
-* [Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel)
-* [GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)
-* [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)
-* [GraphValueCount_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValueCount_'x'-Channel)
-* [GraphCaption_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphCaption_'x'-Channel)
-* [GraphLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphLabel_'x'-Channel)
-* [GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
+This example demonstrates how to setup the graph panel and export (sensor) data to the graph.
+
+New components:<br>
+* Setup graph grid
+* define the number of values in a graph
+* Setting the graph color
+* Write text to the Graph captions
+* Send values to a graph
+
+[Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls),
+[Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel),
+[GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel),
+[GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel),
+[GraphValueCount_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValueCount_'x'-Channel),
+[GraphCaption_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphCaption_'x'-Channel),
+[GraphLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphLabel_'x'-Channel)
 
 ### Static Graph (I)
 * [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)
+* [GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
 
 ***
 
