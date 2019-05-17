@@ -12,6 +12,7 @@ The main components:
 * Receiving data (`Panel.Receive();` and `PannelCallback();`)
 * Setting up the panel layout (`PannelConnected `(event))
 * Sending data to the panel (`Panel.Send();` using `ApplicationName, Display_1, Button_3, Led_1` (channels))
+The panel itself just has one button which controls the "process" which is just generating a random number which is displayed on one of the panel's displays.
 
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls),
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls),
@@ -27,6 +28,9 @@ The main components:
 
 
 ### Slider (B)
+Same application as Button but extend with a slider which controls a multiplication factor.<br>
+New components:<br>
+
 * [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)
 * [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-Channel)
 
