@@ -28,19 +28,37 @@ The panel itself just has one button which controls the "process" which is just 
 
 
 ### Slider (B)
-Same application as Button but extend with a slider which controls a multiplication factor.<br>
+Extends the Button example with a slider which controls a multiplication factor.<br>
 New components:<br>
+* Setting a slider control name ( `Slider_1` (channel))
+* Setting a slider max value ( `MaxSlider_1` (channel))
+* Getting a value from a slider ( `Panel.vpr_int` (panel public var))
 
-* [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)
-* [MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-Channel)
+[Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel), 
+[MaxSlider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxSlider_'x'-Channel)
 
 
 ### DynamicDisplay (C)
-* [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
+Maybe at first glance a bit of a strange construction, but born out of exeperience.
+Reading sensor data and sending it to a display often is real fast and can threaten to congest your USB-serial connection.
+The DynamicDisplay construction is a timed event that request a display update from the Panel Application.<br>
+New components:<br>
+* Activating Dynamic display (`DynamicDisplay` (channel))
+* Receiving and handling  Dynamic display request(`DynamicDisplay` (event))
+A similar construction for static events (changes because of a button clicked or a slider moved can be caught
+in a standard pattern. 
+* See the `StaticChange();` function call in PannelCallback()
 
-***
+[DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
 
 ### Monitor and Info (D)
+VirtualPanel has an extra panel called monitor providing extra 
+display space. It comes particularly handy when debugging.
+In the monitor panel is also a scrollbox for logging-like purposes.
+The contents of the scroll box can bes saved to file.
+The info panel is to provide info on the experiment
+(function, which pins are used for what etc.
+
 * [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
 * [Monitor](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Channel)
 * [MonitorField_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorField_'x'-Channel)
@@ -53,18 +71,34 @@ New components:<br>
 ***
 
 ### Beep (E)
-* [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
+Beep allows you to create a sound with a specified frequency and duration.<br>
+New components:<br>
+* Invoking a sound using (`Beep` (channel))
+
+[Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
 
 ### Input (F)
-* [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)
-* [PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel)
-* [MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel)
-* [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)
+Extends the Beep example by using an Input to set the frequency and duration.
+Input provides a way to type in a value or text and send it to the Arduino.<br>
+New components:<br>
+* Initializing a Input using (`PanelInput_1` (channel))
+* Setting a label on the input using (`PanelInputLabel_1`(channel))
+* Setting minimum and maximum input value using (`MinPanelInput` and `MaxPanelInput` (channels))
+
+[PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel),
+[PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel),
+[MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel),
+[MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel),
 
 ***
 
 ### Clock (G)
-* [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
+Bit of a side-step to demonstrate the use of the real time in a Sketch using VirtualPanel as time source.
+New components:<br>
+* Requesting a Unix timestamp (`UnixTime` (channel))
+* Receiving and using a Unix timestamp using (`UnixTime` (channel) and `TimeLib.h` (library))
+
+[UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
 
 ***
 
