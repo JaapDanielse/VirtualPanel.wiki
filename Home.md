@@ -23,12 +23,11 @@ The VirtualPanel application features 5 panels with different functions:
 * [Message Log Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel)<br>
   Messages log of communication between Arduino and VirtualPanel.
 
-The Main Panel and Graph Panel feature a predefined set of controls that can be selected from the Arduino.<br>
-The Monitor- and Info Panel have a defined appearance where the the Arduino controls the content.<br>
+The Main Panel and Graph Panel feature a predefined set of controls that can be selected from the Arduino.
+The Monitor- and Info Panel have a defined appearance where the the Arduino controls only the content.
 The Message Log Panel simply log all messages.<br>
 
-This setup is, of course, a choice which might not create the most elegant UI, but it is simple and fast to implement. 
-And it is, in many cases, a better solution than the Serial Monitor.<br>
+This setup is, of course, a choice which might not create the most elegant UI, but it is simple and fast setup in the Arduin sketch. And it is, in many cases, a better solution than the Serial Monitor.<br>
 <br>
 On start the panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
 The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266 and ESP32.
