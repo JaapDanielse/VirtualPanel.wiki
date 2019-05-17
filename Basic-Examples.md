@@ -110,7 +110,7 @@ New components:<br>
 ***
 
 ### Clock (G)
-Bit of a side-step to demonstrate the use of the real time in a Sketch using VirtualPanel as time source.<br>
+Bit of a side-step to demonstrate the use of the real time in a Sketch using VirtualPanel as time source. The Time library can be downloaded from  [Time Arduino Libraries](https://www.arduinolibraries.info/libraries/time) <br>
 New components:<br>
 * Requesting a Unix timestamp (`UnixTime` (channel))
 * Receiving and using a Unix timestamp using (`UnixTime` (channel) and `TimeLib.h` (library))
