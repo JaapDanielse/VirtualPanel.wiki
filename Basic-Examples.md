@@ -55,18 +55,28 @@ in a standard pattern.
 VirtualPanel has an extra panel called monitor providing extra 
 display space. It comes particularly handy when debugging.
 In the monitor panel is also a scrollbox for logging-like purposes.
-The contents of the scroll box can bes saved to file.
+New components:<br>
+* Activating The monitor panel (`Monitor` (channel))
+* Sending data to a monitor field (`MonitorField_1` (channel))
+* Sending data to the monitor log panel (`MonitorLogPanel` (channel))
+* Activating The monitor panel (`DynamicDisplay` (channel))
+
 The info panel is to provide info on the experiment
 (function, which pins are used for what etc.
+* Activating The Info panel (`Info` (channel))
+* Setting the Info Panel Title (`InfoTitle` (channel)) also clears the text
+* Sending textlines Info text field (`InfoText` (channel))
 
-* [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
-* [Monitor](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Channel)
-* [MonitorField_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorField_'x'-Channel)
-* [MonitorLogPanel](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorLogPanel-Channel)
-* [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls)
-* [Info](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Channel)
-* [InfoTitle](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoTitle-Channel)
-* [InfoText](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoText-Channel)
+Sending a valid url results in a link.<br.
+
+[Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls),
+[Monitor](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Channel),
+[MonitorField_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorField_'x'-Channel),
+[MonitorLogPanel](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorLogPanel-Channel),
+[Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls),
+[Info](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Channel),
+[InfoTitle](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoTitle-Channel),
+[InfoText](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoText-Channel)
 
 ***
 
@@ -109,6 +119,7 @@ New components:<br>
 * Setup graph grid
 * define the number of values in a graph
 * Setting the graph color
+* Setting the graph line width
 * Write text to the Graph captions
 * Send values to a graph
 
@@ -121,19 +132,49 @@ New components:<br>
 [GraphLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphLabel_'x'-Channel)
 
 ### Static Graph (I)
-* [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)
-* [GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
+This example demonstrates the static graph which only renders after receiving all values.<br>
+New components:<br>
+* Setup static graph
+* sending values to a static graph
+
+[GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel),
+[GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
 
 ***
 
 ### Draw (J)
-* [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)
-* [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)
-* [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)
+Draw lines and pixels on the graph panel. <br>
+New components:<br>
+* Send a point
+* Send a line
+* Send a line from points
+
+[GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel),
+[GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel),
+[GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)
 
 ### Point Click (K)
-* [GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
-* [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
-* [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
+Receive mouse click positions in the sketch.
+
+New components:<br>
+* Setup to receive a mouse click, a mouse right click and a double click
+* Receive and handle a mouse clickpoint.
+
+[GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel),
+[GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel),
+[GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
+
+### AVR (L)
+A set of showcases / examples to demonstrate how far you can take the panel<br>
+These only work on the AVR processor architecture  (UNO, Nano, Mega...)<br>
+Each example has it's own wiki page:<br>
+[Basic Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples),
+[Frequency Counter](https://github.com/JaapDanielse/VirtualPanel/wiki/Frequency-Counter-Example),
+[Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example),
+[Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
+
+
+
+
 
 
