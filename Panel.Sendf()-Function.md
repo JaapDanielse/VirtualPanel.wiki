@@ -42,6 +42,8 @@ To print a float use Send(); or translate to a string using the standard dtostrf
 
 Within VirtualPanel a helper function is available that wraps dtostrf() as a char * function that can be used 
 directly in the Sendf(). Furthermore it implements leading zero's instead of spaces.<br>
+_The _FString() function cannot be used on Arduino DUE_
+
 
 `char * _FString(floatNumber, StringSize, Decimals)`
 
@@ -49,7 +51,7 @@ So `Panel.Sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2);` resu
 Note that the "." count sin the string length.
 
 ### F() Macro
-In both Send() and Sendf() the F() macro for strings is allowed. This will force the string to be placed in program memory.
+In both Send() and Sendf() the F() macro for strings is allowed. This will force the string to be placed in program memory. _The F() macro cannot be used on Arduino DUE_
 
 `Panel.Sendf(Display_1, F(“Value %d”), 10);`
 
