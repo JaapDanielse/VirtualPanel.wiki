@@ -1,15 +1,29 @@
+
+
+### Tutorial
+These examples have been set up as a small tutorial to guide you trough the basics.
+Hence the letters. Horizontal bars indicate sections where the examples build on the previous ones.
+
 ### Button (A)
-* [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
-* [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
-* [Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function)
-* [Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function)
-* [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)
-* [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)
-* [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)
-* [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
-* [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
-* [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
-* [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
+A very basic example just to demonstrate how the basics work.
+The main components:
+* Including the library (`#include "VirtualPanel.h"`)
+* Initializing the panel communications (`Panel.Init();`)
+* Receiving data (`Panel.Receive();` and `PannelCallback();`)
+* Setting up the panel layout (`PannelConnected `(event))
+* Sending data to the panel (`Panel.Send();` using `ApplicationName, Display_1, Button_3, Led_1` (channels))
+
+[Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls),
+[Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls),
+[Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function),
+[Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function),
+[PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel),
+[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function),
+[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function),
+[ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel),
+[Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel),
+[Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel),
+[Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
 
 
 ### Slider (B)
@@ -20,6 +34,7 @@
 ### DynamicDisplay (C)
 * [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
 
+***
 
 ### Monitor and Info (D)
 * [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
@@ -31,6 +46,8 @@
 * [InfoTitle](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoTitle-Channel)
 * [InfoText](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoText-Channel)
 
+***
+
 ### Beep (E)
 * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
 
@@ -40,8 +57,12 @@
 * [MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel)
 * [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)
 
+***
+
 ### Clock (G)
 * [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
+
+***
 
 ### Rolling Graph (H)
 * [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)
@@ -55,6 +76,8 @@
 
 ### Static Graph (I)
 * [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)
+
+***
 
 ### Draw (J)
 * [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)
