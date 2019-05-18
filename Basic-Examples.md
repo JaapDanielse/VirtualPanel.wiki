@@ -171,7 +171,17 @@ New components:<br>
 [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel),
 [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
 
-### AVR (L)
+### FMacro (L)
+Duplicate of D-Monitor-Info but using the F() macro.<br>
+_This example will not work on Arduino Due._<br>
+If you compare the Global variable bytes this sketch will use approximately 18% where D-Monitor-Info will use 34%
+
+New components:<br>
+* PanelSendf in combination with the F() macro `Panel.Sendf(F("Value %d"), Value);`
+
+[F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
+
+### AVR (M)
 A set of showcases / examples to demonstrate how far you can take the panel<br>
 These only work on the AVR processor architecture  (UNO, Nano, Mega...)<br>
 Each example has it's own wiki page:<br>
