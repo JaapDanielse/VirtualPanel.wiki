@@ -6,4 +6,8 @@ The info panel has a title, and text. The panel's visibility can be controlled v
 
 If a valid url is added in the info text this will be recognized and displayed as a clickable link.<br>
 This way you can link to additional documentation on your sketch.<br> 
-In the standar panel info text, this wiki is linked.<br>
+In the standard panel info text, this wiki is linked.<br>
+
+### See also:
+
+* [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls)
