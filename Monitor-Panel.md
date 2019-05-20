@@ -6,3 +6,7 @@ Next to these a log pane is available which can be addressed separately.
 The content of the log pane can be "hold" and written to a file using fixed butons<br>
 The monitor fields, when double clicked, generate an event.<br>
 Monitor fields can be overlay-ed with a field input which allows keyboard input of text and values.<br>
+
+### See also:
+
+* [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
