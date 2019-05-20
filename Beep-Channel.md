@@ -34,6 +34,4 @@ Panel.Send(Beep, _Sound(300, 500));
 ### See also:
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)<br>
-[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
-[Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
+[Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)<br>
