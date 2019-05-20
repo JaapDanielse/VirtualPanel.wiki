@@ -5,3 +5,6 @@ Like the main panel controls the controls can be activated from the Arduino.<br>
 ![GraphPanel-i](https://user-images.githubusercontent.com/21175753/57582174-bffc3d80-74c1-11e9-8c91-42ed958e73b2.png)
 
 A fixed button on the panel allow to save the content of the graph pane as an image. A second fixed button lets you hold the updating of the graph panel. This will however discard data coming in.<br>
+
+### See also:
+* [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)
