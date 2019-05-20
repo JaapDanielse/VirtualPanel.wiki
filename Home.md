@@ -35,6 +35,7 @@ The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266 and
 ### See also:
 
 * [Developing](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing)
+* [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
 * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
 * [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)
 * [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
