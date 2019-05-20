@@ -37,3 +37,5 @@ while(1) {
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
 [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
+[GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)<br>
+[Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
