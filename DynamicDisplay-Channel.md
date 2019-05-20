@@ -4,7 +4,7 @@ Where updating from a process or sensor retrieval can be so fast that the commun
 DynamicDisplay requests an update at a suitable pace.<br>
 <br>
 
-_Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+_Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)_
 
 ### Channel data:
 
