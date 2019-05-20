@@ -68,5 +68,3 @@ Use left- (X1) and right (X2) mouse click to set measure-ment points. Points can
 
 ### Info
 Opens/closes info screen.<br>
-
-_See Signal generator example for test signal source._
