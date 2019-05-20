@@ -45,6 +45,4 @@ PanelCallback(event, type) {
 [PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel)<br>
 [MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel)<br>
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
-[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
 [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
