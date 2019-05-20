@@ -2,6 +2,8 @@
 This can be used if more than one panel layout is used when switching layouts<br>
 Resets the Main Panel, the Graph Panel and the Monitor Panel.
 
+_Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)_
+
 ### Channel data:
 
 **Send**
