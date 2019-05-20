@@ -6,3 +6,6 @@ Groups of three buttons can be traded for one of five sliders (4 vertical and 1 
 ![MainPanel-I](https://user-images.githubusercontent.com/21175753/57582160-904d3580-74c1-11e9-9f3f-73a1232fc1b7.png)
 
 In the image the names of all Main Panel controls and related channel names.
+
+### See also:
+* [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
