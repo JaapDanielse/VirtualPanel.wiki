@@ -75,5 +75,6 @@
 * Examples
   * [Basic Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples)
   * [Frequency Counter](https://github.com/JaapDanielse/VirtualPanel/wiki/Frequency-Counter-Example)
+  * [Signal Generator](https://github.com/JaapDanielse/VirtualPanel/wiki/Signal-Generator-Example)
   * [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example)
   * [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
