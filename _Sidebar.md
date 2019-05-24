@@ -7,6 +7,7 @@
   * [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
   * [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
   * [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
+* [Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)
 * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)
 * [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
 * Main Panel Channels
