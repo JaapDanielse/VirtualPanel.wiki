@@ -52,9 +52,5 @@ The F() macro helps reserving variable memory.<br>
 ### See also:
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
 [Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
-[F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)<br>
-[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>[PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)<br>
-[PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel)<br>
-[MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel)<br>
-[MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)<br>
-[Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
+[PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)<br>
+[Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
