@@ -18,3 +18,17 @@ Color special strings can be used to set colors on Display, Button, Led, GraphBu
 
 ` * draw only`<br>
 `** Led and Graph Label only`<br>
+
+### See also:
+  * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
+  * [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
+  * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
+  * [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
+  * [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)
+  * [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)
+  * [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)
+  * [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)
+  * [GraphLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphLabel_'x'-Channel)
+
+
+
