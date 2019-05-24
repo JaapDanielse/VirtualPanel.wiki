@@ -5,7 +5,8 @@ For the first method a helper function _Line() is available.
 This function uses 4 bytes (Xfrom, Yfrom, Xto, Yto) as input and a unsigned int32 (long) as result. 
 For the second method is a helper function _Point() this takes 2 bytes (X, Y) as input at a unsigned int16 as 
 result. 
-Two additional function _VLine() and _VPoint() map the Y values to GraphValue values to match the difference is in aspect ratio. 
+Since there is a difference between value level and point coordinate values range from 0 to 255 vertical and 0 to ValueCount horizontally. Coordinates are 0-220 vertical and 0-255 horizontally.
+Two additional function _VLine() and _VPoint() map the Y values to GraphValue values to match the vertical difference is in aspect ratio. 
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
