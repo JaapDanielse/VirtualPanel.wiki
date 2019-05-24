@@ -22,5 +22,4 @@ Panel.Send(Led_1, "$RED");
 ### See also:
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
-[Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
+[Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
