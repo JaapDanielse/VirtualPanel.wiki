@@ -34,6 +34,6 @@ void PanelCallback(int event, int type) {
 ### See also:
 
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
-[Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
 [Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)<br>
 [_Point()](https://github.com/JaapDanielse/VirtualPanel/wiki/_Point()-Function)<br>
+[Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
