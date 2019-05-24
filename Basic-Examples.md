@@ -185,7 +185,7 @@ New components:<br>
 A set of showcases / examples to demonstrate how far you can take the panel<br>
 These only work on the AVR processor architecture  (UNO, Nano, Mega...)<br>
 Each example has it's own wiki page:<br>
-[Basic Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples),
+[Signal Generator](https://github.com/JaapDanielse/VirtualPanel/wiki/Signal-Generator-Example),
 [Frequency Counter](https://github.com/JaapDanielse/VirtualPanel/wiki/Frequency-Counter-Example),
 [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example),
 [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
