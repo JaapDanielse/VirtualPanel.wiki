@@ -45,4 +45,4 @@ PanelCallback(event, type) {
 [PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel)<br>
 [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)<br>
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
+* [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
