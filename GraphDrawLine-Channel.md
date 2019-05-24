@@ -39,4 +39,5 @@ Panel.Send(GraphDrawLine, _Point(X3, Y3));
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
 [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)<br>
+[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
