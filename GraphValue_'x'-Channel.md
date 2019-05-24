@@ -36,8 +36,6 @@ while(1) {
 ### See also:
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
-[Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
-[GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)<br>
 [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)<br>
 [Pen Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-Size)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
