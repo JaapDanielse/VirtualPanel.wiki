@@ -21,20 +21,8 @@ Panel.Send(Graph, true);
 
 [Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
 [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
-[Graph](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Channel)<br>
-[GraphGrid](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphGrid-Channel)<br>
-[GraphPen](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphPen-Channel)<br>
-[GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
-[GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)<br>
-[GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)<br>
-[GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)<br>
-[GraphValueCount_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValueCount_'x'-Channel)<br>
-[GraphCaption_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphCaption_'x'-Channel)<br>
-[GraphLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphLabel_'x'-Channel)<br>
-[GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)<br>
-[GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
-[GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
-[GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
+[Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
+
 
 
 
