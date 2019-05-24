@@ -6,5 +6,7 @@ Like the main panel controls the controls can be activated from the Arduino.<br>
 
 A fixed button on the panel allow to save the content of the graph pane as an image. A second fixed button lets you hold the updating of the graph panel. This will however discard data coming in.<br>
 
+The Graph Pane when used by GraphDrawLine or GraphDrawPixel is 255 x 220 pixels.
+
 ### See also:
 * [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)
