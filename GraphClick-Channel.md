@@ -33,7 +33,5 @@ void PanelCallback(int event, int type) {
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
-[Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)<br>
+[Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
