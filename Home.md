@@ -4,7 +4,8 @@ Virtual Panel is a combination of a small windows application  and a Arduino lib
 This combination makes it easy to setup control over experiments and display results on the Panel by only writing Arduino code.<br>
 <br>
 ![](https://user-images.githubusercontent.com/21175753/57141786-568e7780-6dbb-11e9-8c4b-bcc3f1a9e9ab.png)<br>
-_Example panel_<br>
+![LogicAnalyzerGraphPanel](https://user-images.githubusercontent.com/21175753/58380976-a5918c00-7fb8-11e9-86aa-1b64e783e3d4.png)<br>
+_Example panel. See: [Logic Analyzer Example](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)_<br>
 <br>
 The panel allows to select controls from an existing set of displays, LED’s, buttons, sliders and more.<br>
 A button click or Scroll-bar change causes an event in the Arduino code.<br>
