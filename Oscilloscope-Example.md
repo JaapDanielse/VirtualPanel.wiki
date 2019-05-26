@@ -87,20 +87,7 @@ _Same wave but now 2.0 V/div instead of 1.0 V/div. (2.8V)_<br>
 
 In this showcase application the AVR AD converter uses the USB 5V supply voltage as reference. Therefore the input signal should lie between 0V and 5V. The voltage setting allows you to vertically shrink or enlarge the image to a convenient size.<br>
 
-### Input protection
-The addition of a 10kOhm resistor in series with the input source provides an overvoltage protection for the input pin between -10V and +15V. Processor input clamping diodes should withstand 1mA – through 10k = 10V with reference to GND or +5V.<br>
 
-### A simple input circuit
-2 resistors (of 2MOhm each) bias the AD input pin to 2.5V (half the AD-converter reference voltage).<br>
-
-In this case only AC voltages can be measured. To separate the AC signal from the incoming signal a 0,1 μF capacitor is connected as shown in the circuit diagram.<br>
-
-If DC voltages are to be measured, the upper 2MΩ resistor has to be disconnected from the 5V supply and paralleled with
-the 2MΩ resistor to ground (with a switch) (see diagram). 
-In both AC and DC configurations the AD-input resistance is 1MΩ (which is standard to oscilloscopes).<br>
-
-### Attenuator 1X / 10X
-To measure even higher voltages a readily available oscilloscope probe with a 10x attenuator may be used.<br>
 
 ### Position (x/y)
 With y position you can position the wave in the center of the screen.<br>
@@ -130,6 +117,42 @@ _Measurements (in blue) show it takes ±27 mS to stabilize.<br>_
 ### Measurements (Volt/Time)
 (De)activate measurements.<br>
 Use left- and right mouse click to set measurement points (See image above in blue).<br>
+
+## Optional Hardware
+
+### Input protection
+The addition of a 10kOhm resistor in series with the input source provides an overvoltage protection for the input pin between -10V and +15V. Processor input clamping diodes should withstand 1mA – through 10k = 10V with reference to GND or +5V.<br>
+
+
+### A simple input circuit
+2 resistors (of 1MOhm each) bias the AD input pin to 2.5V (half the AD-converter reference voltage).<br>
+
+![ScopeCircuitsBasicCircuits](https://user-images.githubusercontent.com/21175753/58384465-0b463e00-7fe2-11e9-97be-8f47cdcb58be.png)
+
+In this case only AC voltages can be measured. To separate the AC signal from the incoming signal a 0,1 μF capacitor is connected as shown in the circuit diagram.<br>
+
+![ScopeCircuitsACDCAttenator](https://user-images.githubusercontent.com/21175753/58384466-0da89800-7fe2-11e9-97a3-3764783dbc30.png)
+![ScopeCircuitsResitorTable](https://user-images.githubusercontent.com/21175753/58384464-08e3e400-7fe2-11e9-8d5c-b40960f964a6.png)
+
+If DC voltages are to be measured, the upper 1MΩ resistor has to be disconnected from the 5V supply and paralleled with
+the 1MΩ resistor to ground (with a switch) (see diagram). 
+In both AC and DC configurations the AD-input resistance is 500KΩ.<br>
+
+In the software the values for the AC filter and the Attenuator multiplier must be set according to the chosen values.
+
+```C
+const int  AttenuatorMultiplier = 3; // hardware multiplier (1 = none) 
+const int  ACFilter = 1; // hardware AC filter (0=none)
+```
+Values shown comply with an AC filter and 1 MΩ resistor which gives a 3x attenuation.
+
+
+### Attenuator 1X / 10X
+To measure even higher voltages a readily available oscilloscope probe with a 10x attenuator may be used.<br>
+2 resistors (of 2MOhm each) bias the AD input pin to 2.5V (half the AD-converter reference voltage).<br>
+
+![ScopeCircuitsStandardProbe](https://user-images.githubusercontent.com/21175753/58384467-113c1f00-7fe2-11e9-9824-21cadfbc2c81.png)
+In both AC and DC configurations the AD-input resistance is 500KΩ (which is standard to oscilloscopes).<br>
 
 
 2IΔ 2019
