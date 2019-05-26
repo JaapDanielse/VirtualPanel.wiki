@@ -2,7 +2,7 @@
 
 ![OscilloscopeQuickRefL](https://user-images.githubusercontent.com/21175753/57192166-aab96900-6f2d-11e9-9f25-e23c43e8606f.png)
 
-[Oscilloscope_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3219335/Oscilloscope_QuickReference.pdf)
+[Oscilloscope_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3220245/Oscilloscope_QuickReference.pdf)
 
 This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega.
 It is primarily intended to show the VirtualPanel's possibilities.<br>
