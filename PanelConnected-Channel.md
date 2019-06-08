@@ -18,7 +18,7 @@ _Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualP
 PanelCallback(event, type) { 
   switch (event) {
     case PanelConnected:
-      Panel.Sendf(Button_1, "on\noff");
+      Panel.sendf(Button_1, "on\noff");
       break;
   }
 }
