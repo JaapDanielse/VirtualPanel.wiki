@@ -7,7 +7,7 @@ Hence the letters. Horizontal bars indicate sections where the examples build on
 ### Processor Architecture trouble
 In the examples you see explicit types like int16_t, uint32_1 and even (bool)true. This is done to allow these examples to
 run properly on other processor architectures than the "standard" AVR which is used in UNO, Nano, Mega...<br>
-When running on AVR you can simply type int for int16_t and unsigened int for uint16_t, long for int32_t etc. <br>
+When running on AVR you can simply type int for int16_t and unsigned int for uint16_t, long for int32_t etc. <br>
 The same applies for omitting the F() macro and not using the _FString() which cannot be used in the SAM architecture
 used in the DUE. A separate example is added to demonstrate these functions.<br>
 
