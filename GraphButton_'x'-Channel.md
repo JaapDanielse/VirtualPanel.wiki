@@ -32,7 +32,7 @@ Panel.send(GraphButton_1, "$RED");
 PanelCallback(event, type) { 
   switch (event) { 
     case GraphButton_1:
-      Panel.Send(Display_1, "button 1 pressed");
+      Panel.send(Display_1, "button 1 pressed");
       break;
   }
 }
