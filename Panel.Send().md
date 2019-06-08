@@ -1,1 +1,0 @@
-Sending data to the panel
