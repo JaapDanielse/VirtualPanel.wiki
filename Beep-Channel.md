@@ -26,12 +26,12 @@ ulong32_t _Sound(int freq, int dur)<br>
 ### Example:
 
 ```C
-Panel.Send(Beep);
-Panel.Send(Beep, 300);
-Panel.Send(Beep, _Sound(300, 500));
+Panel.send(Beep);
+Panel.send(Beep, 300);
+Panel.send(Beep, _Sound(300, 500));
 ```
 
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)<br>
