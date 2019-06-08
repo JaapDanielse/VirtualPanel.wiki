@@ -17,10 +17,10 @@ _Reserved to the [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wi
 ### Example:
 
 ```C
-Panel.Sendf(MonitorLogPanel, "Switched on after %d seconds", Seconds ); 
+Panel.sendf(MonitorLogPanel, "Switched on after %d seconds", Seconds ); 
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)<br>
