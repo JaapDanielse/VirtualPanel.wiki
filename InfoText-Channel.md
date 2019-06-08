@@ -17,10 +17,10 @@ A valid url will be translated to a clickable link.<br>
 ### Example:
 
 ```C
-Panel.Send(InfoText, "Application Info line\n"); 
+Panel.send(InfoText, "Application Info line\n"); 
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 * [Info-Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)<br>
 * [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls)<br>
