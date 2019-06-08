@@ -41,17 +41,17 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ### Example:
 
 ```C
-Panel.Send(PanelInput_1, true); // set non-volatile
-Panel.Send(PanelInputLabel_1, "Frequency (Hz)"); // set label
-Panel.Send(MinPanelInput_1, (int16_t)1); // set minimum value
-Panel.Send(MaxPanelInput_1, (int16_t)10000); // set maximum value
-Panel.Send(PanelInput_1, (int16_t)1000); // set initial value
+Panel.send(PanelInput_1, true); // set non-volatile
+Panel.send(PanelInputLabel_1, "Frequency (Hz)"); // set label
+Panel.send(MinPanelInput_1, (int16_t)1); // set minimum value
+Panel.send(MaxPanelInput_1, (int16_t)10000); // set maximum value
+Panel.send(PanelInput_1, (int16_t)1000); // set initial value
 
 PanelCallback(event, type) {
   switch (event) {
     case PanelInput_1:
-      if (type==vp_void) Panel.Send(Display_2, "Input cancelled");
-      if (type==vp_int) Panel.Sendf(Display_2, "Frequency %d Hz", Panel.vpr_int);
+      if (type==vp_void) Panel.send(Display_2, "Input cancelled");
+      if (type==vp_int) Panel.sendf(Display_2, "Frequency %d Hz", Panel.vpr_int);
       break;
   }
 }
@@ -61,8 +61,8 @@ PanelCallback(event, type) {
 [PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel)<br>
 [MinPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinPanelInput_'x'-Channel)<br>
 [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)<br>
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf())<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
 [Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)<br>
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
