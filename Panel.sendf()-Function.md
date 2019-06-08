@@ -2,7 +2,7 @@ The Panel.sendf() function alows you to send formatted string data to the Panel.
 
 ### Declaration
 
-`  Panel.Sendf( int Channel-ID, char *format, ...);`
+`  void Panel.sendf( int Channel-ID, char *format, ...);`
 
 The output is always a string which is sent to the specified channel.<br>
 
