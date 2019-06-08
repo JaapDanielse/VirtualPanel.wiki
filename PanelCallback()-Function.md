@@ -31,17 +31,17 @@ void PanelCallback(int event, int type) { // Panel callback routine
 ```
 
 ### See also
-[Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)
+[Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)<br>
 [Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.receive()-Function)<br>
 [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)<br>
 [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset-Channel)<br>
 [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)<br>
-[UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)
-[Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
-[Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)
-[PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)
-[GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
-[GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
-[GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
-[GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
-[MonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInput_'x'-Channel)
+[UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)<br>
+[Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)<br>
+[Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)<br>
+[PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)<br>
+[GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)<br>
+[GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
+[GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
+[GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
+[MonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInput_'x'-Channel)<br>
