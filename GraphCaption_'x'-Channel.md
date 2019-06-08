@@ -18,11 +18,11 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.Sendf(GraphCaption, "Average value %d", AverageValue); 
+Panel.sendf(GraphCaption, "Average value %d", AverageValue); 
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf())<br>
 [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
