@@ -182,6 +182,8 @@ New components:<br>
 
 [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 
+***
+
 ### AVR (M)
 A set of showcases / examples to demonstrate how far you can take the panel<br>
 These only work on the AVR processor architecture  (UNO, Nano, Mega...)<br>
@@ -191,6 +193,26 @@ Each example has it's own wiki page:<br>
 [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example),
 [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
 
+***
+
+### ArduinoPort-Relay (N)
+Demonstrates use of the underlying ArduinoPort library to communicate between Arduino's<br>
+There are three sketches one for a 2-Arduino setup (Panel<->Remote) and one for a 3-Arduino setup (Panel<->2 remotes)
+and last a Remote sketch which can be used for both setups.
+The sketch uses the SoftwareSerial (Arduino core)library.
+
+The Pane1Remote.ino used pin D10(RX)  and 11(TX) to communicate with the Remote.ino also on D10(RX) and D11(TX).
+Panel1Remote  ------ Remote
+    D10 (RX)  ------ D11 (TX)
+    D11 (TX)  ------ D10 (RX)
+
+The Panel2Remote does the same thing but with two Remotes. On the Panel2Remote D08(RX) and D09(TX) are also used.
+Panel2Remote  ------ Remote (1)
+    D08 (RX)  ------ D11 (TX)
+    D09 (TX)  ------ D10 (RX)
+                     Remote (2)
+    D10 (RX)  ------ D11 (TX)
+    D11 (TX)  ------ D10 (RX)
 
 
 
