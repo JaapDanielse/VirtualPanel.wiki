@@ -44,6 +44,6 @@ PanelCallback(event, type) {
 [MonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInput_'x'-Channel)<br>
 [MonitorInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInputLabel_'x'-Channel)<br>
 [MaxMonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxMonitorInput_'x'-Channel)<br>
-[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
-[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
+[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
 [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)<br>
