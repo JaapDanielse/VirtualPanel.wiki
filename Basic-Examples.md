@@ -202,19 +202,20 @@ and last a Remote sketch which can be used for both setups.
 The sketch uses the SoftwareSerial (Arduino core)library.<br>
 
 The Pane1Remote.ino used pin D10(RX)  and 11(TX) to communicate with the Remote.ino also on D10(RX) and D11(TX).<br>
-Panel1Remote  ------ Remote<br>
-    D10 (RX)  ------ D11 (TX)<br>
-    D11 (TX)  ------ D10 (RX)<br>
+
+
+|Panel1Remote|Connects to|Remote    |
+|---:|:----------------:|:---|
+|D10 (RX)|<->| D11 (TX) |
+|D11 (TX)|<->| D10 (RX) |
 
 The Panel2Remote does the same thing but with two Remotes. On the Panel2Remote D08(RX) and D09(TX) are also used.<br>
-Panel2Remote  ------ Remote (1)<br>
-    D08 (RX)  ------ D11 (TX)<br>
-    D09 (TX)  ------ D10 (RX)<br>
-                     Remote (2)<br>
-    D10 (RX)  ------ D11 (TX)<br>
-    D11 (TX)  ------ D10 (RX)<br>
 
-
-
-
+|Panel2Remote|Connects to|Remote (1)|
+|---:|:----------------:|:---|
+|D08 (RX)|<->| D11 (TX) |
+|D09 (TX)|<->| D10 (RX) |
+|        | | **Remote (2)** |
+|D10 (RX)|<->| D11 (TX) |
+|D11 (TX)|<->| D10 (RX) |
 
