@@ -60,10 +60,10 @@
   * [Pen Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-Size)
   * [Graph Type](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Type)
 * Functions
-  * [Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function)
-  * [Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function)
-  * [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)
-  * [Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)
+  * [Panel.begin()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.begin()-Function)
+  * [Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.receive()-Function)
+  * [Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)
+  * [Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)
   * [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)
   * [_Sound()](https://github.com/JaapDanielse/VirtualPanel/wiki/_Sound()-Function)
   * [_Point()](https://github.com/JaapDanielse/VirtualPanel/wiki/_Point()-Function)
@@ -71,7 +71,7 @@
   * [_VPoint()](https://github.com/JaapDanielse/VirtualPanel/wiki/_VPoint()-Function)
   * [_VLine()](https://github.com/JaapDanielse/VirtualPanel/wiki/_VLine()-Function)
   * [_FString()](https://github.com/JaapDanielse/VirtualPanel/wiki/_FString()-Function)
-  * [Panel.Delay()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Delay()-Function)
+  * [Panel.delay()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.delay()-Function)
   * [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 * Examples
   * [Basic Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples)
