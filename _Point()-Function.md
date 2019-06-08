@@ -16,4 +16,4 @@ Panel.send(GraphPixel, _Point(X, Y); // Set a pixel on 10, 5
 [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
 [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)<br>
 [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)<br>
-[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
