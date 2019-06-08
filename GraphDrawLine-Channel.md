@@ -29,16 +29,16 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.Send(GraphDrawLine, _Line(FromX, FromY, ToX, ToY)); 
+Panel.send(GraphDrawLine, _Line(FromX, FromY, ToX, ToY)); 
 
-Panel.Send(GraphDrawLine); 
-Panel.Send(GraphDrawLine, _Point(X1, Y1)); 
-Panel.Send(GraphDrawLine, _Point(X2, Y2)); 
-Panel.Send(GraphDrawLine, _Point(X3, Y3)); 
+Panel.send(GraphDrawLine); 
+Panel.send(GraphDrawLine, _Point(X1, Y1)); 
+Panel.send(GraphDrawLine, _Point(X2, Y2)); 
+Panel.send(GraphDrawLine, _Point(X3, Y3)); 
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)<br>
 [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
