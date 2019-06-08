@@ -19,16 +19,16 @@ void PanelCallback(int event, int type) {
   switch (event) 
   {
     case GraphClick:
-      Panel.Send(GraphDrawPixel, Panel.vpr_uint); // set pixel
-      Panel.Send(GraphDrawLine, Panel.vpr_uint);  // draw line from pixel to pixel
+      Panel.send(GraphDrawPixel, Panel.vpr_uint); // set pixel
+      Panel.send(GraphDrawLine, Panel.vpr_uint);  // draw line from pixel to pixel
       break;
 
     case GraphDoubleClick:
-      Panel.Send(Graph,"$CLEAR"); // clear graph pane.
+      Panel.send(Graph,"$CLEAR"); // clear graph pane.
       break;
 
     case GraphRightClick:
-      Panel.Send(GraphDrawLine); // start a new line.
+      Panel.send(GraphDrawLine); // start a new line.
     break;
 ```
 ### See also:
