@@ -4,11 +4,11 @@ _The F() macro cannot be used on Arduino DUE_
 
 ### Example:
 
-`Panel.Sendf(Display_1, F(“Value %d”), 10);`
+`Panel.sendf(Display_1, F(“Value %d”), 10);`
 
 
 ### See also:
 
-[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
-[Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)<br>
+[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
+[Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 [Adafruit Learn](https://learn.adafruit.com/memories-of-an-arduino/optimizing-sram)<br>
