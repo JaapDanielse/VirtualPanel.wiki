@@ -16,16 +16,16 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.Send(GraphValueCount_1, 100); 
-Panel.Send(GraphValue_1, "$BLUE"); 
-Panel.Send(GraphValue_1, "$PX2"); 
-Panel.Send(GraphValue_1, "$ROLLING"); 
+Panel.send(GraphValueCount_1, 100); 
+Panel.send(GraphValue_1, "$BLUE"); 
+Panel.send(GraphValue_1, "$PX2"); 
+Panel.send(GraphValue_1, "$ROLLING"); 
 
 while(1) {
-  Panel.Send(GraphValue_1, random(0,255));
+  Panel.send(GraphValue_1, random(0,255));
 } 
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
