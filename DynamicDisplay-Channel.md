@@ -31,7 +31,7 @@ Panel.Send(DynamicDisplay, 100);
 PanelCallback(event, type) {
   switch (event) {
     case DynamicDisplay:
-      Panel.Sendf(Display_1, "Sensor value: %d", SensorValue);
+      Panel.sendf(Display_1, "Sensor value: %d", SensorValue);
       break;
   }
 }
@@ -39,6 +39,6 @@ PanelCallback(event, type) {
 
 ### See also:
 
-[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)<br>
