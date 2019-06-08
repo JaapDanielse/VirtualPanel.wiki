@@ -16,11 +16,11 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 ### Example:
 ```C
-Panel.Send(Led_1, "$RED");
+Panel.send(Led_1, "$RED");
 ```
 
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
 [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)<br>
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
