@@ -15,10 +15,10 @@ _Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualP
 ### Example:
 
 ```C
-Panel.Send(Reset);
+Panel.send(Reset);
 ```
 
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)<br>
