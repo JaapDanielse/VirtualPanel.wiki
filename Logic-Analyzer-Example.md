@@ -1,8 +1,8 @@
 # (AVR) Logic Analyzer Example/Showcase
 
-![LogicAnalyzerQuickRefL](https://user-images.githubusercontent.com/21175753/57586726-42085880-74fa-11e9-9ccc-c0e2cf2977c8.png)
+![LogicAnalyzerQuickref](https://user-images.githubusercontent.com/21175753/59147709-2449e880-89ff-11e9-8468-3bd6021d6f91.png)
 
-[LogicAnalyzer_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3170475/LogicAnalyzer_QuickReference.pdf)
+[LogicAnalyzer_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3268568/LogicAnalyzer_QuickReference.pdf)
 
 This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega.
 It is primarily intended to show the VirtualPanel's possibilities.
@@ -68,3 +68,10 @@ Use left- (X1) and right (X2) mouse click to set measure-ment points. Points can
 
 ### Info
 Opens/closes info screen.<br>
+
+
+
+
+![SampleGenerator](https://user-images.githubusercontent.com/21175753/59147720-46dc0180-89ff-11e9-8f49-f22f8c823fa0.png)
+
+
