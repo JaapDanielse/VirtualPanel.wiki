@@ -26,7 +26,7 @@ Panel.sendf(GraphLabel_1, "Average value %d", AverageValue);
 ```
 ### See also:
 
-[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
-[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
