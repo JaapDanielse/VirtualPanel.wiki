@@ -5,17 +5,17 @@ This can cause a less precise delay time.<br>
 
 ### Declaration
 
-`bool Panel.Init(int16_t milliseconds, bool receive);`
+`bool Panel.begin(int16_t milliseconds, bool receive);`
 
 ### Example
 
 ```C
 void setup() {
-  if (Panel.Delay(1000, true)) break; // delay 1000 milliseconds, handle incoming messages but break if any occured.
+  if (Panel.delay(1000, true)) break; // delay 1000 milliseconds, handle incoming messages but break if any occured.
 }
 ```
 
 ### See also
 
-[Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive())<br>
+[Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.receive())<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
