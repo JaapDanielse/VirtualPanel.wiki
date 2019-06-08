@@ -69,9 +69,11 @@ Use left- (X1) and right (X2) mouse click to set measure-ment points. Points can
 ### Info
 Opens/closes info screen.<br>
 
-
-
+## FourBit-Sample Generator
+To have a source of signals to experiment with I built a simple SampelGenerator.
+It generates a choice of different signals and allows to change the delays between changes
+in effect setting the frequency.
 
 ![SampleGenerator](https://user-images.githubusercontent.com/21175753/59147720-46dc0180-89ff-11e9-8f49-f22f8c823fa0.png)
 
-
+The Sketch for this generator is in a separate folder in the LogicAnalyzer folder.
