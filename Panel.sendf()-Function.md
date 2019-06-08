@@ -7,7 +7,7 @@ The Panel.sendf() function alows you to send formatted string data to the Panel.
 The output is always a string which is sent to the specified channel.<br>
 
 ### Formatting
-Sendf uses the standard printf formatting convention but with some limitations:
+sendf uses the standard printf formatting convention but with some limitations:
 
 _%[flags][width]specifier_
 
