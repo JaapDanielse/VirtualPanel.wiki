@@ -22,7 +22,7 @@ Panel.sendf(GraphCaption, "Average value %d", AverageValue);
 ```
 ### See also:
 
-[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
-[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
