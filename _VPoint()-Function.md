@@ -10,11 +10,11 @@ In this function however the Y value is mapped to a GraphValue coordinate (0-255
 ```C
 byte X=10;
 byte Y=5;
-Panel.Send(GraphPixel, _VPoint(X, Y); // Set a pixel on 10, 5
+Panel.send(GraphPixel, _VPoint(X, Y); // Set a pixel on 10, 5
 ```
 
 ### See also
 [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
 [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)<br>
 [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)<br>
-[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
