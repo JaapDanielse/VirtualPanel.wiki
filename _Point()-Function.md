@@ -9,7 +9,7 @@ The _Point function allows you to pack the X an Y values (byte) into a unsigned 
 ```C
 byte X=10;
 byte Y=5;
-Panel.Send(GraphPixel, _Point(X, Y); // Set a pixel on 10, 5
+Panel.send(GraphPixel, _Point(X, Y); // Set a pixel on 10, 5
 ```
 
 ### See also
