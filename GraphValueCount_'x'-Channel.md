@@ -27,5 +27,5 @@ while(1) {
 ```
 ### See also:
 
-[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
