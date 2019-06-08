@@ -30,27 +30,27 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ### Example:
 
 ```C
-Panel.Send(Display_1, "$BLACK"); 
-Panel.Send(Display_1, "$SMALL"); 
-Panel.Sendf(Display_1, F("Sensor value: %d//%d"), SensorValue, ValueCount ); 
+Panel.send(Display_1, "$BLACK"); 
+Panel.send(Display_1, "$SMALL"); 
+Panel.sendf(Display_1, F("Sensor value: %d//%d"), SensorValue, ValueCount ); 
 
-Panel.Send(Display_1, "Double click me!"); 
+Panel.send(Display_1, "Double click me!"); 
 
 PanelCallback(event, type) { 
   switch (event) { 
     case Display_2: 
-      Panel.Send(Display_2, "Display 1 double clicked"); 
+      Panel.send(Display_2, "Display 1 double clicked"); 
       break; 
   } 
 } 
 ```
 
-As shown for Display_1 the Sendf() function is particularly useful for displaying (multiple) values and text.
+As shown for Display_1 the sendf() function is particularly useful for displaying (multiple) values and text.
 The F() macro helps reserving variable memory.<br> 
 
 
 ### See also:
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf())<br>
 [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)<br>
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
