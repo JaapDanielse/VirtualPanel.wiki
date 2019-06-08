@@ -16,7 +16,7 @@ void setup() {
 
 ### See also
 
-[Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive())<br>
-[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
-[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
+[Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function)<br>
+[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)<br>
+[PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
