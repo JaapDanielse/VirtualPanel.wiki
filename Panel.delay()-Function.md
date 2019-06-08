@@ -5,7 +5,7 @@ This can cause a less precise delay time.<br>
 
 ### Declaration
 
-`bool Panel.begin(int16_t milliseconds, bool receive);`
+`bool Panel.delay(int16_t milliseconds, bool receive);`
 
 ### Example
 
