@@ -23,14 +23,14 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.Sendf(MonitorField_1, F("Sensor value: %d//%d"), SensorValue, ValueCount ); 
+Panel.sendf(MonitorField_1, F("Sensor value: %d//%d"), SensorValue, ValueCount ); 
 
-Panel.Send(MonitorField_1, "Double click me!"); 
+Panel.send(MonitorField_1, "Double click me!"); 
 
 PanelCallback(event, type) { 
   switch (event) { 
     case MonitorField_1: 
-      Panel.Send(MonitorField_2, "Field 1 double clicked"); 
+      Panel.send(MonitorField_2, "Field 1 double clicked"); 
       break; 
   } 
 } 
@@ -38,6 +38,6 @@ PanelCallback(event, type) {
 
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf())<br>
 [MonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInput_'x'-Channel)<br>
