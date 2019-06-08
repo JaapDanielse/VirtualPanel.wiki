@@ -21,6 +21,6 @@ Panel.send(Led_1, "$RED");
 
 ### See also:
 
-[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)<br>
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
