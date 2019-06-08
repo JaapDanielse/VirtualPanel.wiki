@@ -28,12 +28,12 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ### Example:
 
 ```C
-Panel.Send(Slider_1, "on\noff");
+Panel.send(Slider_1, "on\noff");
 
 PanelCallback(event, type) {  
   switch (event) { 
     case Slider_1:
-      Panel.Sendf(Display_1, "Slider 1 value: %d", Panel.vpr_int);
+      Panel.sendf(Display_1, "Slider 1 value: %d", Panel.vpr_int);
       break;
   }
 }
