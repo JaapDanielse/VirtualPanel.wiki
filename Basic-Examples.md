@@ -18,16 +18,16 @@ The main components:
 * Initializing the panel communications (`Panel.Init();`)
 * Receiving data (`Panel.Receive();` and `PannelCallback();`)
 * Setting up the panel layout (`PannelConnected `(event))
-* Sending data to the panel (`Panel.Send();` using `ApplicationName, Display_1, Button_3, Led_1` (channels))
+* Sending data to the panel (`Panel.send();` using `ApplicationName, Display_1, Button_3, Led_1` (channels))
 The panel itself just has one button which controls the "process" which is just generating a random number which is displayed on one of the panel's displays.
 
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls),
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls),
-[Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function),
-[Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function),
+[Panel.begin()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function),
+[Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function),
 [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel),
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function),
-[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function),
+[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function),
 [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel),
 [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel),
 [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel),
@@ -177,7 +177,7 @@ _This example will not work on Arduino Due._<br>
 If you compare the Global variable bytes this sketch will use approximately 18% where D-Monitor-Info will use 34%
 
 New components:<br>
-* PanelSendf in combination with the F() macro `Panel.Sendf(F("Value %d"), Value);`
+* Panel.sendf() in combination with the F() macro `Panel.sendf(F("Value %d"), Value);`
 
 [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 
