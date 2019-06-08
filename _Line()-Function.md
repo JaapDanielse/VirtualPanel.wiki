@@ -11,10 +11,10 @@ byte XFrom=10;
 byte YFrom=10;
 byte XTo=100;
 byte YTo=100;
-Panel.Send(GraphLine, _Line(XFrom, YFrom, XTo, YTo); // Draw a line from 10, 10 to 100, 100
+Panel.send(GraphLine, _Line(XFrom, YFrom, XTo, YTo); // Draw a line from 10, 10 to 100, 100
 ```
 
 ### See also
 
 [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
-[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
