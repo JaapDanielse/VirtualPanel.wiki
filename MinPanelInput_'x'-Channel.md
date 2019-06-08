@@ -24,17 +24,17 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ### Example:
 
 ```C
-Panel.Send(PanelInput_1, true); // set non-volatile
-Panel.Send(PanelInputLabel_1, "Frequency (Hz)"); // set label
-Panel.Send(MinPanelInput_1, (int16_t)1); // set minimum value
-Panel.Send(MaxPanelInput_1, (int16_t)10000); // set maximum value
-Panel.Send(PanelInput_1, (int16_t)1000); // set initial value
+Panel.send(PanelInput_1, true); // set non-volatile
+Panel.send(PanelInputLabel_1, "Frequency (Hz)"); // set label
+Panel.send(MinPanelInput_1, (int16_t)1); // set minimum value
+Panel.send(MaxPanelInput_1, (int16_t)10000); // set maximum value
+Panel.send(PanelInput_1, (int16_t)1000); // set initial value
 
 PanelCallback(event, type) {
   switch (event) {
     case PanelInput_1:
-      if (type==vp_void) Panel.Send(Display_2, "Input cancelled");
-      if (type==vp_int) Panel.Sendf(Display_2, "Frequency %d Hz", Panel.vpr_int);
+      if (type==vp_void) Panel.send(Display_2, "Input cancelled");
+      if (type==vp_int) Panel.sendf(Display_2, "Frequency %d Hz", Panel.vpr_int);
       break;
   }
 }
@@ -44,5 +44,5 @@ PanelCallback(event, type) {
 [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)<br>
 [PanelInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInputLabel_'x'-Channel)<br>
 [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)<br>
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
