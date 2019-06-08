@@ -38,6 +38,6 @@ PanelCallback(event, type) {
 
 ### See also:
 
-[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
-[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 [MonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInput_'x'-Channel)<br>
