@@ -21,7 +21,7 @@ _Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualP
 ### Example:
 
 ```C
-Panel.Send(UnixTime); 
+Panel.send(UnixTime); 
 
 PanelCallback(event, type) {  
   switch (event) {  
