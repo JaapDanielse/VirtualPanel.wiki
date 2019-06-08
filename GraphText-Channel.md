@@ -18,13 +18,13 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.Send(GraphText, "$WHITE"); 
-Panel.Send(GraphText, _Point(X, Y)); 
-Panel.Send(GraphText, "My Graph Text"); 
+Panel.send(GraphText, "$WHITE"); 
+Panel.send(GraphText, _Point(X, Y)); 
+Panel.send(GraphText, "My Graph Text"); 
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 [Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
