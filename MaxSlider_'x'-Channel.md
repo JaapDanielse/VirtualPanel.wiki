@@ -18,13 +18,13 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ### Example:
 
 ```C
-Panel.Send(Slider_1, "on\noff");
-Panel.Send(MaxSlider_1, 255);
+Panel.send(Slider_1, "on\noff");
+Panel.send(MaxSlider_1, 255);
 
 PanelCallback(event, type) { 
   switch (event) { 
     case Slider_1: 
-      Panel.Sendf(Display_1, "Slider 1 value: %d", Panel.vpr_int); 
+      Panel.sendf(Display_1, "Slider 1 value: %d", Panel.vpr_int); 
       break; 
   } 
 } 
@@ -32,5 +32,5 @@ PanelCallback(event, type) {
 
 ### See also:
 [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)<br>
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
 [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
