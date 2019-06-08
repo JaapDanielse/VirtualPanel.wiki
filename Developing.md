@@ -20,7 +20,7 @@ There are basically two functions supported by the library: Get data to the pane
 <br>
 **Include and Init**<br>
 Put a #include "VirtualPanel.h" statement in top of the source of your program to include the library into your program.
-Now you need to initialize the library port object by adding Panel.Init(); in the Setup() section.<br>
+Now you need to initialize the library port object by adding Panel.begin(); in the Setup() section.<br>
 The connection with the port uses the underlying ArduinoPort library. For use with virtual panel this is initialized on 115200 baud on serial port 0 (the one connected to USB).<br>
 <br>
 **Channels**<br>
@@ -28,7 +28,7 @@ To tell the panel what to do a set of channels to each of the controls is provid
 Each Panel has its own set of (reserved) channels. In the pages describing each panel you will find a list. The channels are also listed in the wiki sidebar.<br>
 <br>
 **Sending data to the panel**<br>
-The function call for sending data tot the panel is Panel.Send(). This function has overloads for void, bool, string, byte, int16, uint16, int32, uint32 and float. A secondary function Sendf() is provided to handle (printf) formatted strings. This is convenient for Display data where often text and (multiple) variables are mixed.<br>
+The function call for sending data tot the panel is Panel.send(). This function has overloads for void, bool, string, byte, int16, uint16, int32, uint32 and float. A secondary function sendf() is provided to handle (printf) formatted strings. This is convenient for Display data where often text and (multiple) variables are mixed.<br>
 <br>
 **Receiving data from the panel**<br>
 To get data from the panel the Panel.Receive() function must be called regularly.Preferably from loop().
@@ -46,30 +46,30 @@ bool    Power = false;
 int16_t Value = 0;
 
 void setup() {
-  Panel.Init(); // Initialize the panel communications
+  Panel.begin(); // Initialize the panel communications
 }
 
 void loop() {
-  Panel.Receive(); // Handle incoming panel data (must be in the loop)
+  Panel.receive(); // Handle incoming panel data (must be in the loop)
 
   if (Power) Value = random(1,100); else Value = 0; // My (dummy) process
-  Panel.Send(Display_1,Value); // Send to the panel
+  Panel.send(Display_1,Value); // Send to the panel
   delay(250);
 }
 
 void PanelCallback(int event, int type) { // Panel callback routine
   switch (event) {
     case PanelConnected: // Event received when connected to the panel
-      Panel.Send(ApplicationName,"Minimal"); // Set the application name
-      Panel.Send(Led_1,"$OFF"); // Led 1 off
-      Panel.Send(Button_3,"on/off"); // Button 3 visible, text "on\noff"
+      Panel.send(ApplicationName,"Minimal"); // Set the application name
+      Panel.send(Led_1,"$OFF"); // Led 1 off
+      Panel.send(Button_3,"on/off"); // Button 3 visible, text "on\noff"
       break;
     case Button_3: // Event received when button 3 is clicked
       Power = !Power; // Toggle power status
       if (Power)
-        Panel.Send(Led_1,"$RED"); // Set led 1 to "Red" when Power
+        Panel.send(Led_1,"$RED"); // Set led 1 to "Red" when Power
       else
-        Panel.Send(Led_1,"$OFF"); // Set led 1 to "Off" (Black) when not Power
+        Panel.send(Led_1,"$OFF"); // Set led 1 to "Off" (Black) when not Power
       break;
   }
 }
@@ -120,10 +120,10 @@ To help you design a suitable panel layout you can use the Panel Layout Forms (t
 * [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)
 * [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls)
 * [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel-Controls)
-* [Panel.Init()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function)
-* [Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function)
-* [Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)
-* [Panel.Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)
+* [Panel.begin()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function)
+* [Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.begin()-Function)
+* [Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)
+* [Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)
 * [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)
 
 
