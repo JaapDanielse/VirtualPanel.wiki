@@ -26,8 +26,8 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.Send(GraphButton_1, "on\noff"); 
-Panel.Send(GraphButton_1, "$RED"); 
+Panel.send(GraphButton_1, "on\noff"); 
+Panel.send(GraphButton_1, "$RED"); 
 
 PanelCallback(event, type) { 
   switch (event) { 
