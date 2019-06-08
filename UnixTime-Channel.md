@@ -34,6 +34,6 @@ PanelCallback(event, type) {
 
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
