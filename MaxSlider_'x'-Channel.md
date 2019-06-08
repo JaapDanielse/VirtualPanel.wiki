@@ -32,5 +32,5 @@ PanelCallback(event, type) {
 
 ### See also:
 [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Slider_'x'-Channel)<br>
-[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
