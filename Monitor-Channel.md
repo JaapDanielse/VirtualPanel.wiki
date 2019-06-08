@@ -14,9 +14,9 @@ _Reserved to the [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wi
 ### Example:
 
 ```C
-Panel.Send(Monitor, true); 
+  Panel.send(Monitor, true); 
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)<br>
