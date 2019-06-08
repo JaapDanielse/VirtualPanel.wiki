@@ -1,6 +1,6 @@
 To handle events from the panel in your own code you need to implement a local PanelCallback() function.
 The name and structure void PanelCallback(int event, int type) is defined in VirtualPanel.h. <br>
-The function will be called if an event is decoded by the the Panel.Receive() function.<br>
+The function will be called if an event is decoded by the the Panel.receive() function.<br>
 PanelCallback has two attributes, the event (channelid)  and the type (Type enum)<br>
 
 In most cases you will not need to differentiate on the type so a switch on the channelid will do.<br>
@@ -15,10 +15,10 @@ In most cases you will not need to differentiate on the type so a switch on the 
 void PanelCallback(int event, int type) { // Panel callback routine
   switch (event) {
     case PanelConnected: // Event received when connected to the panel
-      Panel.Send(ApplicationName,"Minimal"); // Set the application name
-      Panel.Send(Led_1,"$OFF"); // Led 1 off
-      Panel.Send(Button_3,"on/off"); // Button 3 visible, text "on\noff"
-      Panel.Send(Slider_1,"value"); // Slider 1 visible, text "value" (max slider default = 100)
+      Panel.send(ApplicationName,"Minimal"); // Set the application name
+      Panel.send(Led_1,"$OFF"); // Led 1 off
+      Panel.send(Button_3,"on/off"); // Button 3 visible, text "on\noff"
+      Panel.send(Slider_1,"value"); // Slider 1 visible, text "value" (max slider default = 100)
 
       break;
 
@@ -32,7 +32,7 @@ void PanelCallback(int event, int type) { // Panel callback routine
 
 ### See also
 [Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)
-[Panel.Receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function)<br>
+[Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.receive()-Function)<br>
 [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)<br>
 [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset-Channel)<br>
 [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)<br>
