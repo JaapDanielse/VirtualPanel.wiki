@@ -7,10 +7,10 @@ The _Sound function allows you to pack a duration int  and a frequency int in an
 ### Example
 
 ```C
-Panel.Send(Beep, _Sound(300, 250); // Beep 300 Hz, 250 milliseconds
+Panel.send(Beep, _Sound(300, 250); // Beep 300 Hz, 250 milliseconds
 ```
 
 ### See also
 
 [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)<br>
-[Panel.Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
+[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
