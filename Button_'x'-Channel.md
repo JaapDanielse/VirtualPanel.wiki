@@ -27,20 +27,20 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ### Example:
 
 ```C
-Panel.Send(Button_1, "on\noff"); 
-Panel.Send(Button_1, "$RED"); 
+Panel.send(Button_1, "on\noff"); 
+Panel.send(Button_1, "$RED"); 
 
 PanelCallback(event, type) { 
   switch (event) { 
     case Button_1:
-      Panel.Send(Display_1, "button 1 pressed");
+      Panel.send(Display_1, "button 1 pressed");
       break;
   }
 }
 ```
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send())<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf())<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send())<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf())<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback())<br>
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
