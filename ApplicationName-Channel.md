@@ -21,13 +21,13 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 ### Examples:
 ```C
-Panel.Send(ApplicationName, "MyApplication");
-Panel.Send(ApplicationName, "$BLACK");
-Panel.Sendf(ApplicationName, "MyApplication %d", version);
+Panel.send(ApplicationName, "MyApplication");
+Panel.send(ApplicationName, "$BLACK");
+Panel.sendf(ApplicationName, "MyApplication %d", version);
 ```
 
 ### See also:
 
-[Send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
-[Sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)<br>
+[send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
+[sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
