@@ -20,7 +20,6 @@ _void, bool, byte, int16, uint16, int32, uint32, float, string_<br>
 ```
 
 ### See also:
-[Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 
 
