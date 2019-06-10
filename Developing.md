@@ -57,7 +57,7 @@ void loop() {
   delay(250);
 }
 
-void PanelCallback(int event, int type) { // Panel callback routine
+void PanelCallback(int event, vp_type type) { // Panel callback routine
   switch (event) {
     case PanelConnected: // Event received when connected to the panel
       Panel.send(ApplicationName,"Minimal"); // Set the application name
