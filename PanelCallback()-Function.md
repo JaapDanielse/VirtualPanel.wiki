@@ -7,7 +7,7 @@ In most cases you will not need to differentiate on the type so a switch on the 
 
 ### Declaration
 
-`void PannelCallback(int event, int type);`
+`void PannelCallback(int event, vp_type type);`
 
 ### Example
 
