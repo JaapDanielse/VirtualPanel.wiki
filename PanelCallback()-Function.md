@@ -1,18 +1,16 @@
 To handle events from the panel in your own code you need to implement a local PanelCallback() function.
-The name and structure void PanelCallback(int event, vp_type type) is defined in VirtualPanel.h. <br>
+The name and structure void PanelCallback(vp_channel event) is defined in VirtualPanel.h. <br>
 The function will be called if an event is decoded by the the Panel.receive() function.<br>
-PanelCallback has two attributes, the event (channelid)  and the type (Type enum)<br>
-
-In most cases you will not need to differentiate on the type so a switch on the channelid will do.<br>
+PanelCallback has one attribute, the event (channelid)<br>
 
 ### Declaration
 
-`void PannelCallback(int event, vp_type type);`
+`void PannelCallback(vp_channel event);`
 
 ### Example
 
 ```C
-void PanelCallback(int event, vp_type type) { // Panel callback routine
+void PanelCallback(int event) { // Panel callback routine
   switch (event) {
     case PanelConnected: // Event received when connected to the panel
       Panel.send(ApplicationName,"Minimal"); // Set the application name
