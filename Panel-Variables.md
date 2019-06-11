@@ -13,7 +13,7 @@ Example:<br>
 The Variables themselves are publicly available from the panel they must be copied to a local variable
 while handling the event. The value is not available after.<br>
 
-|Variable name| Type |Type Declaration|
+|Variable name| Type |Type Name|
 |:------------|:-------|:--------|
 |Panel.vpr_void |void|vp_type::vp_void|
 |Panel.vpr_bool |bool|vp_type::vp_boolean|
