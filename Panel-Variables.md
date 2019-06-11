@@ -14,7 +14,7 @@ The Variables themselves are publicly available from the panel they must be copi
 while handling the event. The value is not available after.<br>
 
 |Variable name| Type |Type Declaration|
-|-----------------|---------|--------|
+|:------------|:-------|:--------|
 |Panel.vpr_void |void|vp_type::vp_void|
 |Panel.vpr_bool | bool|vp_type::vp_boolean|
 |Panel.vpr_string | *char |vp_type::vp_string|
