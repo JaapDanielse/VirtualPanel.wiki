@@ -16,14 +16,14 @@ while handling the event. The value is not available after.<br>
 |Variable name| Type |Type Declaration|
 |:------------|:-------|:--------|
 |Panel.vpr_void |void|vp_type::vp_void|
-|Panel.vpr_bool | bool|vp_type::vp_boolean|
-|Panel.vpr_string | *char |vp_type::vp_string|
-|Panel.vpr_byte | int16_t|vp_type::vp_byte|
-|Panel.vpr_int | int16_t|vp-type::vp_int|
-|Panel.vpr_uint | unint16_t |vp_type::vp_uint|
-|Panel.vpr_long | int32_t |vp_type::vp_long|
-|Panel.vpr_ulong | uint32_t|vp_type::vp_ulong|
-|Panel.vpr_float | float |vp_type::vp_float|
+|Panel.vpr_bool |bool|vp_type::vp_boolean|
+|Panel.vpr_string |char*|vp_type::vp_string|
+|Panel.vpr_byte |int16_t|vp_type::vp_byte|
+|Panel.vpr_int |int16_t|vp-type::vp_int|
+|Panel.vpr_uint |unint16_t|vp_type::vp_uint|
+|Panel.vpr_long |int32_t|vp_type::vp_long|
+|Panel.vpr_ulong |uint32_t|vp_type::vp_ulong|
+|Panel.vpr_float |float|vp_type::vp_float|
 
 
 
