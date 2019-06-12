@@ -46,7 +46,7 @@ Panel.send(MaxMonitorInput_1, (int16_t)10000); // set maximum value
 Panel.send(MonitorInput_1, (int16_t)1000); // set initial value
 
 PanelCallback(event, type) {
-  switch (event) {
+  switch (vp_channel event) {
     case MonitorInput_1:
       if (type==vp_void) Panel.send(Display_1, "Input cancelled");
       if (type==vp_int) Panel.sendf(Display_1, "Frequency %d Hz", Panel.vpr_int);
