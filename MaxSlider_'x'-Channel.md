@@ -21,7 +21,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 Panel.send(Slider_1, "on\noff");
 Panel.send(MaxSlider_1, 255);
 
-PanelCallback(event, type) { 
+PanelCallback(vp_channel event) { 
   switch (event) { 
     case Slider_1: 
       Panel.sendf(Display_1, "Slider 1 value: %d", Panel.vpr_int); 
