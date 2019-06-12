@@ -10,7 +10,7 @@ PanelCallback has one attribute, the event (channelid)<br>
 ### Example
 
 ```C
-void PanelCallback(int event) { // Panel callback routine
+void PanelCallback(vp_channel event) { // Panel callback routine
   switch (event) {
     case PanelConnected: // Event received when connected to the panel
       Panel.send(ApplicationName,"Minimal"); // Set the application name
