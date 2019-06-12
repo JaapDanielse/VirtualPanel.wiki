@@ -8,7 +8,7 @@ In most cases there is no need to check the type of an incoming value since ther
 An exception are the inputs where you either receive the type sent to the input or a void if discarded.
 See: [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)<br>
 Example:<br>
-`if (Panel.vpr_type == vp-type::String) Send(Display_1, Panel.vpr_string);`
+`if (Panel.vpr_type == vp-type::vp_string) Send(Display_1, Panel.vpr_string);`
 
 The Variables themselves are publicly available from the panel they must be copied to a local variable
 while handling the event. The value is not available after.<br>
