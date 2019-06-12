@@ -28,7 +28,7 @@ _Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualP
 ```C
 Panel.Send(DynamicDisplay, 100);
 
-PanelCallback(event, type) {
+PanelCallback(vp_channel event) {
   switch (event) {
     case DynamicDisplay:
       Panel.sendf(Display_1, "Sensor value: %d", SensorValue);
