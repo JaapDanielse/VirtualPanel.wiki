@@ -15,7 +15,7 @@ _Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualP
 ### Example:
 
 ```C
-PanelCallback(event, type) { 
+PanelCallback(vp_channel event) { 
   switch (event) {
     case PanelConnected:
       Panel.sendf(Button_1, "on\noff");
