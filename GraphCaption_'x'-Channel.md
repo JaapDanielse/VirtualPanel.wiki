@@ -1,5 +1,5 @@
 **GraphCaption**<br>
-
+There are two GraphCaptions _1 (top) and _2 (bottom)<br>
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 ### Channel data:
@@ -18,7 +18,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.sendf(GraphCaption, "Average value %d", AverageValue); 
+Panel.sendf(GraphCaption_1, "Average value %d", AverageValue); 
 ```
 ### See also:
 
