@@ -15,7 +15,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-void PanelCallback(int event, int type) {
+void PanelCallback(vp_channel event) {
   switch (event) 
   {
     case GraphClick:
