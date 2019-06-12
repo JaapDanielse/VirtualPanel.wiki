@@ -33,8 +33,10 @@ Panel.send(PanelInput_1, (int16_t)1000); // set initial value
 PanelCallback(vp_channel event) {
   switch (event) {
     case PanelInput_1:
-      if (type==vp_void) Panel.send(Display_2, "Input cancelled");
-      if (type==vp_int) Panel.sendf(Display_2, "Frequency %d Hz", Panel.vpr_int);
+      if (Panel.vpr_type==vp_type::vp_void) 
+        Panel.send(Display_2, "Input cancelled");
+      if (Panel.vpr_type==vp_type::vp_int) 
+        Panel.sendf(Display_2, "Frequency %d Hz", Panel.vpr_int);
       break;
   }
 }
