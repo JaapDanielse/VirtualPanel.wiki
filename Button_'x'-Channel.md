@@ -30,7 +30,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 Panel.send(Button_1, "on\noff"); 
 Panel.send(Button_1, "$RED"); 
 
-PanelCallback(event, type) { 
+PanelCallback(vp_channel event) { 
   switch (event) { 
     case Button_1:
       Panel.send(Display_1, "button 1 pressed");
