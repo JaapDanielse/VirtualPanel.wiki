@@ -30,7 +30,7 @@ Panel.send(MinPanelInput_1, (int16_t)1); // set minimum value
 Panel.send(MaxPanelInput_1, (int16_t)10000); // set maximum value
 Panel.send(PanelInput_1, (int16_t)1000); // set initial value
 
-PanelCallback(event, type) {
+PanelCallback(vp_channel event) {
   switch (event) {
     case PanelInput_1:
       if (type==vp_void) Panel.send(Display_2, "Input cancelled");
