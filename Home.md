@@ -11,7 +11,17 @@ _Example panel. See: [Logic Analyzer Example](https://github.com/JaapDanielse/Vi
 The panel allows to select controls from an existing set of displays, LED’s, buttons, sliders and more.<br>
 A button click or Scroll-bar change causes an event in the Arduino code.<br>
 This way  you can set up control and output with a minimum of easy understandable extra code.<br>
-<br>
+
+### Experiment
+The first intended purpose of the panel is to support experiments, making it quick to setup control and display output.
+Either as text or as graph.
+
+### Prototype
+The second purpose is to support prototyping. The pannel let's you figured out quickly what controls you need and how 
+they should work. Making the step to a hardware implementation easier.
+I find that in many cases the VirtualPanel Implementation "will do" and is convenient enough to serve it's purpose.
+
+### Features
 The VirtualPanel application features 5 panels with different functions: 
 
 * [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>Basic set of Buttons, Displays, Led's and 
