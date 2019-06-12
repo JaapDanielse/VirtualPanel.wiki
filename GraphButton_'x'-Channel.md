@@ -29,7 +29,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 Panel.send(GraphButton_1, "on\noff"); 
 Panel.send(GraphButton_1, "$RED"); 
 
-PanelCallback(event, type) { 
+PanelCallback(vp_channel event) { 
   switch (event) { 
     case GraphButton_1:
       Panel.send(Display_1, "button 1 pressed");
