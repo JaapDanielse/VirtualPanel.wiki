@@ -1,7 +1,7 @@
 # Creating a panel for your experiment
 
 **Quick Reference Guide** (4 pages with the most important data)
-[VirtualPanel_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3268612/VirtualPanel_QuickReference.pdf)
+[VirtualPanel_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3282644/VirtualPanel_QuickReference.pdf)
 **Panel Layout Forms** (to help you design a layout for your panel)
 [PanelLayoutForms.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169472/PanelLayoutForms.pdf)<br>
 
