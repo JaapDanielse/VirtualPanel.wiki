@@ -36,7 +36,7 @@ Panel.sendf(Display_1, F("Sensor value: %d//%d"), SensorValue, ValueCount );
 
 Panel.send(Display_1, "Double click me!"); 
 
-PanelCallback(event, type) { 
+PanelCallback(vp_channel event) { 
   switch (event) { 
     case Display_2: 
       Panel.send(Display_2, "Display 1 double clicked"); 
