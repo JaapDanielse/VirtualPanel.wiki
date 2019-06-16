@@ -6,4 +6,4 @@ Depending on the Arduino frequency's up to 4 MHz can be measured.
 ![FrequencyCounter](https://user-images.githubusercontent.com/21175753/58368713-005fb080-7ef1-11e9-9361-3217a99c21a0.png)
 
 This example does not work on the Mega2560 / Mega1280 since TimerCounter input T1 is not connected to the edge.
-If needed rewrite to use T5
+If needed, rewrite to use T5
