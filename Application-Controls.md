@@ -10,7 +10,7 @@ Reserved Channel: [Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Rese
 <br>
 
 ### DynamicDisplay
-To avoid the need to time the output of frequently changing data to the displays on the Arduino avoiding congestion oft the serial data. A panel timed void event over the DynamicDisplay channel can be set up to request display updates.
+To avoid the need to time the output of frequently changing data to the displays on the Arduino avoiding congestion of the serial data. A panel timed void event over the DynamicDisplay channel can be set up to request display updates.
 The interval can be set.<br>
 Reserved Channel: [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
 <br>
