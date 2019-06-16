@@ -7,10 +7,11 @@
 
 ## Getting started
 The first thing is, of course, setting up the library in your Arduino environment.
-Download the library for GitHub, Unzip and copy the VirtualPanel folder to your Arduino/libraries folder and restart 
-your Arduino IDE (if needed).<br>
+Download the release zip from GitHub and copy the VirtualPanel and ArduinoPort folders into your (My)Documents/Arduino/libraries folder.<br>
+From the same zip copy the VirtualPanelExe folder and copy it to a convenient place. (I always choose the (My)Documents/Arduino folder. Then create to shortcut so it can be easily used.
+
 You will find a number of examples in the Arduino/libraries/VirtualPanel/examples. 
-Load the first example (A-Button) See: Documentation page on this, load it in your arduino and start the panel application. You will find this in the VirtualPanel folder named VirtualPanel.exe and ArduinoPort.dll (together the windows application) in the VirtualPanel folder.<br>
+Load the first example (A-Button) See: Documentation page on this, load it into your Arduino and start the panel application. You will find this in the VirtualPanel folder named VirtualPanel.exe and ArduinoPort.dll (together the windows application) in the VirtualPanel folder.<br>
 You can start this directly from there or setup a shortcut on a convenient place like your desktop.
 If all goes well the panel will connect to the Arduino which will setup it's layout.<br>
 
@@ -19,8 +20,8 @@ The main idea of VirtualPanel is to keep things as simple as possible but at the
 There are basically two functions supported by the library: Get data to the panel and receive data from the panel.<br>
 <br>
 **Include and Init**<br>
-Put a #include "VirtualPanel.h" statement in top of the source of your program to include the library into your program.
-Now you need to initialize the library port object by adding Panel.begin(); in the Setup() section.<br>
+Put an `#include "VirtualPanel.h"` statement in top of the source of your program to include the library into your program.
+Now you need to initialize the library port object by adding `Panel.begin();` in the `Setup()` section.<br>
 The connection with the port uses the underlying ArduinoPort library. For use with virtual panel this is initialized on 115200 baud on serial port 0 (the one connected to USB).<br>
 <br>
 **Channels**<br>
@@ -31,9 +32,9 @@ Each Panel has its own set of (reserved) channels. In the pages describing each 
 The function call for sending data tot the panel is Panel.send(). This function has overloads for void, bool, string, byte, int16, uint16, int32, uint32 and float. A secondary function sendf() is provided to handle (printf) formatted strings. This is convenient for Display data where often text and (multiple) variables are mixed.<br>
 <br>
 **Receiving data from the panel**<br>
-To get data from the panel the Panel.Receive() function must be called regularly.Preferably from loop().
-The receive function will read the incoming messages, decode them and forward a event call to the PanelCallback() function in your Arduino code. This Callback receives the channel-Id as parameter.<br>
-In most cases there is no need to check the type because only one or at least a known type is transferred.
+To get data from the panel the `Panel.Receive()` function must be called regularly.Preferably from `loop()`.
+The receive function will read the incoming messages, decode them and forward an event call to the `PanelCallback()` function in your Arduino code. This Callback receives the channel-Id as parameter.<br>
+In most cases there is no need to check the type because there is only one possible type.
 But id needed the type can be checked by  comparing the `Panel.vpr_type` variable to one of the defined type names (see: [Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables))<br>
 In handling the event using a switch function on the event (channel) is very efficient.<br>
 <br>
