@@ -1,12 +1,14 @@
 When receiving data from the panel application this is made available in one of the Panel variables.
-The Variables are publicly available from the panel they must be copied to a local variable
+The Variables are publicly available from the panel. They must be copied to a local variable
 while handling the event. The value is not available after.<br>
 ` myValue = Panel.vpr_int;`<br>
 
 The variable type is made available in the Panel.vpr_type variable (of vp_type::).
-In most cases there is no need to check the type of an incoming value since there can only be one.
-An exception are the inputs where you either receive the type sent to the input or a void if discarded.
-See: [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel)<br>
+In most cases there is no need to check the type of an incoming value since there can only be one.<br>
+
+An exception are the input fields [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel) and [MonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInput_'x'-Channel).
+Here you either receive the type you sent to the input field or a void if the input was discarded.<br>
+
 Example:<br>
 `if (Panel.vpr_type == vp-type::vp_string) Send(Display_1, Panel.vpr_string);`
 
