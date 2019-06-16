@@ -27,6 +27,10 @@ while handling the event. The value is not available after.<br>
 |Panel.vpr_ulong |uint32_t|vp_type::vp_ulong|
 |Panel.vpr_float |float|vp_type::vp_float|
 
+In Panel.vpr_type you can find the type oft the variable received. As shown in the example you can check the type before handling.
 
+|Variable name| Type |
+|:------------|:-------|
+|Panel.vpr_type |vp_type|
 
 
