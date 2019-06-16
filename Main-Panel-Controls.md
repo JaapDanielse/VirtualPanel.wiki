@@ -6,7 +6,7 @@ Overview of the main panel controls. Chanel names in blue.
 Channel names in blue. Numbered channels: first number in blue "to range" between brackets.<br>
 
 ### Application Name
-On the panel the application name can be set to identify the Arduino application running.<br>
+On the panel the ApplicationName can be set to identify the Arduino application running.<br>
 Next to the text the text size and color can be set.<br>
 Reserved Channel: [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
 <br>
@@ -14,7 +14,7 @@ Reserved Channel: [ApplicationName](https://github.com/JaapDanielse/VirtualPanel
 ### Displays
 The panel has four displays (1-4) which can be used to output a string or numeric value<br>
 Displays 1 and 2 can be used over the full width of the display pane. In this case they overlap displays 3 and 4 which cover only half the pane. Next to the text the text size and color can be set.<br>
-When a display is double clicked a (void) event over the Display_'x' channel is generated.
+When a display is double clicked a (void) event over the Display_'x' channel is generated. This is similar to a button clicked once. On receive you can, for instance, activate an input field over this display.
 Reserved Channel: [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
 <br>
 
@@ -38,8 +38,8 @@ Reserved Channels: [Slider_'x'](https://github.com/JaapDanielse/VirtualPanel/wik
 <br>
 
 ### Inputs
-The main panel has two inputs. These can be used to request user input in a number value or text form. 
-The inputs handle any number type and when submitted generate an event of the same type on the PanelInput_'x' channel. 
+The main panel has two input fields. These can be used to request user input in a number value or text form which can be typed in by the user. In [Basic Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples) is the F-Input example demonstrating this. 
+The inputs can handle any number type and when submitted generate an event of the same type on the PanelInput_'x' channel. 
 The Label of an input can be set. A minimum and maximum value can be assigned to an input, when used with a text input
 this is interpreted as the minimum and maximum string lenght.<br>
 Reserved Channels: [PanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelInput_'x'-Channel),
