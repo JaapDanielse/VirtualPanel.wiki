@@ -17,7 +17,7 @@ If all goes well the panel will connect to the Arduino which will setup it's lay
 
 ## Programming
 The main idea of VirtualPanel is to keep things as simple as possible but at the same time create many possibilities.
-There are basically two functions supported by the library: Get data to the panel and receive data from the panel.<br>
+There are basically two functions supported by the library: Send data to the panel and receive data from the panel.<br>
 <br>
 **Include and Init**<br>
 Put an `#include "VirtualPanel.h"` statement in top of the source of your program to include the library into your program.
