@@ -129,7 +129,7 @@ The addition of a 10kOhm resistor in series with the input source provides an ov
 
 ![ScopeCircuitsBasicCircuits](https://user-images.githubusercontent.com/21175753/58384465-0b463e00-7fe2-11e9-97be-8f47cdcb58be.png)
 
-In this case only AC voltages can be measured. To separate the AC signal from the incoming signal a 0,1 μF capacitor is connected as shown in the circuit diagram.<br>
+In this case only AC voltages can be measured. To separate the AC signal from the incoming signal a 1 μF capacitor is connected as shown in the circuit diagram.<br>
 
 ![ScopeCircuitsACDCAttenator](https://user-images.githubusercontent.com/21175753/58384466-0da89800-7fe2-11e9-97a3-3764783dbc30.png)
 ![ScopeCircuitsResitorTable](https://user-images.githubusercontent.com/21175753/58384464-08e3e400-7fe2-11e9-8d5c-b40960f964a6.png)
