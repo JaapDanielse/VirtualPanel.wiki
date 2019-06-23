@@ -9,7 +9,7 @@ Reserved Channel:
 [Monitor](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Channel)
 
 ### Monitor Fields
-The moitor fields are additional fixed displays that can be used for e.g. debugging information.
+The monitor fields are additional fixed displays that can be used for e.g. debugging information.
 Reserved Channel:
 [MonitorField_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorField_'x'-Channel)
 
