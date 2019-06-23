@@ -12,7 +12,7 @@ Here you either receive the type you sent to the input field or a void if the in
 Example:<br>
 `if (Panel.vpr_type == vp-type::vp_string) Send(Display_1, Panel.vpr_string);`
 
-The Variables themselves are publicly available from the panel they must be copied to a local variable
+The Variables themselves are publicly available from the panel. They must be copied to a local variable
 while handling the event. The value is not available after.<br>
 
 |Variable name| Type |Type Name|
