@@ -1,6 +1,6 @@
 **Controls visibility, of MonitorInputs on the monitor panel**<br>
 The panel has 6 Inputs each with their own channel (MonitorInput_1 - MonitorInput_6).<br>
-These allow input of numbers or text. Using additional channels the input label, minimum - and maximum values or string length can be set.<br>
+These allow the input of numbers or text using the keyboard. Using additional channels the input label, minimum - and maximum values or string length can be set.<br>
 The inputs each overlap their corresponding Field: MonitorInput_1 overlaps MonitorField_1<br>
 
 ![image](https://user-images.githubusercontent.com/21175753/57720772-d4d3ff00-7682-11e9-8c0e-7fc01831823c.png)<br>
