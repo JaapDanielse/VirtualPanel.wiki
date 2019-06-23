@@ -1,4 +1,3 @@
-**GraphCaption**<br>
 There are two GraphCaptions _1 (top) and _2 (bottom)<br>
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
