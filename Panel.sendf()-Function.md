@@ -48,7 +48,7 @@ _The _FString() function cannot be used on Arduino DUE_
 `char * _FString(floatNumber, StringSize, Decimals)`
 
 So `Panel.sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2);` results in "Value  0123.45"  
-Note that the "." count sin the string length.
+Note that the "." counts in the string length.
 
 ### F() Macro
 In both Send() and sendf() the F() macro for strings is allowed. This will force the string to be placed in program memory. _The F() macro cannot be used on Arduino DUE_
