@@ -8,7 +8,7 @@ _Reserved to the [Info Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets Info Panel visible(true) or Invisible (false). |
+|bool| Sets Info Panel visible(true) or invisible (false). |
 
 
 ### Example:
