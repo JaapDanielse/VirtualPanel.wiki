@@ -2,10 +2,10 @@
 There are two ways to draw a line, one by drawing a line from point to point in one operation.
 The other to draw a multi point line from point to point.
 For the first method a helper function _Line() is available.
-This function uses 4 bytes (Xfrom, Yfrom, Xto, Yto) as input and a unsigned int32 (long) as result. 
-For the second method is a helper function _Point() this takes 2 bytes (X, Y) as input at a unsigned int16 as 
+This function uses 4 bytes (Xfrom, Yfrom, Xto, Yto) as input and has an unsigned int32 (long) as result. 
+For the second method is a helper function _Point() this takes 2 bytes (X, Y) as input and an unsigned int16 as 
 result. 
-Since there is a difference between value level and point coordinate values range from 0 to 255 vertical and 0 to ValueCount horizontally. Coordinates are 0-220 vertical and 0-255 horizontally.
+Since there is a difference between value level and point coordinate values range from 0 to 255 vertically and 0 to ValueCount horizontally. Coordinates are 0-220 vertically and 0-255 horizontally.
 Two additional function _VLine() and _VPoint() map the Y values to GraphValue values to match the vertical difference is in aspect ratio. 
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
