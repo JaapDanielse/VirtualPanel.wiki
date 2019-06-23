@@ -2,7 +2,7 @@
 
 _Reserved to the [Info Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)_
 
-Within the text you may use unicode characters. Extra line breaks can be added by putting in a \n.<br>
+Within the text you may use unicode characters (e.g.𝛑Δ𝝻▲▼)  . Extra line breaks can be added by putting in a \n.<br>
 A valid url will be translated to a clickable link.<br>
 
 ### Channel data:
