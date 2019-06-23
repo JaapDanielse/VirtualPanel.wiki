@@ -1,7 +1,7 @@
-**The GraphLabels (5) proivide a place to display additional information in the graph panel.**<br>
+**The GraphLabels (5) provide a place to display additional information in the graph panel.**<br>
 The labels can be associated with the actual graphs via a color bar which can be set by sending a color to the label.
 The labels can be made visible by sending data to them and set invisible by sending a bool false.
-The color be can be made invisible by sendign a $OFF (color) string.
+The color be can be made invisible by sending a $OFF (color) string.
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
