@@ -36,5 +36,5 @@ PanelCallback(vp_channel event) {
 
 [send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
-[Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
+[Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)<br>
 [TimeLib](https://www.pjrc.com/teensy/td_libs_Time.html)
