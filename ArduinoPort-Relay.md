@@ -13,7 +13,7 @@ The Pane1Remote.ino used pin D10(RX)  and 11(TX) to communicate with the Remote.
 |D11 (TX)|<->| D10 (RX) |
 
 
-### Pane2lRemote
+### Panel2Remote
 The Panel2Remote does the same thing but with two Remotes. On the Panel2Remote D08(RX) and D09(TX) are also used.<br>
 
 |Panel2Remote|Connects to|Remote (1)|
