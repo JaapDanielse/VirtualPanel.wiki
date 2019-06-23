@@ -1,6 +1,6 @@
 The info panel allows you to add an informational text to the panel from the sketch.<br>
-This is convenient for data as the pin on which to attach an input or output<br>
-The info panel has a title, and text. The panel's visibility can be controlled via the menu and via a Info channel.<br.
+This is convenient for data as, for instance, the pin on which to attach an input or output.<br>
+The info panel has a title and a text. The panel's visibility can be controlled via the menu and/or via a Info channel.<br>.
 
 ![InfoPanel](https://user-images.githubusercontent.com/21175753/57582370-3ef27580-74c4-11e9-8210-ef8f3709af28.png)
 
