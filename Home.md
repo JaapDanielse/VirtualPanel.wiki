@@ -4,6 +4,8 @@ Virtual Panel is a combination of a small windows application  and a Arduino lib
 Writing only Arduino code it is easy to setup control over experiments and display results on the Panel.<br>
 ![Examples](https://user-images.githubusercontent.com/21175753/59791879-54349e00-92d3-11e9-8792-c237c23989e2.png)
 <br>
+_A few images of the example panels_<br>
+<br>
 The panel allows to select controls from an existing set of displays, LED’s, buttons, sliders and more.<br>
 A button click or Scroll-bar change causes an event in the Arduino code.<br>
 This way  you can set up control and output with a minimum of easy understandable extra code.<br>
