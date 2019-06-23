@@ -1,6 +1,6 @@
 **Sets the maximum value or string length of the MonitorInputs on the Monitor panel**<br>
 The panel has 6 Inputs each with their own channel (MonitorInput_1 - MonitorInput_6).<br>
-The MaxMonitorInput_'x' set the minimum value or string length for their corresponding MonitorInput_'x'.<br>
+The MaxMonitorInput_'x' sets the maximum value or string length for their corresponding MonitorInput_'x'.<br>
 
 ![image](https://user-images.githubusercontent.com/21175753/57720772-d4d3ff00-7682-11e9-8c0e-7fc01831823c.png)<br>
 
