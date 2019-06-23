@@ -1,7 +1,7 @@
 **The GraphValue_'x' channels pass values to each of the 5 graphs**<br>
 A value is always a byte (0-255) where 0 is the bottom of the screen and 255 is the top.<br>
 Using GraphValue you can also set the type of Graph. 
-Rolling - creates a graph where the values move from right to left. Continuous values create a constant moving graph.<br>
+Rolling - creates a graph where the values move from right to left.  A continuous steam of values creates a constant moving graph.<br>
 Static  - create a graph which is only displayed after all points (set with GraphValueCount) are received.
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
@@ -15,7 +15,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 |byte| Graph Value (0-255). |
 |[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes graph line color. |
 |[Pen size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-size)| Changes line size. |
-|Type| Deterine type of Graph "$ROLLING"* or "$STATIC". |
+|Type| Determine type of Graph "$ROLLING"* or "$STATIC". |
 |Clear| "$CLEAR" Clear sent values. |
 
 ` * Default`<br>
