@@ -47,7 +47,7 @@ New components:<br>
 
 
 ### DynamicDisplay (C)
-Maybe at first glance a bit of a strange construction, but born out of exeperience.
+Maybe at first glance a bit of a strange construction, but born out of experience.
 Reading sensor data and sending it to a display often is real fast and can threaten to congest your USB-serial connection.
 The DynamicDisplay construction is a timed event that request a display update from the Panel Application.<br>
 New components:<br>
@@ -70,7 +70,7 @@ New components:<br>
 * Activating The monitor panel (`DynamicDisplay` (channel))
 
 The info panel is to provide info on the experiment
-(function, which pins are used for what etc.
+(function, which pins are used for what etc.)
 * Activating The Info panel (`Info` (channel))
 * Setting the Info Panel Title (`InfoTitle` (channel)) also clears the text
 * Sending textlines Info text field (`InfoText` (channel))
@@ -99,7 +99,7 @@ New components:<br>
 Extends the Beep example by using an Input to set the frequency and duration.
 Input provides a way to type in a value or text and send it to the Arduino.<br>
 New components:<br>
-* Initializing a Input using (`PanelInput_1` (channel))
+* Initializing an Input using (`PanelInput_1` (channel))
 * Setting a label on the input using (`PanelInputLabel_1`(channel))
 * Setting minimum and maximum input value using (`MinPanelInput` and `MaxPanelInput` (channels))
 
