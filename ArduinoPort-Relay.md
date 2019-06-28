@@ -3,6 +3,7 @@ Demonstrates use of the underlying ArduinoPort library to communicate between Ar
 There are three sketches one for a 2-Arduino setup (Panel<->Remote) and one for a 3-Arduino setup (Panel<->2 remotes)
 and last a Remote sketch which can be used for both setups.
 The sketches use the SoftwareSerial (Arduino core)library.<br>
+An application oft this is using an opto coupler in the serial connection and creating galvanic isolation while still being able to control.
 
 The Pane1Remote.ino used pin D10(RX)  and 11(TX) to communicate with the Remote.ino also on D10(RX) and D11(TX).<br>
 
@@ -28,5 +29,5 @@ The Panel2Remote does the same thing but with two Remotes. On the Panel2Remote D
 ![ArduinoUnoPinout](https://user-images.githubusercontent.com/21175753/60369761-fc91e300-99f4-11e9-9145-33b0336821aa.png)
 
 ### Remote
-Sketch for all remote (slave) Arduino's in this example set.
+Sketch for both remote (slave) Arduino's in this example set.
 
