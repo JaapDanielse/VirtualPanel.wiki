@@ -7,7 +7,6 @@ An application of this is using an opto coupler in the serial connection and cre
 
 The Pane1Remote.ino used pin D10(RX)  and 11(TX) to communicate with the Remote.ino also on D10(RX) and D11(TX).<br>
 
-
 |Panel1Remote|Connects to|Remote    |
 |---:|:----------------:|:---|
 |D10 (RX)|<->| D11 (TX) |
@@ -29,5 +28,5 @@ The Panel2Remote does the same thing but with two Remotes. On the Panel2Remote D
 ![ArduinoUnoPinout](https://user-images.githubusercontent.com/21175753/60369761-fc91e300-99f4-11e9-9145-33b0336821aa.png)
 
 ### Remote
-Sketch for both remote (slave) Arduino's in this example set.
+Sketch for both remote (slave) Arduino's in this example set is Remote.ino.
 
