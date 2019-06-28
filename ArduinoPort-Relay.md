@@ -12,7 +12,7 @@ The Pane1Remote.ino used pin D10(RX)  and 11(TX) to communicate with the Remote.
 |D10 (RX)|<->| D11 (TX) |
 |D11 (TX)|<->| D10 (RX) |
 
-![ArduinoUno2Pinout](https://user-images.githubusercontent.com/21175753/60369847-3b279d80-99f5-11e9-8f09-20168287430d.png)<br>
+![ArduinoUno2Pinout](https://user-images.githubusercontent.com/21175753/60369847-3b279d80-99f5-11e9-8f09-20168287430d.png)
 ### Panel2Remote
 The Panel2Remote does the same thing but with two Remotes. On the Panel2Remote D08(RX) and D09(TX) are also used.<br>
 
@@ -24,7 +24,7 @@ The Panel2Remote does the same thing but with two Remotes. On the Panel2Remote D
 |D10 (RX)|<->| D11 (TX) |
 |D11 (TX)|<->| D10 (RX) |
 
-![ArduinoUnoPinout](https://user-images.githubusercontent.com/21175753/60369761-fc91e300-99f4-11e9-9145-33b0336821aa.png)<br>
+![ArduinoUnoPinout](https://user-images.githubusercontent.com/21175753/60369761-fc91e300-99f4-11e9-9145-33b0336821aa.png)
 ### Remote
 Sketch for both remote (slave) Arduino's in this example set is Remote.ino.
 
