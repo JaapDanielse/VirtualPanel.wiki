@@ -26,7 +26,8 @@ The Panel2Remote does the same thing but with two Remotes. On the Panel2Remote D
 |D10 (RX)|<->| D11 (TX) |
 |D11 (TX)|<->| D10 (RX) |
 
-![ArduinoPort2Relay](https://user-images.githubusercontent.com/21175753/60383489-c3e41f00-9a71-11e9-8842-4dcb91a9a70a.png)
+![ArduinoPort2Relay](https://user-images.githubusercontent.com/21175753/60383549-892eb680-9a72-11e9-8d49-d6054710cd4b.png)
+_If connected to the same computer you can omit the ground lead._
 
 ### Remote
 Sketch for both remote (slave) Arduino's in this example set is Remote.ino.
