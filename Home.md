@@ -17,7 +17,7 @@ Either as text or as graph.
 ### Prototype
 The second purpose is to support prototyping. The pannel let's you figured out quickly what controls you need and how 
 they should work. Making the step to a hardware implementation easier.
-I find that in many cases the VirtualPanel Implementation "will do" and is convenient enough to serve it's purpose.
+I find, however, that in many cases the VirtualPanel Implementation "will do" and is convenient enough to serve it's purpose.
 
 ### Features
 The VirtualPanel application features 5 panels with different functions: 
