@@ -13,6 +13,7 @@ The Pane1Remote.ino used pin D10(RX)  and 11(TX) to communicate with the Remote.
 |D11 (TX)|<->| D10 (RX) |
 
 ![ArduinoPort1Relay](https://user-images.githubusercontent.com/21175753/60383490-c6467900-9a71-11e9-9046-909b3f4492d5.png)
+_If connected to the same computer you can omit the ground lead._
 
 ### Panel2Remote
 The Panel2Remote does the same thing but with two Remotes. On the Panel2Remote D08(RX) and D09(TX) are also used.<br>
