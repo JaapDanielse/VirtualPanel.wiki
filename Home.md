@@ -1,6 +1,6 @@
 ![VirtualPanelBanner](https://user-images.githubusercontent.com/21175753/57934315-c0307a80-78bf-11e9-8036-76c70648bdcb.png)
 
-Virtual Panel is a combination of a small windows application  and a Arduino library.<br>
+Virtual Panel is a combination of a small windows application  and an Arduino library.<br>
 Writing only Arduino code it is easy to setup control over experiments and display results on the Panel.<br>
 ![Examples](https://user-images.githubusercontent.com/21175753/59791879-54349e00-92d3-11e9-8792-c237c23989e2.png)
 <br>
@@ -15,7 +15,7 @@ The first intended purpose of the panel is to support experiments, making it qui
 Either as text or as graph.
 
 ### Prototype
-The second purpose is to support prototyping. The pannel let's you figured out quickly what controls you need and how 
+The second purpose is to support prototyping. The pannel let's you figure out quickly what controls you need and how 
 they should work. Making the step to a hardware implementation easier.
 I find, however, that in many cases the VirtualPanel Implementation "will do" and is convenient enough to serve it's purpose.
 
