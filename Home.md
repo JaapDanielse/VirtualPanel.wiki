@@ -1,7 +1,8 @@
 ![VirtualPanelBanner](https://user-images.githubusercontent.com/21175753/57934315-c0307a80-78bf-11e9-8036-76c70648bdcb.png)
 
-Virtual Panel is a combination of a small windows application  and an Arduino library.<br>
+Virtual Panel is a toolbox for experiment control and display. 
 Writing only Arduino code it is easy to setup control over experiments and display results on the Panel.<br>
+Virtual Panel Consists of a small windows application  and two Arduino libraries.<br>
 ![Examples](https://user-images.githubusercontent.com/21175753/59791879-54349e00-92d3-11e9-8792-c237c23989e2.png)
 <br>
 _A few images of the example panels_<br>
