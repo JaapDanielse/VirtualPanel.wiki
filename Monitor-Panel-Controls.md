@@ -1,7 +1,7 @@
 ### Panel Overview
 Overview of the Monitor panel. Channel names in blue.
 
-![MonitorPanel](https://user-images.githubusercontent.com/21175753/57582200-35680e00-74c2-11e9-98bf-cc76cc39b50c.png)
+![MonitorPanel](https://user-images.githubusercontent.com/21175753/61977714-7bc40800-afef-11e9-9ca8-d3894caa3223.png)
 
 ### Monitor (panel)
 Panel itself can be set visible and invisible from the sketch.
@@ -13,8 +13,8 @@ The monitor fields are additional fixed displays that can be used for e.g. debug
 Reserved Channel:
 [MonitorField_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorField_'x'-Channel)
 
-### Monitor Log Panel
-The monitor log panel is a scroll panel that (again for e.g. debugging) can be used to log or out put data.
+### Monitor Log 
+The MonitorLog  is a scroll panel that (again for e.g. debugging) can be used to log or out put data.
 Reserved Channel:
 [MonitorLogPanel](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorLogPanel-Channel)
 
