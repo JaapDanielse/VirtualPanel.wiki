@@ -1,4 +1,4 @@
-The MonitorLogPanel provides a scrolling text box on the monitor panel.
+The MonitorLog provides a scrolling text box on the monitor panel.
 This allows to sen log data to this panel and save it as a file when required.<br>
 
 **Monitor panel**<br>
@@ -11,13 +11,14 @@ _Reserved to the [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wi
 
 |Type|Description|
 |:---------|:-----------------------|
-|any| adds a line with data to the monitor. |
+|any| adds a line with data to the MonitorLog. |
+|$CLEAR| clears MonitorLog data. |
 
 
 ### Example:
 
 ```C
-Panel.sendf(MonitorLogPanel, "Switched on after %d seconds", Seconds ); 
+Panel.sendf(MonitorLog, "Switched on after %d seconds", Seconds ); 
 ```
 ### See also:
 
