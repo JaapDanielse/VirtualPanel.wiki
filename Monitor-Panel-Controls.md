@@ -16,7 +16,7 @@ Reserved Channel:
 ### Monitor Log 
 The MonitorLog  is a scroll panel that (again for e.g. debugging) can be used to log or out put data.
 Reserved Channel:
-[MonitorLogPanel](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorLogPanel-Channel)
+[MonitorLogPanel](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorLog-Channel)
 
 ### Monitor Inputs
 For each of the monitor fields a monitor input is available. The monitor inputs can be used to input values or text using the keyboard. For the inputs minimum and maximum values or min/max string size  can be set.
