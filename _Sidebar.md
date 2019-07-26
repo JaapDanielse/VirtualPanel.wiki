@@ -42,7 +42,7 @@
 * Monitor Panel Channels
   * [Monitor](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Channel)
   * [MonitorField_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorField_'x'-Channel)
-  * [MonitorLogPanel](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorLogPanel-Channel)
+  * [MonitorLog](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorLog-Channel)
   * [MonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInput_'x'-Channel)
   * [MonitorInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInputLabel_'x'-Channel)
   * [MinMonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinMonitorInput_'x'-Channel)
