@@ -15,7 +15,7 @@ The first intended purpose of the panel is to support experiments, making it qui
 Either as text or as graph.
 
 ### Prototype
-The second purpose is to support prototyping. The pannel let's you figure out quickly what controls you need and how 
+The second purpose is to support prototyping. The panel let's you figure out quickly what controls you need and how 
 they should work. Making the step to a hardware implementation easier.
 I find, however, that in many cases the VirtualPanel Implementation "will do" and is convenient enough to serve it's purpose.
 
