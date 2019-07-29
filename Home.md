@@ -34,7 +34,7 @@ The VirtualPanel application features 5 panels with different functions:
   Messages log of communication between Arduino and VirtualPanel.
 
 The Main Panel and Graph Panel feature a predefined set of controls that can be selected from the Arduino.
-The Monitor- and Info Panel have a defined appearance where the the Arduino controls only the content.
+The Monitor- and Info Panel have a defined appearance where the Arduino controls only the content.
 The Message Log Panel simply log all messages.<br>
 
 This setup is, of course, a choice which might not create the most elegant UI, but it is a simple and fast setup in the Arduino sketch. And it is, in many cases, a better solution than the Serial Monitor.<br>
