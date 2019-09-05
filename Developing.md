@@ -35,7 +35,7 @@ The function call for sending data tot the panel is Panel.send(). This function 
 To get data from the panel the `Panel.Receive()` function must be called regularly.Preferably from `loop()`.
 The receive function will read the incoming messages, decode them and forward an event call to the `PanelCallback()` function in your Arduino code. This Callback receives the channel-Id as parameter.<br>
 In most cases there is no need to check the type because there is only one possible type.
-But id needed the type can be checked by  comparing the `Panel.vpr_type` variable to one of the defined type names (see: [Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables))<br>
+But if needed the type can be checked by  comparing the `Panel.vpr_type` variable to one of the defined type names (see: [Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables))<br>
 In handling the event using a switch function on the event (channel) is very efficient.<br>
 <br>
 **Code example**<br> 
