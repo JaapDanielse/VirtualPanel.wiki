@@ -5,7 +5,7 @@ and last a Remote sketch which can be used for both setups.
 The sketches use the SoftwareSerial (Arduino core)library.<br>
 An application of this is using an opto coupler in the serial connection and creating galvanic isolation while still being able to control using the panel.
 
-The Pane1Remote.ino used pin D10(RX)  and 11(TX) to communicate with the Remote.ino also on D10(RX) and D11(TX).<br>
+The Panel1Remote.ino used pin D10(RX)  and 11(TX) to communicate with the Remote.ino also on D10(RX) and D11(TX).<br>
 
 |Panel1Remote|Connects to|Remote    |
 |---:|:----------------:|:---|
