@@ -1,5 +1,5 @@
 The Panel.Delay() function allows to check incoming messages during a delay.
-If messages were received the delay will return with a true.<br>
+If messages are received the delay will return with a true.<br>
 You can opt to handle the incoming messages during the delay by setting the receive flag to true which will result in calling Panel.Receive() if any serial data was received.<br>
 This can cause a less precise delay time.<br>
 
