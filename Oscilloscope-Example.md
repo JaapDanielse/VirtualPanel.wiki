@@ -70,7 +70,7 @@ Time is displayed horizontally.<br>
 The amount of time depends on the setting of time per division (grid section) <br>
 
 ![PanelOneGraphImage2](https://user-images.githubusercontent.com/21175753/57193750-ffb1ab00-6f3e-11e9-82a6-fdd41e54065d.png)<br>
-_50 Hz at 50ms/div_<br>
+_50 Hz at 20ms/div_<br>
 
 ![PanelOneGraphImage1](https://user-images.githubusercontent.com/21175753/57193759-10fab780-6f3f-11e9-8b15-c333bbc38376.png)<br>
 _50 Hz at 10mS/div. (2.8V)_<br>
