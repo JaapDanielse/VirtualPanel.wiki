@@ -70,10 +70,10 @@ Time is displayed horizontally.<br>
 The amount of time depends on the setting of time per division (grid section) <br>
 
 ![PanelOneGraphImage2](https://user-images.githubusercontent.com/21175753/57193750-ffb1ab00-6f3e-11e9-82a6-fdd41e54065d.png)<br>
-_50 Hz at 20ms/div_<br>
+_50 Hz at 20ms/div._<br>
 
 ![PanelOneGraphImage1](https://user-images.githubusercontent.com/21175753/57193759-10fab780-6f3f-11e9-8b15-c333bbc38376.png)<br>
-_50 Hz at 10ms/div. <br>
+_50 Hz at 10ms/div._<br>
 
 Time per division can be set at:<br>
 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000 milliseconds per division. This influences the time per frame.<br>
@@ -83,7 +83,7 @@ Volts are displayed vertically.<br>
 The display size depends on the attenuator setting in mV or V/div. Attenuation can be set to 2 V/div, 1 V/div or 500, 200 and 100 mV/div. <br>
 
 ![PanelOneGraphImage3](https://user-images.githubusercontent.com/21175753/57193753-02ac9b80-6f3f-11e9-8cd7-a86324aef220.png)<br>
-_Same wave but now 2.0 V/div instead of 1.0 V/div. (2.1V)_<br>
+_Same wave but now 2.0 V/div instead of 1.0 V/div. (2.02V)_<br>
 
 In this showcase application the AVR AD converter uses the USB 5V supply voltage as reference. Therefore the input signal should lie between 0V and 5V. The voltage setting allows you to vertically shrink or enlarge the image to a convenient size.<br>
 
