@@ -12,7 +12,7 @@ __FString() cannot be used on Arduino DUE_
 
 ```C
 float FloatValue = 123.456
-Panel.sendf(Display_1, “Value %s”, _FString(FloatValue, 7, 2);  // output: "Value 0123.45"
+Panel.sendf(Display_1, “Value %s”, _FString(FloatValue, 7, 2));  // output: "Value 0123.45"
 ```
 Prints FloatValue using 5 chars, 3 of which are a ‘.’ and 2 decimals
 
