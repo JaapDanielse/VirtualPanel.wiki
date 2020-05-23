@@ -7,8 +7,8 @@ The Open channels open a file dialog by default allowing to select a file and op
 See options and examples below:
 
 Sending a 
-- void symply opens a file dialog.
-- dir. path only, sets dialog path.
+- void simply opens a file dialog.
+- directory path only, sets default / dialog path.
 - filename or wildcard + ext. opens or creates file via dialog.
 - ext. sets dialog file filter.
 - /f forces open/create w/o dialog if specified dir. / dialog dir. valid.
@@ -36,7 +36,7 @@ Panel.send(OpenFile_1, "MyNewFile.txt/f");
 Default directory is set by send or by dialog. Dialog can overwrite sent default directory.
 
 
-After the file opens an event is received on the same chanel: void (indicating the dialog as cancelled) or a line count
+After the file opens an event is received on the same channel: void (indicating the dialog as cancelled) or a line count
 of the file opened.<br>
 You must wait for this open result event before writing to the file to prevent data loss!<br> 
 
