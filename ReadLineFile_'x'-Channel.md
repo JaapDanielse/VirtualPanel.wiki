@@ -8,17 +8,17 @@ After open the reading starts at line 1. Reading can be set to a specific line n
 _Examples:_
 ```C
 // read next line
-Panel.send(RedLineFile_1);  
+Panel.send(ReadLineFile_1);  
 
 // set next line to read at 1000
-Panel.send(RedLineFile_1, (int32_t)1000);  
+Panel.send(ReadLineFile_1, (int32_t)1000);  
 ```
 A line read can be no longer than 60 chars. Trucated if longer.<br>
 
 
 After the file opens an event is received on the same channel: void (indicating the dialog as cancelled) or a line count
 of the file opened.<br>
-You must wait for this open result event before writing to the file to prevent data loss!<br> 
+You must wait for this open result event before reading the file.<br> 
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
