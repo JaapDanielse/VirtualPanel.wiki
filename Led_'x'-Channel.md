@@ -1,6 +1,6 @@
 **Controls visibility and color of Led's on the main panel**<br>
 The panel has 13 Led's with each their own channel (Led_1 - Led_13).
-A led can me made visible or invisible by sending a boo true or false.
+A led can me made visible or invisible by sending a boolean true or false.
 The led color can be set via a color string.
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
