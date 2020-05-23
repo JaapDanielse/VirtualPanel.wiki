@@ -10,7 +10,7 @@ To enable multiple _Fstring() functions in one sendf an overload with an externa
 
 `char * _FString(int32_t floatNumber, int16_t length, int16_t decimals);`
 
-Overload with external buffer parameter
+Overload with external buffer parameter<br>
 `char * _FString(int32_t floatNumber, int16_t length, int16_t decimals, char * buffer);`
 
 ### Example
@@ -26,8 +26,8 @@ Prints FloatValue using 5 chars, 3 of which are a ‘.’ and 2 decimals
 float FloatValue1 = 123.456
 float FloatValue2 = 456.789
 char ExtBuf[8]; // at least one more than 
-Panel.sendf(Display_1, “Value %s - %s”, _FString(FloatValue1, 7, 2),_FString(FloatValue2, 7, 2));  
-// output: "Value 0123.45 - 456.78"
+Panel.sendf(Display_1, “Value %s - %s”, _FString(FloatValue1, 7, 2),_FString(FloatValue2, 7, 2, ExtBuf));  
+// output: "Value 0123.45 - 456.78" (first one uses internal buffer)
 ```
 
 ### See also
