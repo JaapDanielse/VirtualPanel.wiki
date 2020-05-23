@@ -114,12 +114,9 @@ See my solution below:<br>
 
 ```C
 #include "VirtualPanel.h" // VirtualPanel library
-
 #include <Adafruit_NeoPixel.h> // NeoPixel (LedRing) library
-#define NEOPIXPIN A5 // NeoPixels Data pin
-#define NEOPIXCNT 1 // NeoPixels Pixel Count
 
-Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NEOPIXCNT, NEOPIXPIN, NEO_GRB + NEO_KHZ800);
+Adafruit_NeoPixel Pixels = Adafruit_NeoPixel(1, A5, NEO_GRB + NEO_KHZ800);
 
 bool power = false;
 byte red   = 0;
@@ -127,21 +124,18 @@ byte green = 0;
 byte blue  = 0;
 
 void setup() 
-{
-  Panel.begin();
-  pixels.begin(); // Init NeoPixel library.
+{ Panel.begin();
+  Pixels.begin(); // Init NeoPixel library.
 }
 
 void loop() 
-{
-  Panel.receive();
+{ Panel.receive();
 }
 
 void PanelCallback(vp_channel event)
 {
   switch (event)
-  {
-    case PanelConnected:
+  { case PanelConnected:
       Panel.send(Button_3, "on\noff");
       Panel.send(Slider_2, "red");
       Panel.send(Slider_3, "green");
@@ -153,27 +147,23 @@ void PanelCallback(vp_channel event)
       Panel.send(Slider_3, green);
       Panel.send(Slider_4, blue);
     break;
-
     case Button_3: power = !power;  break;
     case Slider_2: red   = Panel.vpr_int; break;
     case Slider_3: green = Panel.vpr_int; break;
     case Slider_4: blue  = Panel.vpr_int; break;
   }
-  
   Panel.sendf(Display_1, "R:%03d    G:%03d    B:%03d", red, green, blue);
   Panel.sendf(Display_2, "Brightness: %d%%", (int)((float)(red+green+blue)/7.65));
 
   if (power)
-  {
-    Panel.send(Led_1, "$RED");
-    pixels.setPixelColor(0, pixels.Color(red,green,blue)); // Clear seconds
-    pixels.show();
+  { Panel.send(Led_1, "$RED");
+    Pixels.setPixelColor(0, pixels.Color(red,green,blue));
+    Pixels.show();
   }
   else
-  {
-    Panel.send(Led_1, "$BLACK");
-    pixels.setPixelColor(0, pixels.Color(0,0,0)); // Clear seconds
-    pixels.show();
+  { Panel.send(Led_1, "$OFF");
+    Pixels.setPixelColor(0, pixels.Color(0,0,0)); 
+    Pixels.show();
   }
 }
 ```
