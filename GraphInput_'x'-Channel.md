@@ -56,7 +56,6 @@ PanelCallback(vp_channel event) {
 ```
 
 ### See also:
-[GraphInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphInput_'x'-Channel)<br>
 [GraphInputLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphInputLabel_'x'-Channel)<br>
 [MinGraphInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinGraphInput_'x'-Channel)<br>
 [MaxGraphInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxGraphInput_'x'-Channel)<br>
