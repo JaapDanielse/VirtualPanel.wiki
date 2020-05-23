@@ -1,4 +1,4 @@
-Color special strings can be used to set colors on Display, Button, Led, GraphButton, GraphText, ,GraphPen, GraphValue and GraphLabel <br>
+Color special strings can be used to set colors on PanelColor, Display, Button, Led, GraphButton, GraphText, ,GraphPen, GraphValue and GraphLabel <br>
 
 |Color name|
 |:----------|
@@ -21,6 +21,7 @@ Color special strings can be used to set colors on Display, Button, Led, GraphBu
 
 ### See also:
   * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
+  * [PanelColor](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelColor-Channel)
   * [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
   * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
   * [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
