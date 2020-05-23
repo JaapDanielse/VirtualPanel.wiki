@@ -1,0 +1,81 @@
+_VirtualPanel V1.1.0 - Under Construction_
+
+**Controls Reading a File**<br>
+The panel supports reading and writing 4 simultaneous files. To read these files an ReadLineFile_'x' channel is provided
+for each of the files: (ReadLineFile_1 - ReadLineFile_4).<br>
+After open the reading starts at line 1. Reading can be set to a specific line number by sending the requested line number as a uint32_t.<br>
+
+_Examples:_
+```C
+// read next line
+Panel.send(RedLineFile_1);  
+
+// set next line to read at 1000
+Panel.send(RedLineFile_1, (int32_t)1000);  
+```
+A line read can be no longer than 60 chars. Trucated if longer.<br>
+
+
+After the file opens an event is received on the same channel: void (indicating the dialog as cancelled) or a line count
+of the file opened.<br>
+You must wait for this open result event before writing to the file to prevent data loss!<br> 
+
+_Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+
+### Channel data:
+
+**Send**
+
+|Type|Description|
+|:---------|:-----------------------|
+|void| read next line |
+|int32_t| set next read line number. |
+
+**Receive** 
+
+|Type|Description|
+|:---------|:-----------------------|
+|string| line read |
+|void| end of file |
+
+### Example:
+```C
+Panel.send(OpenFile_1); // Open file using dialog
+
+PanelCallback(vp_channel event) 
+{ 
+  switch (event)
+  {
+    ...
+    case OpenFile_1:
+      if(Panel.vpr_type == vp_type::vp_long) 
+      { // file is open
+        Panel.sendf(MonitorLog, "File open"); // file was not opened
+        Panel.send(ReadLineFile_1); // request next line form file
+      }
+      else
+        Panel.sendf(MonitorLog, "File not open"); // file was not opened
+      break;
+
+    case ReadLineFile_1:
+      if (Panel.vpr_type == vp_type::vp_string) // check if not end of file
+      {
+        Panel.sendf(MonitorLog, "%s", Panel.vpr_string); // show in monitor
+        Panel.send(ReadLineFile_1); // request next line form file one
+      }
+      else
+      {
+        Panel.send(MonitorLog, "End Of File"); // show in monitor
+      }
+      break;
+  } 
+} 
+```
+
+### See also:
+[File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)<br>
+[OpenFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFile_'x'-Channel)<br>
+[OpenFileDialogTitle_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFileDialogTitle_'x'-Channel)<br> 
+[WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel)<br> 
+[ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ClearFile_'x'-Channel)<br> 
+[DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)<br> 
