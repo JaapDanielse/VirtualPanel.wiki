@@ -32,12 +32,23 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |void| returned when file not open (dialog discard) |
 
 ```C
-Panel.send(OpenFile_1, "C:\\users\\public\\"); // set a default directory 
-Panel.send(OpenFile_1, "*.txt"); //Open dialog with .txt as extention filter
-Panel.send(OpenFile_1, "C:\\users\\public\\MyNewFile.txt"); // Open dialog with MyNewFile.txt as proposed filename
-Panel.send(OpenFile_1, "MyNewFile.txt"); // Opens file using dialog in default directory
-Panel.send(OpenFile_1, "C:\\users\\public\\MyNewFile.txt/f"); // Open file without dialog (create if not exist)
-Panel.send(OpenFile_1, "MyNewFile.txt/f"); // Opens file in default directory without dialog
+// set a default directory 
+Panel.send(OpenFile_1, "C:\\users\\public\\"); 
+
+//Open dialog with .txt as extention filter
+Panel.send(OpenFile_1, "*.txt"); 
+
+// Open dialog with MyNewFile.txt as proposed filename
+Panel.send(OpenFile_1, "C:\\users\\public\\MyNewFile.txt"); 
+
+// Opens file using dialog in default directory
+Panel.send(OpenFile_1, "MyNewFile.txt"); 
+
+// Open file without dialog (create if not exist)
+Panel.send(OpenFile_1, "C:\\users\\public\\MyNewFile.txt/f"); 
+
+// Opens file in default directory without dialog
+Panel.send(OpenFile_1, "MyNewFile.txt/f"); 
 ```
 Default directory is set by send or by dialog. Dialog can overwrite sent default directory.
 
@@ -57,7 +68,7 @@ PanelCallback(vp_channel event)
       if(Panel.vpr_type == vp_type::vp_long) 
       { // file is open
         Panel.sendf(MonitorLog, "File open"); // file was not opened
-        Panel.send(ReadLineFile_1); // request next line form file (read comes in at ReadLineFile_1:)
+        Panel.send(ReadLineFile_1); // request next line form file
       }
       else
         Panel.sendf(MonitorLog, "File not open"); // file was not opened
@@ -67,7 +78,7 @@ PanelCallback(vp_channel event)
       if (Panel.vpr_type == vp_type::vp_string) // check if not end of file
       {
         Panel.sendf(MonitorLog, "%s", Panel.vpr_string); // show in monitor
-        Panel.send(ReadLineFile_1); // request next line form file one (when read comes in again at ReadLineFile_1:)
+        Panel.send(ReadLineFile_1); // request next line form file one
       }
       else
       {
