@@ -1,4 +1,4 @@
-The _Line function allows you  (similar to the _VLine() function)  to pack the X-from an Y-from and X-to Y-to  values (byte) into a unsigned long (uint32_t) to enable sending a line segment (two coordinates) as one entity.
+The _VLine function allows you  (similar to the _Line() function)  to pack the X-from an Y-from and X-to Y-to  values (byte) into a unsigned long (uint32_t) to enable sending a line segment (two coordinates) as one entity.
 In this function however the Y values are mapped to a GraphValue coordinate (0-255 bottom to top of screen) rather than a pixel coordinate (0-220 bottom to top of screen).
 
 ### Declaration
