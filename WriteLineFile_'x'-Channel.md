@@ -29,7 +29,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|string| write next line |
+|string| write sting to next line |
 |int32_t| set next write line number. |
 
 ### Example:
