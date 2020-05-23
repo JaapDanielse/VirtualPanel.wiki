@@ -101,7 +101,7 @@ To set the default path to the sketch directory you can use this snippet to extr
 ```
 
 ### See also:
-[OpenFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFile_'x'-Channel)<br> 
+[File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)<br>
 [OpenFileDialogTitle_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFileDialogTitle_'x'-Channel)<br> 
 [ReadLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ReadLineFile_'x'-Channel)<br> 
 [WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel)<br> 
