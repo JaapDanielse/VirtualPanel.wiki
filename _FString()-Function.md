@@ -1,4 +1,4 @@
-_VirtualPanel V1.1.0 - Under Construction (_FString() Overload)_
+_VirtualPanel V1.1.0 - Under Construction (FString() Overload)_
 
 Helper function to translate a float to a string.
 This function is a wrapper for the standard dtostrf() function but since it has  a char pointer output it can be used directly in Panel.sendf(). Furthermore instead of preceding spaces it delivers preceding zero's<br>
