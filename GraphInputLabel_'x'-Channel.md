@@ -4,6 +4,8 @@ _VirtualPanel V1.1.0 - Under Construction_
 The panel has 5 Inputs each with their own channel (GraphInput_1 - GraphInput_5).<br>
 With GraphInputLabel_1 to GraphInputLabel_5 the labels for these inputs can be set.
 
+![Clipboard01](https://user-images.githubusercontent.com/21175753/82738377-674bbb80-9d37-11ea-9a73-2b89b838a384.jpg)
+
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)_
 
 ### Channel data:
