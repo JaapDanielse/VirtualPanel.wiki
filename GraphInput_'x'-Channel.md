@@ -5,6 +5,8 @@ The panel has 5 Inputs each with their own channel (GraphInput_1 - GraphInput_5)
 These allow the input of numbers or text using the keyboard. Using additional channels the input label, minimum - and maximum values or string length can be set.<br>
 The inputs each overlap their corresponding GraphLabel: GraphInput_1 overlaps GraphLabel_1<br>
 
+![Clipboard01](https://user-images.githubusercontent.com/21175753/82738377-674bbb80-9d37-11ea-9a73-2b89b838a384.jpg)
+
 An input can be activated as volatile (it disappears when a value is submitted or cancelled) or 
 it can be activated as non-volatile it remains visible all the time.<br>
 The input maintains the type sent to it and checks if the value is valid for its type.<br>
