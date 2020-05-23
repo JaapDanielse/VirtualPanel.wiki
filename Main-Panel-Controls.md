@@ -13,7 +13,7 @@ Reserved Channel: [ApplicationName](https://github.com/JaapDanielse/VirtualPanel
 
 ### Panel Color
 The panel's color bars and the graph color bar can be set to distinguish between applications.<br>
-[PanelColor](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelColor-Channel)
+Reserved Channel: [PanelColor](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelColor-Channel)
 <br>
 
 ### Displays
