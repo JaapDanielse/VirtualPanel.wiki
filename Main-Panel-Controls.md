@@ -11,6 +11,11 @@ Next to the text the text size and color can be set.<br>
 Reserved Channel: [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
 <br>
 
+### Application Name
+The panel's color bars and the graph color bar can be set to distinguish between applications.<br>
+[PanelColor](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelColor-Channel)
+<br>
+
 ### Displays
 The panel has four displays (1-4) which can be used to output a string or numeric value<br>
 Displays 1 and 2 can be used over the full width of the display pane. In this case they overlap displays 3 and 4 which cover only half the pane. Next to the text the text size and color can be set.<br>
