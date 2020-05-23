@@ -21,7 +21,7 @@ Reserved Channel: [OpenFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wi
 
 ### FileOpenDialog
 Sets the title of the file dialog to identify the function of the file you are opening.<br>
-[OpenFileDialogTitle_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFileDialogTitle_'x'-Channel)
+Reserved Channel: [OpenFileDialogTitle_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFileDialogTitle_'x'-Channel)
 
 ### ReadLineFile
 Reads a line from one of the files or sets the desired read position.<br>
