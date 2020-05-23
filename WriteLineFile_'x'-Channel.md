@@ -10,10 +10,10 @@ The first line in a file is line 1.<br>
 
 _Examples:_
 ```C
-// read next line
-Panel.send(WriteLineFile_1);  
+// write next line
+Panel.send(WriteLineFile_1, "Line to write");  
 
-// set next line to read at 1000
+// set next line to write at 1000. (create intermediate lines if they don't exist
 Panel.send(WriteLineFile_1, (int32_t)1000);  
 ```
 
