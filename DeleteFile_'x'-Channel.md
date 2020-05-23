@@ -7,7 +7,7 @@ After open the sending a void to the DeleteFile_'x' channel deletes the file and
 
 _Examples:_
 ```C
-// read next line
+// delete the open file
 Panel.send(DeleteFile_1);  
 ```
 
