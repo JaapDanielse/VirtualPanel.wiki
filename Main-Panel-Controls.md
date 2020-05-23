@@ -11,7 +11,7 @@ Next to the text the text size and color can be set.<br>
 Reserved Channel: [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
 <br>
 
-### Application Name
+### Panel Color
 The panel's color bars and the graph color bar can be set to distinguish between applications.<br>
 [PanelColor](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelColor-Channel)
 <br>
