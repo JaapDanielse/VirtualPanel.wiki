@@ -26,5 +26,10 @@ Uses the standard windows beep function to create tone.
 The function can be activated by a void over the Beep channel which generates a 500 Hz tone during 400 ms.<br>
 Activated with a int16_t the frequency is determined by it's value where the duration is still 400 ms.<br>
 When activated with a long32_t value which packs both frequency and duration both can be controlled.<br>
-Reserved Channels: [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
+Reserved Channel: [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-Channel)
 <br>
+
+### File Controls
+Set of controls to open, create, read, write, clear and delete files<br>
+Extended Control Description: [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)
+
