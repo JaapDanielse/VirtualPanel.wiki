@@ -5,6 +5,8 @@ The MinGraphInput_'x' sets the minimum value or string length for their correspo
 The input maintains the type sent to it and checks if the value is valid for its type and the specified Minimum and Maximum value.<br>
 When a value is invalid the value it is displayed in red.<br>
 
+![Clipboard01](https://user-images.githubusercontent.com/21175753/82738377-674bbb80-9d37-11ea-9a73-2b89b838a384.jpg)
+
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)_
 
 ### Channel data:
