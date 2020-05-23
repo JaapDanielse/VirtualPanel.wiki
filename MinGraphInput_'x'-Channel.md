@@ -1,3 +1,5 @@
+_VirtualPanel V1.1.0 - Under Construction_
+
 **Sets the minimum value or string length of the GraphInputs on the Graph panel**<br>
 The panel has 5 Inputs each with their own channel (GraphInput_1 - GraphInput_5).<br>
 The MinGraphInput_'x' sets the minimum value or string length for their corresponding GraphInput_'x'.<br>
