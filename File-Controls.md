@@ -1,6 +1,39 @@
+_VirtualPanel V1.1.0 - Under Construction _
 
+### File Control Overview
+File controls allow you to read and write files from the Arduino.
+This is done in a way to make things as simple as possible but allow for maximum flexibility at the same time.
 
+If you want to open a file you can simply send a void message to do so to the panel. A dialog will open and you can select a file. You receive the number of lines in the file as a result. After this you can read and write. You read from the beginning and write at the end. If you read past the end of the file you receive a 'void'.
 
-OpenFile
+More complex operations are possible by changing the read or write position. This is done by sending a read or write with a 'int32_t' containing the desired line number to the panel. The next read or write will be from or to that line.
+When writing all intermediate lines will be created automatically. So if you open an new file, set the write counter at 1000 and write a line you will have a file with a 1000 lines. 
 
-FileOpenDialog
+To open a file you can pass a file path, filename or file extension this will be passed to the dialog. Sending a directory path will set the default directory. And finally you don't need to go through a dialog to open or create a file.
+
+There are also options to clear an open file or delete it.
+You don't need to close a file. Opening a new one on the same channel will do this automatically. 
+
+### OpenFile
+Requests opening a file. There can be four files open at one time.
+[OpenFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFile_'x'-Channel)
+
+### FileOpenDialog
+Sets the title of the file dialog to identify the function of the file you are opening.
+[OpenFileDialogTitle_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFileDialogTitle_'x'-Channel)
+
+### ReadLineFile
+Reads a line from one of the files or sets the desired read position.
+[ReadLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ReadLineFile_'x'-Channel)
+
+### WriteLineFile
+Writes a line to one of the files or sets the desired write position.
+[WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel)
+
+### ClearFile
+Clears the content of a file. Read an write positions are reset to line 1.
+[ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ClearFile_'x'-Channel)
+
+### DeleteFile
+Delete a file.
+[DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)
