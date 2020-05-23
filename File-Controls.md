@@ -32,7 +32,7 @@ Writes a line to one of the files or sets the desired write position.<br>
 Reserved Channel: [WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel)
 
 ### ClearFile
-Clears the content of a file. Read an write positions are reset to line 1.<br>
+Clears the content of a file. Read and Write positions are reset to line 1.<br>
 Reserved Channel: [ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ClearFile_'x'-Channel)
 
 ### DeleteFile
