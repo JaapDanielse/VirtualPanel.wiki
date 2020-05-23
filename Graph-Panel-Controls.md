@@ -44,7 +44,7 @@ Reserved Channel:
 <br>
 
 ### Drawing (point, Line, Circle, Text)
-Next to the graph functions there are drawing functions. This include writing a line section, writing consecutive line points, a single pixel and a text on a specific place on the pane.<br>
+Next to the graph functions there are drawing functions. This include writing a line section, writing consecutive line points, a single pixel, a circle and a text on a specific place on the pane.<br>
 A set of helper functions aid in packing point or line coordinates in one data structure.<br>
 Reserved Channels: 
 [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel),
