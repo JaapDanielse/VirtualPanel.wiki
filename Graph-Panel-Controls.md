@@ -43,13 +43,13 @@ Reserved Channel:
 [GraphButton_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphButton_'x'-Channel)
 <br>
 
-### Drawing (point, Line, Text)
+### Drawing (point, Line, Circle, Text)
 Next to the graph functions there are drawing functions. This include writing a line section, writing consecutive line points, a single pixel and a text on a specific place on the pane.<br>
 A set of helper functions aid in packing point or line coordinates in one data structure.<br>
 Reserved Channels: 
-[GraphPen](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphPen-Channel),
-[GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel),
 [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel),
+[GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel),
+[GraphDrawCircle](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawCircle-Channel),
 [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel),
 <br>
 
