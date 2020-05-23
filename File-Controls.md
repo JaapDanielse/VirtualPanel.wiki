@@ -15,25 +15,25 @@ There are also options to clear an open file or delete it.
 You don't need to close a file. Opening a new one on the same channel will do this automatically. 
 
 ### OpenFile
-Requests opening a file. There can be four files open at one time.
+Requests opening a file. There can be four files open at one time.<br>
 [OpenFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFile_'x'-Channel)
 
 ### FileOpenDialog
-Sets the title of the file dialog to identify the function of the file you are opening.
+Sets the title of the file dialog to identify the function of the file you are opening.<br>
 [OpenFileDialogTitle_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFileDialogTitle_'x'-Channel)
 
 ### ReadLineFile
-Reads a line from one of the files or sets the desired read position.
+Reads a line from one of the files or sets the desired read position.<br>
 [ReadLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ReadLineFile_'x'-Channel)
 
 ### WriteLineFile
-Writes a line to one of the files or sets the desired write position.
+Writes a line to one of the files or sets the desired write position.<br>
 [WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel)
 
 ### ClearFile
-Clears the content of a file. Read an write positions are reset to line 1.
+Clears the content of a file. Read an write positions are reset to line 1.<br>
 [ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ClearFile_'x'-Channel)
 
 ### DeleteFile
-Delete a file.
+Delete a file.<br>
 [DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)
