@@ -10,4 +10,6 @@ Pen size special string can be used for GraphDrawLine and GraphValue.
 
 ### See also
 [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)<br>
+[GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)<br>
 [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)<br>
+[GraphDrawCircle](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawCircle-Channel)<br>
