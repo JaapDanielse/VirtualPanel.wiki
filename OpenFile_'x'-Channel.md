@@ -1,7 +1,11 @@
 _VirtualPanel V1.1.0 - Under Construction_
 
 **Controls Opening a File**<br>
-The panel has 4 files their own channel (OpenFile_1 - OpenFile_4).<br>
+The panel supports reading and writing 4 simultaneous files. To open these filed an OpenFile_'x' channel is provided
+for each of the files: (OpenFile_1 - OpenFile_4).<br>
+The Open channels open a file dialog by default allowing to select a file and open this. The dialog also creates a file if it does not exist. If desired the dialog can be omitted providing the file exists.<br>
+See options and examples below:
+
 Sending a 
 - void symply opens a file dialog.
 - dir. path only, sets dialog path.
