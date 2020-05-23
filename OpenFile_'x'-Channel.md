@@ -1,5 +1,6 @@
-**Controls Opening a File**<br>
 _VirtualPanel V1.1.0 - Under Construction_
+
+**Controls Opening a File**<br>
 The panel has 4 files their own channel (OpenFile_1 - OpenFile_4).<br>
 Sending a 
 - void symply opens a file dialog.
