@@ -95,4 +95,3 @@
   * [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example)
   * [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
   * [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
-* [Release Notes](https://github.com/JaapDanielse/VirtualPanel/wiki/Release-Notes)
