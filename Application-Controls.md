@@ -3,6 +3,12 @@ When the panel connects to an Arduino (using the VirtualPanel Lib) a void event 
 Reserved Channel: [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)
 <br>
 
+
+### Panel Color
+Control to change the color of the Main panel and Graph pannel's color bars.<br>
+Reserved Channel: [PanelColor](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelColor-Channel)
+<br>
+
 ### Reset
 To reset the panel for re-initializing (for instance for using multiple layouts in one application) a reset 
 event can be created over the reset channel. This will again result in a void PannelConnected event.<br>
