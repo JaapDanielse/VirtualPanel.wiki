@@ -136,34 +136,34 @@ void PanelCallback(vp_channel event)
 {
   switch (event)
   { case PanelConnected:
-      Panel.send(Button_3, "on\noff");
-      Panel.send(Slider_2, "red");
+      Panel.send(Button_3, "on\noff"); //set button label
+      Panel.send(Slider_2, "red"); // set slider labels
       Panel.send(Slider_3, "green");
       Panel.send(Slider_4, "blue");
-      Panel.send(MaxSlider_2, (int16_t)255);
+      Panel.send(MaxSlider_2, (int16_t)255); // set slider max value
       Panel.send(MaxSlider_3, (int16_t)255);
       Panel.send(MaxSlider_4, (int16_t)255);
-      Panel.send(Slider_2, red);
+      Panel.send(Slider_2, red);  set slider current value
       Panel.send(Slider_3, green);
       Panel.send(Slider_4, blue);
     break;
-    case Button_3: power = !power;  break;
-    case Slider_2: red   = Panel.vpr_int; break;
+    case Button_3: power = !power;  break; // catch button 3 power toggle
+    case Slider_2: red   = Panel.vpr_int; break; // catch slider events, copy value
     case Slider_3: green = Panel.vpr_int; break;
     case Slider_4: blue  = Panel.vpr_int; break;
   }
-  Panel.sendf(Display_1, "R:%03d    G:%03d    B:%03d", red, green, blue);
+  Panel.sendf(Display_1, "R:%03d    G:%03d    B:%03d", red, green, blue); // send to display
   Panel.sendf(Display_2, "Brightness: %d%%", (int)((float)(red+green+blue)/7.65));
 
   if (power)
-  { Panel.send(Led_1, "$RED");
-    Pixels.setPixelColor(0, pixels.Color(red,green,blue));
-    Pixels.show();
+  { Panel.send(Led_1, "$RED"); // set led on (red)
+    Pixels.setPixelColor(0, Pixels.Color(red,green,blue)); // set Pixel color
+    Pixels.show(); // send to Pixel
   }
   else
-  { Panel.send(Led_1, "$OFF");
-    Pixels.setPixelColor(0, pixels.Color(0,0,0)); 
-    Pixels.show();
+  { Panel.send(Led_1, "$OFF"); // set led off
+    Pixels.setPixelColor(0, Pixels.Color(0,0,0)); // Pixel off
+    Pixels.show(); // send to Pixel
   }
 }
 ```
