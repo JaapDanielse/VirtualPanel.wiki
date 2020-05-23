@@ -1,5 +1,5 @@
 For both the send() and sendf() functions, overloads have been created to support the standard Arduino F() macro
-for strings. This will allow you to maintain string data in the program memory rather than in the ram memory.<br>
+for strings. This will allow you to maintain string data in the program memory rather than in the SRAM memory.<br>
 _The F() macro cannot be used on Arduino DUE_
 
 ### Example:
