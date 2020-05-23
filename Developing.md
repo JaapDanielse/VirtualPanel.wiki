@@ -169,7 +169,8 @@ void PanelCallback(vp_channel event)
 ```
 
  
-To help you design a suitable panel layout you can use the Panel Layout Forms (top of this page).<br>
+To help you design a suitable panel layout you can use the Panel Layout Forms (top of this page) and sketch your
+ideas with a pencil before coding.<br>
 
 
 ### See also:
