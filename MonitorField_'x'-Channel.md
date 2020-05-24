@@ -23,7 +23,7 @@ _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki
 ### Example:
 
 ```C
-Panel.sendf(MonitorField_1, F("Sensor value: %d//%d"), SensorValue, ValueCount ); 
+Panel.sendf(MonitorField_1, "Sensor value: %d//%d", SensorValue, ValueCount ); 
 
 Panel.send(MonitorField_1, "Double click me!"); 
 
