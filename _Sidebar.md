@@ -94,5 +94,5 @@
   * [Signal Generator](https://github.com/JaapDanielse/VirtualPanel/wiki/Signal-Generator-Example)
   * [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example)
   * [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
-  * [4ChannelVoltmeter/Logger](https://github.com/JaapDanielse/VirtualPanel/wiki/4ChannelVoltmeter-Example)
+  * [4ChannelVoltmeter](https://github.com/JaapDanielse/VirtualPanel/wiki/4ChannelVoltmeter-Example)
   * [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
