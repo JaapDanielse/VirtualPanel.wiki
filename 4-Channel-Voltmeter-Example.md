@@ -89,10 +89,8 @@ If the threshold values are exceeded during a display interval the highest or lo
 When alarms are set an extra button appears on the left of the graph panel. This allows to display or hide alarm lines in the graph panel.
 Alarm lines represent only set alarms. If an alarm is set to 0 it will not be shown. An alarm line starts with a channel color section to indicate the channel it belongs to. 
 
-
-
 ## Log View
-![LogViewPanel](https://user-images.githubusercontent.com/21175753/85900669-7d4e0f80-b800-11ea-8867-e251be2dbc54.png)
+![LogViewPanel](https://user-images.githubusercontent.com/21175753/85900938-f8afc100-b800-11ea-9baf-7444bc31320a.png)
 
 In log view mode you can view a recording made. 
 You simply open a previously recorded log file and then play or page through it.
