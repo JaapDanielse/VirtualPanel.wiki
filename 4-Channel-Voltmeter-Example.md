@@ -6,7 +6,7 @@ _VirtualPanel V1.1.0 - Under Construction_
 This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega. It is primarily intended to show the VirtualPanel's possibilities.
 
 But, although limited in its possibilities this sketch provides you with a usable (and useful) instrument.
-This showcase demonstrates advance functionality that can be achieved using both old and new functions in VirtualPanel.
+This showcase demonstrates advanced functionality that can be achieved using both old and new functions in VirtualPanel.
 The application demonstrates the use of multiple screen layouts (Meter, Settings, Log view), context dependent info screens, reading and writing data specific sections (recording settings, alarm index, log data) and indexing the recorded alarm positions in the log.
 
 ### Features
@@ -69,6 +69,23 @@ You can set the number of digits used in display and recording. The default is s
 If you want to enhance accuracy _See: Linear Correction Function_
 
 ## Voltmeter
+The voltmeter supports 4 channels (A0 - A3) Measured values can be recorded. 
+During recording Channels cannot be enabled or disabled and settings cannot be changed. 
+In the image on the top of this page controls are described.
+From the meter panel the settings panel and the logview panel van be activated.
+Each panel has its own info panel. Both the info panel and the graph panel can be toggled on and off.
+
+### Channel Names
+In the graph Panel the graph labels show the channel names (default CH1 - CH4) these can be changed by double clicking the label.
+The channels names are also displayed in the graph panel and stored as settings and as part of the recording.
+
+### Alarms
+If a measured value goes over the upper alarm value or below the lower alarm value the value is displayed as red (high) or blue (low).
+If the threshold values are exceeded during a display interval the highest or lowest value is retained.
+
+### Alarm Lines
+When alarms are set an extra button appears on the left of the graph panel. This allows to display or hide alarm lines in the graph panel.
+Alarm lines represent only set alarms. If an alarm is set to 0 it will not be shown. An alarm line starts with a channel color section to indicate the channel it belongs to. 
 
 
 
