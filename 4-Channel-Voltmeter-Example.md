@@ -54,7 +54,11 @@ If desired the range of the measurements can extended by using a voltage divider
 
 See schematic below.
 
+![voltage divider](https://user-images.githubusercontent.com/21175753/85901355-f6019b80-b801-11ea-997b-a90930b16950.png)
 
+R1 and R2 connect the input to ground. These should have relatively high values (10kOhm or more).
+If they have the same value the voltage is divided by two. (Attenuation 2x, approx 10V.) 
+R3 is optional but protects the Analog pin against over voltage. Again 10kOhm is a good value).
 
 ### Alarms
 For each channel you can set alarm voltages that go off when measurements go above the upper threshold or below the lower threshhold.
