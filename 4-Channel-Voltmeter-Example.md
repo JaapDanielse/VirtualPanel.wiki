@@ -54,7 +54,7 @@ If desired the range of the measurements can extended by using a voltage divider
 
 See schematic below.
 
-![voltage divider](https://user-images.githubusercontent.com/21175753/85901355-f6019b80-b801-11ea-997b-a90930b16950.png)
+![voltage divider](https://user-images.githubusercontent.com/21175753/85901696-af607100-b802-11ea-93e2-75322ac14ed3.png)
 
 R1 and R2 connect the input to ground. These should have relatively high values (10kOhm or more).
 If they have the same value the voltage is divided by two. (Attenuation 2x, approx 10V.) 
