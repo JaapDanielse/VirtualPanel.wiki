@@ -92,7 +92,8 @@ Alarm lines represent only set alarms. If an alarm is set to 0 it will not be sh
 
 
 ## Log View
-![logview](https://user-images.githubusercontent.com/21175753/85899139-ee3ff800-b7fd-11ea-8da7-c4b9e1f4d4cf.jpg)
+![LogViewPanel](https://user-images.githubusercontent.com/21175753/85900568-58599c80-b800-11ea-9760-634d99d8e257.png)
+
 
 In log view mode you can view a recording made. 
 You simply open a previously recorded log file and then play or page through it.
