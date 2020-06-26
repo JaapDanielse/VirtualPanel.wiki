@@ -23,7 +23,9 @@ and measures about 1.1 V. The "about" is depending on the specific implementatio
 but in the same processor it is fairly stable (there is dependency on temperature and voltage but...). 
 Once you know it you can use it to calculate the USB Voltage.
 To measure this this Application asks you to measure the voltage between ground and the AREF pin. 
+
 ![Calibrate](https://user-images.githubusercontent.com/21175753/85875678-e0c24800-b7d4-11ea-91cb-14943cfacd56.jpg)
+
 This pin is a stabilized connection to the Arduino VCC.
 The value you enter is used to calulate the actual Bandgap reference voltage. This is stored in the EEPROM and when you connect to a random USB port it is used to determine the voltage of this. 
 Measurements are made using the calibrated value and are (fairly) accurate up to about a 1/100 V.
@@ -31,7 +33,9 @@ Measurements are made using the calibrated value and are (fairly) accurate up to
 ### Measure Interval
 The application measures all channels constantly. These measurements are displayed and recorded only on set intervals (default 250ms)
 The interval can be set from 100ms to 2000ms.
+
 ![Interval](https://user-images.githubusercontent.com/21175753/85875598-c38d7980-b7d4-11ea-9a72-115ab1ad8130.jpg)
+
 If an alarm occurs within the interval the highest/lowest value is maintained and displayed or recorded.
 
 ### Attenuation
