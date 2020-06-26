@@ -77,10 +77,6 @@ In log view mode you can view a recording made.
 You simply open a previously recorded log file and then play or page through it.
 You can also search for the next or previous alarm condition.
 
-
-
-
-
 ## Linear Correction Function
 In the application is a linear correction function implemented that brings the displayed values closer to reality (at least my DMM's reality).
 I found that a series of Arduino's I tested could use the same correction parameters. This might not always be the case.
