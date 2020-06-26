@@ -70,11 +70,49 @@ If you want to enhance accuracy _See: Linear Correction Function_
 
 ## Voltmeter
 
+
+
 ## Log View
+In log view mode you can view a recording made. 
+You simply open a previously recorded log file and then play or page through it.
+You can also search for the next or previous alarm condition.
 
 
 
 
 
 ## Linear Correction Function
+In the application is a linear correction function implemented that brings the displayed values closer to reality (at least my DMM's reality).
+I found that a series of Arduino's I tested could use the same correction parameters. This might not always be the case.
+So here is how to fine-calibrate.
+
+This requires a bit of coding and careful measurements and calculations.
+In the main module code you find:
+```C
+const float SlopeCorrection  = 0.998336;  // linear correction function a (y=ax+b) where x = v-measured and y=displayed
+const float OffsetCorrection = 0.012479;  // linear correction function b
+
+//const float SlopeCorrection  = 1.0;  // use these lines when re-calibrating slope
+//const float OffsetCorrection = 0.0;  // 
+```
+Change this to use the out commented values (1.0 and 0.0)
+Now connect a voltage source of about 1.0V - 1.5V to an un-attenuated channel and measure with both a DMM and the application.
+Write down the values as D1 and A1.
+Do the same with a voltage of between 3.5 and 4.5 volts. Write down the values as D2 and A2.
+Now we will construct a linear function (y=ax+b) that transforms input (A) = x into display value (D) = y.
+
+To find a (SlopeCorrection) calculate (D2 - D1) / (A2 - A1) (should be close to 1)
+To find b (OffsetCorrection) calculate D2 - (A2 * SlopeCorrection) (should be close to 0)
+
+Now fill the found values into the code as accurate as reasonable and check the results.
+Good luck!
+
+
+
+
+
+
+
+
+
 
