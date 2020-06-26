@@ -39,9 +39,18 @@ The interval can be set from 100ms to 2000ms.
 If an alarm occurs within the interval the highest/lowest value is maintained and displayed or recorded.
 
 ### Attenuation
-If desired a 
+If desired the range of the measurements can extended by using a voltage divider. Using a few resistors the range can be extended up to 4 times
+(approx. 20V). This can be done separately for each channel. 
+
+![attenuation](https://user-images.githubusercontent.com/21175753/85883403-34d32980-b7e1-11ea-9414-f766fd944445.jpg)
+
+See schematic below.
+
+
 
 ### Alarms
+
+![LowerAlarm](https://user-images.githubusercontent.com/21175753/85884315-bbd4d180-b7e2-11ea-9f59-9bd3e3a28476.jpg)
 
 ## Voltmeter
 
