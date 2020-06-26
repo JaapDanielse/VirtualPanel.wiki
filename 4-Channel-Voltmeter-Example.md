@@ -24,7 +24,7 @@ but in the same processor it is fairly stable (there is dependency on temperatur
 Once you know it you can use it to calculate the USB Voltage.
 To measure this this Application asks you to measure the voltage between ground and the AREF pin. 
 
-![Calibrate](https://user-images.githubusercontent.com/21175753/85875678-e0c24800-b7d4-11ea-91cb-14943cfacd56.jpg)
+![Calibrate](https://user-images.githubusercontent.com/21175753/85883267-ff2e4080-b7e0-11ea-94ce-e769d215535c.jpg)
 
 This pin is a stabilized connection to the Arduino VCC.
 The value you enter is used to calulate the actual Bandgap reference voltage. This is stored in the EEPROM and when you connect to a random USB port it is used to determine the voltage of this. 
