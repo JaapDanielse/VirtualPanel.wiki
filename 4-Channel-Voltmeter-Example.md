@@ -1,6 +1,7 @@
 _VirtualPanel V1.1.0 - Under Construction_
 # (AVR) 4 Channel Voltmeter/Logger Example/Showcase
 
+![MeterPanel](https://user-images.githubusercontent.com/21175753/85872831-96d76300-b7d0-11ea-97a1-e5ac38d2b4ef.png)
 
 This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega. It is primarily intended to show the VirtualPanel's possibilities.
 
@@ -10,13 +11,32 @@ The application demonstrates the use of multiple screen layouts (Meter, Settings
 
 A number of AVR architecture specific functions are used. To enable accurate measurements band gap calibration is implemented. Oversampling measurements is used to measure  2 extra bits - 12 bits (4096) values.
 Application settings are saved in the EEPROM memory and restored on restart.
-![MeterPanel](https://user-images.githubusercontent.com/21175753/85872831-96d76300-b7d0-11ea-97a1-e5ac38d2b4ef.png)
-
 
 ## Settings
 ### Band Gap Calibration
+The Arduino processor is relying on the USB voltage to measure using the Analog inputs. 
+It measures its input values with this voltage as reference and and divides this in 1023 values.
+The input voltage is expressed in then number of 1/2023's of the input voltage.
+The USB standard allows for voltages between 4.40V and 5.25V. This makes quite a difference when measuring.
+Now the Arduino processor has a feature called the Band Gap reference. This is based on the valence and conduction voltage levels of Silicon
+and measures about 1.1 V. The "about" is depending on the specific implementation in your processor. It can vary quit a bit from processor to processor
+but in the same processor it is fairly stable (there is dependency on temperature and voltage but...). 
+Once you know it you can use it to calculate the USB Voltage.
+To measure this this Application asks you to measure the voltage between ground and the AREF pin. 
+![Calibrate](https://user-images.githubusercontent.com/21175753/85875678-e0c24800-b7d4-11ea-91cb-14943cfacd56.jpg)
+This pin is a stabilized connection to the Arduino VCC.
+The value you enter is used to calulate the actual Bandgap reference voltage. This is stored in the EEPROM and when you connect to a random USB port it is used to determine the voltage of this. 
+Measurements are made using the calibrated value and are (fairly) accurate up to about a 1/100 V.
+
 ### Measure Interval
+The application measures all channels constantly. These measurements are displayed and recorded only on set intervals (default 250ms)
+The interval can be set from 100ms to 2000ms.
+![Interval](https://user-images.githubusercontent.com/21175753/85875598-c38d7980-b7d4-11ea-9a72-115ab1ad8130.jpg)
+If an alarm occurs within the interval the highest/lowest value is maintained and displayed or recorded.
+
 ### Attenuation
+If desired a 
+
 ### Alarms
 
 ## Voltmeter
@@ -27,4 +47,5 @@ Application settings are saved in the EEPROM memory and restored on restart.
 
 
 
+## Linear Correction Function
 
