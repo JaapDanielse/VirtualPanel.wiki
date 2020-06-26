@@ -10,8 +10,8 @@ The application demonstrates the use of multiple screen layouts (Meter, Settings
 
 A number of AVR architecture specific functions are used. To enable accurate measurements band gap calibration is implemented. Oversampling measurements is used to measure  2 extra bits - 12 bits (4096) values.
 Application settings are saved in the EEPROM memory and restored on restart.
+![MeterPanel](https://user-images.githubusercontent.com/21175753/85872831-96d76300-b7d0-11ea-97a1-e5ac38d2b4ef.png)
 
-![meterview png](https://user-images.githubusercontent.com/21175753/85869563-23335700-b7cc-11ea-924b-9dc57a7ad6b1.jpg)
 
 ## Settings
 ### Band Gap Calibration
