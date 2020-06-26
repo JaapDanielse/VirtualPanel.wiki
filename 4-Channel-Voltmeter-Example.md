@@ -9,8 +9,14 @@ But, although limited in its possibilities this sketch provides you with a usabl
 This showcase demonstrates advance functionality that can be achieved using both old and new functions in VirtualPanel.
 The application demonstrates the use of multiple screen layouts (Meter, Settings, Log view), context dependent info screens, reading and writing data specific sections (recording settings, alarm index, log data) and indexing the recorded alarm positions in the log.
 
+###Features
 A number of AVR architecture specific functions are used. To enable accurate measurements band gap calibration is implemented. Oversampling measurements is used to measure  2 extra bits - 12 bits (4096) values.
 Application settings are saved in the EEPROM memory and restored on restart.
+
+###Limitations
+Working (in principal) on just the Arduino hardware you can only measure positive between 0v and approx. 5v.
+All measurements use the same ground, and this is also the USB ground. Connecting via a USB isolation module(about $10) mitigates that problem.
+The voltage scale can be stretched using voltage dividers (just a couple of resistors, _see:Attenuation_) but the common ground remains. 
 
 ## Settings
 ### Band Gap Calibration
@@ -49,8 +55,18 @@ See schematic below.
 
 
 ### Alarms
+For each channel you can set alarm voltages that go off when measurements go above the upper threshold or below the lower threshhold.
+
+![UpperAlarm](https://user-images.githubusercontent.com/21175753/85886711-dc068f80-b7e6-11ea-9a8c-7353a5c9d2d0.jpg)
 
 ![LowerAlarm](https://user-images.githubusercontent.com/21175753/85884315-bbd4d180-b7e2-11ea-9f59-9bd3e3a28476.jpg)
+
+### Digits
+You can set the number of digits used in display and recording. The default is set to two which about the same as the practical accuracy.
+
+![digits](https://user-images.githubusercontent.com/21175753/85891449-65ba5b00-b7ef-11ea-847f-b39218eba4b0.png)
+
+If you want to enhance accuracy _See: Linear Correction Function_
 
 ## Voltmeter
 
