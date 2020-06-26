@@ -19,6 +19,8 @@ All measurements use the same ground, and this is also the USB ground. Connectin
 The voltage scale can be stretched using voltage dividers (just a couple of resistors, _see:Attenuation_) but the common ground remains. 
 
 ## Settings
+![Settings](https://user-images.githubusercontent.com/21175753/85898929-7d98db80-b7fd-11ea-8851-eff267408696.jpg)
+
 ### Band Gap Calibration
 The Arduino processor is relying on the USB voltage to measure using the Analog inputs. 
 It measures its input values with this voltage as reference and and divides this in 1023 values.
