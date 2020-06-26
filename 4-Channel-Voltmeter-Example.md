@@ -98,9 +98,11 @@ Do the same with a voltage of between 3.5 and 4.5 volts. Write down the values a
 Now we will construct a linear function (y=ax+b) that transforms input (A) = x into display value (D) = y.
 
 To find a (SlopeCorrection) calculate (D2 - D1) / (A2 - A1) (should be close to 1)
+
 To find b (OffsetCorrection) calculate D2 - (A2 * SlopeCorrection) (should be close to 0)
 
 Now fill the found values into the code as accurate as reasonable and check the results.
+
 Good luck!
 
 
