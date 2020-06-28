@@ -1,4 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
 # (AVR) 4 Channel Voltmeter/Logger Example/Showcase
 
 ![MeterPanel](https://user-images.githubusercontent.com/21175753/85872831-96d76300-b7d0-11ea-97a1-e5ac38d2b4ef.png)
