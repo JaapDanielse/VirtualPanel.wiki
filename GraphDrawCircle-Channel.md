@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 **With GraphDrawCircle you can draw a circle or circle segment on the graph pane.**<br>
 To write a circle a number of parameters are needed: the center coordinate (x,y), and the radius. 
 Using the _Circle() helper function you can pack these parameters in one sting and draw the desired circle.
