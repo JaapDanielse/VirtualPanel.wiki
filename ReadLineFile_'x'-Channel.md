@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 **Controls Reading a File**<br>
 The panel supports reading and writing 4 simultaneous files. To read these files an ReadLineFile_'x' channel is provided
 for each of the files: (ReadLineFile_1 - ReadLineFile_4).<br>
