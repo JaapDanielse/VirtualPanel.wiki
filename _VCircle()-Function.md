@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 The _VCircle function allows you (similar to the _Circle() function) to pack a set of circle parameters into a string to enable sending a complete circle (segment) as one entity. In this function however the Y values are mapped to a GraphValue coordinate (0-255 bottom to top of screen) rather than a pixel coordinate (0-220 bottom to top of screen).
 
 ### Declaration
