@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 **Controls Writing a File**<br>
 The panel supports reading and writing 4 simultaneous files. To write these files an WriteLineFile_'x' channel is provided
 for each of the files: (WriteLineFile_1 - WriteLineFile_4).<br>
