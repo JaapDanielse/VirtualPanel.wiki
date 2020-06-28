@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 **Controls deleting a File**<br>
 The panel supports reading and writing 4 simultaneous files. To delete a file a DeleteFile_'x' channel is provided
 for each of the files: (DeleteFile_1 - DeleteFile_4).<br>
