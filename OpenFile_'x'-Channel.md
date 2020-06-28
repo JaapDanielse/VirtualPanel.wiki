@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 **Controls Opening a File**<br>
 The panel supports reading and writing 4 simultaneous files. To open these filed an OpenFile_'x' channel is provided
 for each of the files: (OpenFile_1 - OpenFile_4).<br>
