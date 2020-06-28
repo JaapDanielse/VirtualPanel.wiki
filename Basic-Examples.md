@@ -191,7 +191,8 @@ Each example has it's own wiki page:<br>
 [Signal Generator](https://github.com/JaapDanielse/VirtualPanel/wiki/Signal-Generator-Example),
 [Frequency Counter](https://github.com/JaapDanielse/VirtualPanel/wiki/Frequency-Counter-Example),
 [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example),
-[Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
+[Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example),
+[4 Channel Voltmeter](https://github.com/JaapDanielse/VirtualPanel/wiki/4-Channel-Voltmeter-Example)
 
 ***
 
