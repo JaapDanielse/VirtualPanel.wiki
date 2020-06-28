@@ -3,6 +3,8 @@ _VirtualPanel V1.1.0 - Under Construction_
 
 ![MeterPanel](https://user-images.githubusercontent.com/21175753/85872831-96d76300-b7d0-11ea-97a1-e5ac38d2b4ef.png)
 
+[4ChannelVoltmeter_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/4842858/4ChannelVoltmeter_QuickReference.pdf)
+
 This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega. It is primarily intended to show the VirtualPanel's possibilities.
 
 But, although limited in its possibilities this sketch provides you with a usable (and useful) instrument.
