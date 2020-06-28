@@ -7,12 +7,12 @@ _VirtualPanel V1.1.0 - Under Construction_
 
 This example is dependent on the AVR processor architecture as used on, for instance, the Uno, Nano and Mega. It is primarily intended to show the VirtualPanel's possibilities.
 
-But, although limited in its possibilities this sketch provides you with a usable (and useful) instrument.
-This showcase demonstrates advanced functionality that can be achieved using both old and new functions in VirtualPanel.
+Although limited in its possibilities, this sketch provides you with a usable (and useful) instrument.
+This showcase demonstrates advanced functionality that can be achieved using both old and new (V1.1) functions in VirtualPanel.
 The application demonstrates the use of multiple screen layouts (Meter, Settings, Log view), context dependent info screens, reading and writing data specific sections (recording settings, alarm index, log data) and indexing the recorded alarm positions in the log.
 
 ### Features
-A number of AVR architecture specific functions are used. To enable accurate measurements band gap calibration is implemented. Oversampling measurements is used to measure  2 extra bits - 12 bits (4096) values.
+A number of AVR architecture specific functions are used. To enable accurate measurements bandgap calibration is implemented. Oversampling measurements is used to measure  2 extra bits - 12 bits (4096) values.
 Application settings are saved in the EEPROM memory and restored on restart.
 
 ### Limitations
@@ -26,9 +26,9 @@ The voltage scale can be stretched using voltage dividers (just a couple of resi
 ### Band Gap Calibration
 The Arduino processor is relying on the USB voltage to measure using the Analog inputs. 
 It measures its input values with this voltage as reference and and divides this in 1023 values.
-The input voltage is expressed in then number of 1/2023's of the input voltage.
-The USB standard allows for voltages between 4.40V and 5.25V. This makes quite a difference when measuring.
-Now the Arduino processor has a feature called the Band Gap reference. This is based on the valence and conduction voltage levels of Silicon
+The input voltage is expressed in the number of 1/2023's of the input voltage.
+The USB standard allows for voltages between 4.40V and 5.25V which makes quite a difference when measuring.
+Now the Arduino processor has a feature called the Bandgap reference. This is based on the valence and conduction voltage levels of Silicon
 and measures about 1.1 V. The "about" is depending on the specific implementation in your processor. It can vary quit a bit from processor to processor
 but in the same processor it is fairly stable (there is dependency on temperature and voltage but...). 
 Once you know it you can use it to calculate the USB Voltage.
@@ -37,7 +37,7 @@ To measure this this Application asks you to measure the voltage between ground 
 ![Calibrate](https://user-images.githubusercontent.com/21175753/85883267-ff2e4080-b7e0-11ea-94ce-e769d215535c.jpg)
 
 This pin is a stabilized connection to the Arduino VCC.
-The value you enter is used to calulate the actual Bandgap reference voltage. This is stored in the EEPROM and when you connect to a random USB port it is used to determine the voltage of this. 
+The value you enter is used to calulate the actual Bandgap reference voltage. This is stored in the EEPROM and when you re-connect to a random USB port after calibration it is used to determine the ports voltage. 
 Measurements are made using the calibrated value and are (fairly) accurate up to about a 1/100 V.
 
 ### Measure Interval
