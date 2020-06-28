@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 **Controls setting title on the opening file dialog**<br>
 The panel supports 4 simultaneous files. Each file can be opened using a dialog.
 The titles of these dialogs can be set to indicate the function of the file to be opened.
