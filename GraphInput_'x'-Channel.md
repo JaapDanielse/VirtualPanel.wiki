@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 **Controls visibility, of GraphInputs on the Graph panel**<br>
 The panel has 5 Inputs each with their own channel (GraphInput_1 - GraphInput_5).<br>
 These allow the input of numbers or text using the keyboard. Using additional channels the input label, minimum - and maximum values or string length can be set.<br>
