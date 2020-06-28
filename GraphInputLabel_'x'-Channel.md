@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 **Set the label of GraphInputs on the graph panel**<br>
 The panel has 5 Inputs each with their own channel (GraphInput_1 - GraphInput_5).<br>
 With GraphInputLabel_1 to GraphInputLabel_5 the labels for these inputs can be set.
