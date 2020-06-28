@@ -1,6 +1,3 @@
-
-_VirtualPanel V1.1.0 - Under Construction_
-
 ### File Control Overview
 File controls allow you to read and write files from the Arduino.
 This is done in a way to make things as simple as possible but allow for maximum flexibility at the same time.
