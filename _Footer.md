@@ -1,1 +1,1 @@
-VirtualPanel V1.0.3
+VirtualPanel V1.1.0
