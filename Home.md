@@ -37,6 +37,9 @@ The Main Panel and Graph Panel feature a predefined set of controls that can be 
 The Monitor- and Info Panel have a defined appearance where the Arduino controls only the content.
 The Message Log Panel simply log all messages.<br>
 
+An additional feature is file control. Allowing to create, read, update and delete files on your PC from the Arduino code.
+* [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)
+
 This setup is, of course, a choice which might not create the most elegant UI, but it is a simple and fast setup in the Arduino sketch. And it is, in many cases, a better solution than the Serial Monitor.<br>
 <br>
 On startup the panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
