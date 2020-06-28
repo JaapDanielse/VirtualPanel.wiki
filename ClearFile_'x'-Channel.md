@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 **Controls clearing a File**<br>
 The panel supports reading and writing 4 simultaneous files. To clear these files a ClearFile_'x' channel is provided
 for each of the files: (ClearFile_1 - ClearFile_4).<br>
