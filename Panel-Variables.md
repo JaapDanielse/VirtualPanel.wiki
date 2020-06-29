@@ -29,8 +29,8 @@ while handling the event. The value is not available after.<br>
 
 In Panel.vpr_type you can find the type oft the variable received. As shown in the example you can check the type before handling.
 
-|Variable name| Holds |
+|Variable name| Holds|
 |:------------|:-------|
-|Panel.vpr_type |vp_type|
+|Panel.vpr_type |vp_type (of received value)|
 
 
