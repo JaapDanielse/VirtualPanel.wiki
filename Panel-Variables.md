@@ -10,7 +10,7 @@ An exception are the input fields [PanelInput_'x'](https://github.com/JaapDaniel
 Here you either receive the type you sent to the input field or a void if the input was discarded.<br>
 
 Example:<br>
-`if (Panel.vpr_type == vp-type::vp_string) Send(Display_1, Panel.vpr_string);`
+`if (Panel.vpr_type == vp_type::vp_string) Send(Display_1, Panel.vpr_string);`
 
 The Variables themselves are publicly available from the panel. They must be copied to a local variable
 while handling the event. The value is not available after.<br>
@@ -29,7 +29,7 @@ while handling the event. The value is not available after.<br>
 
 In Panel.vpr_type you can find the type oft the variable received. As shown in the example you can check the type before handling.
 
-|Variable name| Type |
+|Variable name| Holds |
 |:------------|:-------|
 |Panel.vpr_type |vp_type|
 
