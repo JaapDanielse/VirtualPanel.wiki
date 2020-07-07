@@ -56,7 +56,7 @@ If desired the range of the measurements can be extended by using a voltage divi
 
 See schematic below.
 
-![voltage divider](https://user-images.githubusercontent.com/21175753/85901696-af607100-b802-11ea-93e2-75322ac14ed3.png)
+![Attenuation](https://user-images.githubusercontent.com/21175753/86805799-851b7880-c078-11ea-8db9-3d593248b914.jpg)
 
 R1 and R2 connect the input to ground. These should have relatively high values (100kOhm or more).
 If they have (exactly) the same value the voltage is divided by two. (Attenuation 2x, and the range is extended to 2x the USB voltage = approx 10V.) 
