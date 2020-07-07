@@ -1,7 +1,7 @@
 **Controls Reading a File**<br>
-The panel supports reading and writing 4 simultaneous files. To read these files an ReadLineFile_'x' channel is provided
-for each of the files: (ReadLineFile_1 - ReadLineFile_4).<br>
-After open the reading starts at line 1. Reading can be set to a specific line number by sending the requested line number as a uint32_t.<br>
+The panel supports simultaneously reading and writing 4 files. To read these files a ReadLineFile_'x' channel is provided
+for each of the files: (ReadLineFile_1 .. ReadLineFile_4).<br>
+After open, the reading starts at line 1. Reading can be set to a specific line number by sending the requested line number as a uint32_t.<br>
 
 _Examples:_
 ```C
@@ -11,12 +11,12 @@ Panel.send(ReadLineFile_1);
 // set next line to read at 1000
 Panel.send(ReadLineFile_1, (int32_t)1000);  
 ```
-A line read can be no longer than 60 chars. Trucated if longer.<br>
+A line read can be no longer than 60 chars. Will be truncated if longer.<br>
 
 
 After the file opens an event is received on the same channel: void (indicating the dialog as cancelled) or a line count
 of the file opened.<br>
-You must wait for this open result event before reading the file.<br> 
+A ReadLine can only work after a FileOpen event is received.<br> 
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
@@ -52,14 +52,14 @@ PanelCallback(vp_channel event)
         Panel.send(ReadLineFile_1); // request next line form file
       }
       else
-        Panel.sendf(MonitorLog, "File not open"); // file was not opened
+        Panel.sendf(MonitorLog, "File not open"); // file was opened
       break;
 
     case ReadLineFile_1:
       if (Panel.vpr_type == vp_type::vp_string) // check if not end of file
       {
         Panel.sendf(MonitorLog, "%s", Panel.vpr_string); // show in monitor
-        Panel.send(ReadLineFile_1); // request next line form file one
+        Panel.send(ReadLineFile_1); // request next line form file_1
       }
       else
       {
