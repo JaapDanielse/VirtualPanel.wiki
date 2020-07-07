@@ -1,7 +1,7 @@
 **Controls setting title on the opening file dialog**<br>
-The panel supports 4 simultaneous files. Each file can be opened using a dialog.
+The panel simultaneously supports 4 files. Each file can be opened using a dialog.
 The titles of these dialogs can be set to indicate the function of the file to be opened.
-To set these titles four channels ar provided: (OpenFileDialogTitle_1 - OpenFileDialogTitle_4)<br>
+To set these titles four channels are provided: (OpenFileDialogTitle_1 .. OpenFileDialogTitle_4)<br>
 
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
@@ -17,7 +17,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ### Example:
 ```C
 Panel.send(OpenFileDialogTitle_1, "Open My Sketches data file");
-Panel.send(OpenFile_1, "MyNewFile.txt"); // Opens file using dialog
+Panel.send(OpenFile_1, "MyNewFile.txt"); // Open file using dialog
 ```
 
 ### See also:
