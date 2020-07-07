@@ -1,7 +1,7 @@
 **Controls clearing a File**<br>
-The panel supports reading and writing 4 simultaneous files. To clear these files a ClearFile_'x' channel is provided
-for each of the files: (ClearFile_1 - ClearFile_4).<br>
-After open the sending a void to the ClearFile_'x' channel removes all data lines from the file and resets the read and write pointers to line 1.<br>
+The panel supports reading and writing 4 files simultaneously. To clear these files a ClearFile_'x' channel is provided
+for each of the files: (ClearFile_1 ... ClearFile_4).<br>
+After open, the sending of a 'void' to the ClearFile_'x' channel removes all data lines from the file and resets the read and write pointers to line 1.<br>
 
 _Examples:_
 ```C
@@ -9,7 +9,7 @@ _Examples:_
 Panel.send(ClearFile_1);  
 ```
 
-After the file opens an event is received on the same channel: void (indicating the dialog as cancelled) or a line count
+After the file opens, an event is received on the same channel: void (indicating the dialog as cancelled) or a line count
 of the file opened.<br>
 You must wait for this open result event before clearing the file.<br> 
 
