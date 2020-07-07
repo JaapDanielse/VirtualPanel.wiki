@@ -1,22 +1,22 @@
 **Controls Opening a File**<br>
-The panel supports reading and writing 4 simultaneous files. To open these filed an OpenFile_'x' channel is provided
-for each of the files: (OpenFile_1 - OpenFile_4).<br>
-The Open channels open a file dialog by default allowing to select a file and open this. The dialog also creates a file if it does not exist. If desired the dialog can be omitted providing the file exists.<br>
+The panel supports simultaneously reading and writing 4 files. To open these files an OpenFile_'x' channel is provided
+for each of the files: (OpenFile_1 .. OpenFile_4).<br>
+The Open channels open a file dialog by default allowing to select a file and open this. The dialog creates a file if it does not exist. If desired the dialog can be omitted providing the file does exist.<br>
 See options and examples below:
 
 Sending a 
 - void simply opens a file dialog.
 - directory path only, sets default / dialog path.
-- filename or wildcard + ext. opens or creates file via dialog.
-- ext. sets dialog file filter.
-- /f forces open/create w/o dialog if specified dir. / dialog dir. valid.
+- filename or wildcard + extension. opens or creates file via dialog.
+- extension sets dialog file filter.
+- /f forces open/create without dialog if specified dir. / dialog dir. valid.
 
 _Examples:_
 ```C
 // set a default directory 
 Panel.send(OpenFile_1, "C:\\users\\public\\"); 
 
-//Open dialog with .txt as extention filter
+//Open dialog with .txt as extension filter
 Panel.send(OpenFile_1, "*.txt"); 
 
 // Open dialog with MyNewFile.txt as proposed filename
@@ -69,7 +69,7 @@ PanelCallback(vp_channel event)
     case OpenFile_1:
       if(Panel.vpr_type == vp_type::vp_long) 
       { // file is open
-        Panel.sendf(MonitorLog, "File open"); // file was not opened
+        Panel.sendf(MonitorLog, "File open"); // file open
         Panel.send(ReadLineFile_1); // request next line form file
       }
       else
