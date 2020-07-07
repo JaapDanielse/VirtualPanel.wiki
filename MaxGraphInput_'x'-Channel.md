@@ -1,10 +1,10 @@
 _VirtualPanel V1.1.0 - Under Construction_
 
 **Sets the maximum value or string length of the GraphInputs on the Graph panel**<br>
-The panel has 6 Inputs each with their own channel (GraphInput_1 - GraphInput_5).<br>
+The panel has 6 Inputs each with their own channel (GraphInput_1 .. GraphInput_5).<br>
 The MaxGraphInput_'x' sets the maximum value or string length for their corresponding GraphInput_'x'.<br>
 
-The input maintains the type sent to it and checks if the value is valid for its type and the specified Minimum and Maximum value.<br>
+The input maintains the variable type sent to it and checks if the value is valid for its type and the specified Minimum and Maximum value.<br>
 When a value is invalid the value it is displayed in red.<br>
 
 ![Clipboard01](https://user-images.githubusercontent.com/21175753/82738377-674bbb80-9d37-11ea-9a73-2b89b838a384.jpg)
