@@ -1,5 +1,5 @@
-**Controls visibility, of GraphInputs on the Graph panel**<br>
-The panel has 5 Inputs each with their own channel (GraphInput_1 - GraphInput_5).<br>
+**Controls visibility of GraphInputs on the Graph panel**<br>
+The panel has 5 Inputs each with their own channel (GraphInput_1 .. GraphInput_5).<br>
 These allow the input of numbers or text using the keyboard. Using additional channels the input label, minimum - and maximum values or string length can be set.<br>
 The inputs each overlap their corresponding GraphLabel: GraphInput_1 overlaps GraphLabel_1<br>
 
@@ -7,8 +7,8 @@ The inputs each overlap their corresponding GraphLabel: GraphInput_1 overlaps Gr
 
 An input can be activated as volatile (it disappears when a value is submitted or cancelled) or 
 it can be activated as non-volatile it remains visible all the time.<br>
-The input maintains the type sent to it and checks if the value is valid for its type.<br>
-When a value is invalid the value it is displayed in red.<br>
+The input maintains the variable type sent to it and checks if the value is valid for its type.<br>
+When a value is invalid, it is displayed in red.<br>
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel)_
 
