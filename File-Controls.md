@@ -2,21 +2,27 @@
 File controls allow you to read and write files from the Arduino.
 This is done in a way to make things as simple as possible but allow for maximum flexibility at the same time.
 
-If you want to open a file you can simply send a void message to do so to the panel. A dialog will open and you can select a file. You receive the number of lines in the file as a result. After this you can read and write. You read from the beginning and write at the end. If you read past the end of the file you receive a 'void'.
+If you want to open a file you can simply do this by sending a 'void' message to the panel. 
+A dialog will open and you can select a file. You receive the number of lines in the file as a result. 
+After this you can read and write. You read from the beginning and write at the end. 
+If a read is done past the end of the file a'void' is returned.
 
 While writing is quite straight forward, reading is a bit more complicated because you have to request a line and wait for it to come in through a panel event.
 
 ![VPReadFiles](https://user-images.githubusercontent.com/21175753/82897451-ecadb680-9f57-11ea-9427-5bed3ff88d08.png)<br>
 In this diagram you can see what needs to happen.
 1. A button is pressed to indicate a file needs to be opened.
-2. The button event comes into the callback routine and a OpenFile is sent to the panel.
-3. The panel opens the file and send a OpenFile event with the number of lines in the file.<br>
+2. The button event comes into the callback routine and an OpenFile is sent to the panel.
+3. The panel opens the file and sends an OpenFile event with the number of lines in the file.<br>
 A ReadLine request is sent.
 4. The panel reads the line and sends back a ReadLine event with the line's content.<br>
-A new line can be requested immediately and will again result in a ReadLine event.
+A new line can be requested immediately hereafter and will again result in a ReadLine event.
 
-More complex operations are possible by changing the read or write position. This is done by sending a read or write with a 'int32_t' containing the desired line number to the panel. The next read or write will be from or to that line.
-When writing all intermediate lines will be created automatically. So if you open an new file, set the write counter at 1000 and write a line you will have a file with a 1000 lines. 
+More complex operations are possible by changing the read or write position. 
+This is done by sending a read or write with a 'int32_t' containing the desired line number to the panel. 
+The next read or write will be from or to that line.
+When writing, all intermediate lines will be created automatically. 
+So if you open an new file, set the write counter at 1000 and write a line you will have a file with a 1000 lines. 
 
 To open a file you can pass a file path, filename or file extension this will be passed to the dialog. Sending a directory path will set the default directory. And finally you don't need to go through a dialog to open or create a file.
 
