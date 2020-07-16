@@ -6,8 +6,7 @@ On return of your call the data is available... if all goes well.
 Setback is that it can only be used for channels that respond directly: ReadLineFile_x and UnixTime.
 The function passes un-requested events (e.g. Button, Slider, dynamic display) through to PannelCallback().
 If processing these takes too long a timeout will result.
-The function cannot be used concurrently: call to PannelSyncRequest resulting in next call to PannelSyncRequest.
-The funtion will return a fail. 
+The function cannot be used concurrently: call to PannelSyncRequest resulting in next call to PannelSyncRequest a `false` will be returned. 
 
 Although convenient PannelSyncRequest is a bit of a hack the Async construction is absolutely more reliable.
 
@@ -28,24 +27,45 @@ The built-in varable PanelSrqStatus contains the status after the call
 |vpsrq_ConcurrencyErr|false|Concurrent use not supported |
 
 
-vpsrq_Success
-vpsrq_Timeout
-vpsrq_InvalidChannel
-vpsrq_ConcurrencyErr
-  vpsrq_Success,
-  vpsrq_Timeout,
-  vpsrq_InvalidChannel,
-  vpsrq_ConcurrencyErr
 ### Example
 
 ```C
+#include "VirtualPanel.h"
+
+void setup() 
+{
+  Panel.begin();
+}
+
+void loop() 
+{
+  Panel.receive();
+}
+
+void PanelCallback(vp_channel event)
+{
+  switch (event)
+  {
+    case PanelConnected:
+      Panel.send(Button_3, "open\nfile");
+    break;
+    
+    case Button_3: 
+      Panel.send(OpenFile_1, "");
+    break;
+    
+    case OpenFile_1:
+      ReadFile();
+    break;
+}
+
 void ReadFile()
 {
   while(PanelSyncRequest(ReadLineFile_1) && Panel.vpr_type == vp_type::vp_string)
   {
-    Panel.send(MonitorLog, Panel.vpr_string);
+    Panel.send(MonitorLog, Panel.vpr_string); 
   }
-  if (PanelSrqStatus != vpsrq_Success) Panel.send(MonitorLog, "Error!");
+  if (PanelSrqStatus != vpsrq_Success) Panel.send(MonitorLog, "Error!"); // might not be needed (try and find out)
 }
 ```
 
