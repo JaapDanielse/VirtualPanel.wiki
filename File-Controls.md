@@ -2,7 +2,7 @@
 File controls allow you to read and write files from the Arduino.
 This is done in a way to make things as simple as possible but allow for maximum flexibility at the same time.
 
-If you want to open a file you can simply do this by sending a 'void' message to the panel. 
+If you want to open a file you can simply do this by sending a 'empty-string' message to the panel. 
 A dialog will open and you can select a file. You receive the number of lines in the file as a result. 
 After this you can read and write. You read from the beginning and write at the end. 
 If a read is done past the end of the file a'void' is returned.
@@ -17,6 +17,8 @@ In this diagram you can see what needs to happen.
 A ReadLine request is sent.
 4. The panel reads the line and sends back a ReadLine event with the line's content.<br>
 A new line can be requested immediately hereafter and will again result in a ReadLine event.
+
+A more convenient (but less reliable) function [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) allows to read files synchronously _Under construction VirtualPanel V1.2.0_
 
 More complex operations are possible by changing the read or write position. 
 This is done by sending a read or write with a 'int32_t' containing the desired line number to the panel. 
@@ -52,3 +54,6 @@ Reserved Channel: [ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/w
 ### DeleteFile
 Delete a file.<br>
 Reserved Channel: [DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)
+
+### PanelSyncRequest() Function
+[PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) _Under construction VirtualPanel V1.2.0_
