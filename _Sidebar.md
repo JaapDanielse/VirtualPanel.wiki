@@ -78,6 +78,7 @@
   * [Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)
   * [Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)
   * [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)
+  * [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)
   * [_Sound()](https://github.com/JaapDanielse/VirtualPanel/wiki/_Sound()-Function)
   * [_Point()](https://github.com/JaapDanielse/VirtualPanel/wiki/_Point()-Function)
   * [_Line()](https://github.com/JaapDanielse/VirtualPanel/wiki/_Line()-Function)
