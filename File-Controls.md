@@ -56,4 +56,6 @@ Delete a file.<br>
 Reserved Channel: [DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)
 
 ### PanelSyncRequest() Function
-[PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) _Under construction VirtualPanel V1.2.0_
+Request a ReadLineFile_x and wait for the result.<br>
+[PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)<br>
+_Under construction VirtualPanel V1.2.0_
