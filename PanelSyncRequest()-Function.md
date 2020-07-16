@@ -4,7 +4,10 @@ On return of your call the data is available... if all goes well.
 Setback is that it can only be used for channels that respond directly: ReadLineFile_x and UnixTime.
 The function passes un-requested events (e.g. Button, Slider, dynamic display) through to PannelCallback().
 If processing these takes too long a timeout will result.
+The function cannot be used concurrently: call to PannelSyncRequest resulting in next call to PannelSyncRequest.
+The funtion will return a fail. 
 
+Although convenient PannelSyncRequest is a bit of a hack the Async construction is absolutely more reliable.
 
 ### Declaration
 
@@ -14,9 +17,19 @@ Only allowed for ReadLineFile_x and UnixTime!
 
 PannelSyncRequest indicates a boolean that indicates success (`true`) or an error (`fail`).
 The built-in varable PanelSrqStatus contains the status after the call
+
+|ResultCode|Return|Description|
+|:---------|:-----|:-----------------------|
+|vpsrq_Success|true| Successful operation|
+|vpsrq_Timeout|false|Timeout occured|
+|vpsrq_InvalidChannel|false|Channel other then ReadLineFile_x or UnixTime used |
+|vpsrq_ConcurrencyErr|false|Concurrent use not supported |
+
+
 vpsrq_Success
 vpsrq_Timeout
-vpsrq_InvalidChannel / vpsrq_ConcurrencyErr
+vpsrq_InvalidChannel
+vpsrq_ConcurrencyErr
   vpsrq_Success,
   vpsrq_Timeout,
   vpsrq_InvalidChannel,
@@ -32,31 +45,10 @@ void ReadFile()
   }
   if (PanelSrqStatus != vpsrq_Success) Panel.send(MonitorLog, "Error!");
 }
-
-
-
-void PanelCallback(vp_channel event) { // Panel callback routine
-  switch (event) {
-    case PanelConnected: // Event received when connected to the panel
-      Panel.send(ApplicationName,"Minimal"); // Set the application name
-      Panel.send(Led_1,"$OFF"); // Led 1 off
-      Panel.send(Button_3,"on/off"); // Button 3 visible, text "on\noff"
-      Panel.send(Slider_1,"value"); // Slider 1 visible, text "value" (max slider default = 100)
-
-      break;
-
-    case Button_3: Power = !Power; break; // the led will be handled by StaticChange
-    case Slider_1: ValueChange(Panel.vpr_int); break; // call routine to handle complex changes.
-
-  }
-  if( event != DynamicDisplay) StaticChange(); 
-}
 ```
 
 ### See also
-[Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)<br>
-[Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.receive()-Function)<br>
-[PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel)<br>
-[Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset-Channel)<br>
-[DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)<br>
+[ReadLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ReadLineFile_'x'-Channel)<br>
 [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)<br>
+[File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)<br>
+[Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)<br>
