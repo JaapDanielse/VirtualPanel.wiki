@@ -57,6 +57,7 @@ void PanelCallback(vp_channel event)
     case OpenFile_1:
       ReadFile();
     break;
+  }
 }
 
 void ReadFile()
