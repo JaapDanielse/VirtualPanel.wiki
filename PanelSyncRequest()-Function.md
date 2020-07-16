@@ -1,3 +1,5 @@
+_Under construction - VirtualPannel V1.2.0_
+
 Reading a file in the normal asynchronous way can become quite complex.
 This helper function allows to request data synchronously from the panel.
 On return of your call the data is available... if all goes well.
