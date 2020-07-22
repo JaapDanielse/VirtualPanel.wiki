@@ -6,9 +6,9 @@ On return of your call the data is available... if all goes well.
 Setback is that it can only be used for channels that respond directly: ReadLineFile_x and UnixTime.
 The function passes un-requested events (e.g. Button, Slider, dynamic display) through to PannelCallback().
 If processing these takes too long a timeout will result.
-The function cannot be used concurrently: call to PannelSyncRequest resulting in next call to PannelSyncRequest a `false` will be returned. 
+The function cannot be used concurrently: On a call to PannelSyncRequest resulting in next call to PannelSyncRequest the latter will result in an error. 
 
-Although convenient PannelSyncRequest is a bit of a hack the Async construction is absolutely more reliable.
+Although convenient, PannelSyncRequest is a bit of a hack. The Async construction is absolutely more reliable.
 
 ### Declaration
 
@@ -66,7 +66,7 @@ void ReadFile()
   {
     Panel.send(MonitorLog, Panel.vpr_string); 
   }
-  if (PanelSrqStatus != vpsrq_Success) Panel.send(MonitorLog, "Error!"); // might not be needed (try and find out)
+  if (PanelSrqStatus != vpsrq_Success) Panel.send(MonitorLog, "Error!"); // the exact nature of the error is indicated in the PanelSrqStatus value.
 }
 ```
 
