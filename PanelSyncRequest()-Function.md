@@ -66,7 +66,8 @@ void ReadFile()
   {
     Panel.send(MonitorLog, Panel.vpr_string); 
   }
-  if (PanelSrqStatus != vpsrq_Success) Panel.send(MonitorLog, "Error!"); // the exact nature of the error is indicated in the PanelSrqStatus value.
+  if (PanelSrqStatus != vpsrq_Success) Panel.send(MonitorLog, "Error!"); 
+  // the exact nature of the error is indicated in the PanelSrqStatus value.
 }
 ```
 
