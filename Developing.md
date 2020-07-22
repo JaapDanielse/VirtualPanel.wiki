@@ -172,6 +172,18 @@ void PanelCallback(vp_channel event)
 To help you design a suitable panel layout you can use the Panel Layout Forms (top of this page) and sketch your
 ideas with a pencil before coding.<br>
 
+### Compiler Warnings
+When compiling I set the warning level to "All" (IDE File > Preferences > Compiler warnings).
+This will alert you to things that are not really correct and might cause errors that are hard to track.
+The VirtualPannel and ArduinoPort library code was constructed to build without warnings.
+
+The examples however will result in a set of warnings indicating the switch used in PanelCallback() does not contain all enumerator values.
+I chose to use this construction because it allows to omit channels you are not using resulting in more clear and compact code.<br>
+
+For the AVR processors you can suppress this warning type by adding the `-Wno-switch` to the `compiler.warning_flags.all` property in 
+C:\Program Files (x86)\Arduino\hardware\arduino\avr\platform.txt<br>
+Resulting in : `compiler.warning_flags.all=-Wall -Wextra -Wno-switch`<br>
+Other processor types have similar constructions.
 
 ### See also:
 
