@@ -143,7 +143,7 @@ void PanelCallback(vp_channel event)
       Panel.send(MaxSlider_2, (int16_t)255); // set slider max value
       Panel.send(MaxSlider_3, (int16_t)255);
       Panel.send(MaxSlider_4, (int16_t)255);
-      Panel.send(Slider_2, red);  set slider current value
+      Panel.send(Slider_2, red);  // set slider current value
       Panel.send(Slider_3, green);
       Panel.send(Slider_4, blue);
     break;
