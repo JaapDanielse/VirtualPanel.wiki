@@ -9,7 +9,7 @@ If processing these takes too long a timeout will result.
 The function cannot be used concurrently: On a call to PannelSyncRequest resulting in next call to PannelSyncRequest the latter will result in an error. 
 
 Although convenient, PannelSyncRequest is a bit of a hack. To make SyncRequest reliable error handling should be done.
-This however complicates things. In many cases it however will work without problems. A simple error check as shown in the example below will be sufficient. The Async construction is inherently more reliable.
+This however complicates things. In many cases it will work without problems and a simple error check as shown in the example below will be sufficient. The Async construction is inherently more reliable.
 
 ### Declaration
 
