@@ -203,7 +203,7 @@ also provides the communication functions in VirtualPanel.<br>
 
 ***
 
-### Files (O) _Under construction - VirtualPanel V1.2.0_
+### Files (O)
 Create and write a new file and copy it to another file<br>
 See also File Draw (P).<br>
 
@@ -215,10 +215,11 @@ New components:<br>
 [ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ClearFile_'x'-Channel),
 [DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)
 
-### FileDraw (P) 
+### FileDraw (P)
+ _Under construction - VirtualPanel V1.2.0_<br>
 Example extending Point Click (K) to save a drawing in a file and read the drawing from a file.<br>
 Reading in the standard construction (using PanelCallback) is complex. This example demonstrates using PanelSyncRequest()
-to read a file. This has some setback's but is much easier to implement. <br>
+to read a file. This has some setback's but is much easier to implement.<br>
 
 New components:<br>
 [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)
