@@ -7,6 +7,11 @@ A dialog will open and you can select a file. You receive the number of lines in
 After this you can read and write. You read from the beginning and write at the end. 
 If a read is done past the end of the file a'void' is returned.
 
+### Write File
+You can write to an open file similar to writing to a display. If the file is not open writes will be ignored.<br>
+Write file can only handle strings.<br>
+
+### Read File
 While writing is quite straight forward, reading is a bit more complicated because you have to request a line and wait for it to come in through a panel event.
 
 ![CallbackRead](https://user-images.githubusercontent.com/21175753/91636719-27196a80-ea03-11ea-9fba-f5767cf15fa9.jpg)<br>
@@ -18,7 +23,7 @@ A ReadLine request is sent.
 4. The panel reads the line and sends back a ReadLine event with the line's content.<br>
 A new line can be requested immediately hereafter and will again result in a ReadLine event.
 
-###PanelSyncRequest()
+### PanelSyncRequest()
 _Under construction VirtualPanel V1.2.0_<br>
 A more convenient (but less reliable) function [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) allows to read files synchronously<br>
 ![SyncRequestRead](https://user-images.githubusercontent.com/21175753/91636744-431d0c00-ea03-11ea-9df8-e2e368e00d1f.jpg)<br>
@@ -29,14 +34,17 @@ In this diagram you can see what needs to happen.
 The ReadFile function is called.
 4. The ReadFile() function uses PanelSyncRequest() function to request a read and get the answer back directly.<br>
 
+### Read and Write positioning
 More complex operations are possible by changing the read or write position. 
 This is done by sending a read or write with a 'int32_t' containing the desired line number to the panel. 
 The next read or write will be from or to that line.
 When writing, all intermediate lines will be created automatically. 
 So if you open an new file, set the write counter at 1000 and write a line you will have a file with a 1000 lines. 
 
+### Open direct or via dialog
 To open a file you can pass a file path, filename or file extension this will be passed to the dialog. Sending a directory path will set the default directory. And finally you don't need to go through a dialog to open or create a file.
 
+### Clear and delete
 There are also options to clear an open file or delete it.
 You don't need to close a file. Opening a new one on the same channel will do this automatically. 
 
