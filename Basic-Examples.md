@@ -172,6 +172,8 @@ New components:<br>
 [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel),
 [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
 
+***
+
 ### FMacro (L)
 Duplicate of D-Monitor-Info but using the F() macro.<br>
 _This example will not work on Arduino Due._<br>
@@ -181,6 +183,8 @@ New components:<br>
 * Panel.sendf() in combination with the F() macro `Panel.sendf(F("Value %d"), Value);`
 
 [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
+
+***
 
 ### WriteFile (M)
 Opens or create and open a file using a file dialog, clear the file (if it already existed) and write text to it.<br>
