@@ -10,7 +10,8 @@ If a read is done past the end of the file a'void' is returned.
 ### Write File
 You can write to an open file similar to writing to a display. If the file is not open writes will be ignored.<br>
 Write file can only handle strings.<br>
-[Examples WriteFile (M)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#writefile-m)<br>
+
+See: [Examples WriteFile (M)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#writefile-m)<br>
 
 ### Read File
 While writing is quite straight forward, reading is a bit more complicated because you have to request a line and wait for it to come in through a panel event.
@@ -22,8 +23,9 @@ In this diagram you can see what needs to happen.
 3. The panel opens the file and sends an OpenFile event with the number of lines in the file.<br>
 A ReadLine request is sent.
 4. The panel reads the line and sends back a ReadLine event with the line's content.<br>
-A new line can be requested immediately hereafter and will again result in a ReadLine event.
-[Examples Read File Classic (N)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfileclassic-n)<br>
+A new line can be requested immediately hereafter and will again result in a ReadLine event.<br>
+
+See: [Examples Read File Classic (N)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfileclassic-n)<br>
 
 ### PanelSyncRequest()
 _Under construction VirtualPanel V1.2.0_<br>
@@ -35,7 +37,8 @@ In this diagram you can see what needs to happen.
 3. The panel opens the file and sends an OpenFile event with the number of lines in the file.<br>
 The ReadFile function is called.
 4. The ReadFile() function uses PanelSyncRequest() function to request a read and get the answer back directly.<br>
-[Examples Read File Sync (O)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfilesync-o)<br>
+
+See: [Examples Read File Sync (O)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfilesync-o)<br>
 
 ### Read and Write positioning
 More complex operations are possible by changing the read or write position. 
