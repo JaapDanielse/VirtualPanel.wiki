@@ -75,4 +75,5 @@ Reserved Channel: [DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/
 ### PanelSyncRequest() Function
 Request a ReadLineFile_x and wait for the result.<br>
 [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)<br>
+[Examples WriteFile (M)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#writefile-m)<br>
 _Under construction VirtualPanel V1.2.0_
