@@ -9,7 +9,7 @@ If a read is done past the end of the file a'void' is returned.
 
 While writing is quite straight forward, reading is a bit more complicated because you have to request a line and wait for it to come in through a panel event.
 
-![VPReadFiles](https://user-images.githubusercontent.com/21175753/82897451-ecadb680-9f57-11ea-9427-5bed3ff88d08.png)<br>
+![CallbackRead](https://user-images.githubusercontent.com/21175753/91636719-27196a80-ea03-11ea-9fba-f5767cf15fa9.jpg)<br>
 In this diagram you can see what needs to happen.
 1. A button is pressed to indicate a file needs to be opened.
 2. The button event comes into the callback routine and an OpenFile is sent to the panel.
@@ -18,7 +18,16 @@ A ReadLine request is sent.
 4. The panel reads the line and sends back a ReadLine event with the line's content.<br>
 A new line can be requested immediately hereafter and will again result in a ReadLine event.
 
-A more convenient (but less reliable) function [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) allows to read files synchronously _Under construction VirtualPanel V1.2.0_
+###PanelSyncRequest()
+_Under construction VirtualPanel V1.2.0_<br>
+A more convenient (but less reliable) function [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) allows to read files synchronously<br>
+![SyncRequestRead](https://user-images.githubusercontent.com/21175753/91636744-431d0c00-ea03-11ea-9df8-e2e368e00d1f.jpg)<br>
+In this diagram you can see what needs to happen.
+1. A button is pressed to indicate a file needs to be opened.
+2. The button event comes into the callback routine and an OpenFile is sent to the panel.
+3. The panel opens the file and sends an OpenFile event with the number of lines in the file.<br>
+The ReadFile function is called.
+4. The ReadFile() function uses PanelSyncRequest() function to request a read and get the answer back directly.<br>
 
 More complex operations are possible by changing the read or write position. 
 This is done by sending a read or write with a 'int32_t' containing the desired line number to the panel. 
