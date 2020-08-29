@@ -182,6 +182,49 @@ New components:<br>
 
 [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 
+### WriteFile (M)
+Opens or create and open a file using a file dialog, clear the file (if it already existed) and write text to it.<br>
+Delete the file when done.<br>
+This sketch opens the file passing the desired filetype (extention) to the dialog.<br>
+
+New components:<br>
+[OpenFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFile_'x'-Channel),
+[WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel),
+[ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ClearFile_'x'-Channel),
+[DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel),
+
+
+### ReadFileClassic (N)
+ _Under construction - VirtualPanel V1.2.0_<br>
+Read a file using PanelCallback(). 
+Opens an existing file in the sketch directory and displays the content in the monitor log screen.
+This example opens the file using the dialog but passing the expected name.<br>
+
+New components:<br>
+[ReadLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ReadLineFile_'x'-Channel), 
+
+
+### ReadFileSync (O)
+ _Under construction - VirtualPanel V1.2.0_<br>
+Read a file using PanelSyncRequest(). This provides a simpler way to read a file, 
+especially when using designated sections of a file.<br>
+The sketch has the same functionality as ReadFileClassic: It opens an existing file in the sketch directory and displays the content in the monitor log screen.<br>
+This example opens the file without a dialog using the /f switch.<br>
+
+New components:<br>
+[PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)
+
+
+### FileDraw (P)
+ _Under construction - VirtualPanel V1.2.0_<br>
+Example extending Point Click (K) to save a drawing in a file and read the drawing from a file.<br>
+The example also shows how to position read and write to edit the drawing by deleting the last entry.<br>
+
+New components:<br>
+[ReadLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ReadLineFile_'x'-Channel) - to a position, 
+[WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel) - to a position.
+
+
 ***
 
 ### AVR (M)
@@ -204,6 +247,7 @@ also provides the communication functions in VirtualPanel.<br>
 ***
 
 ### Files (O)
+ _Obsolete from - VirtualPanel V1.2.0_<br>
 Create and write a new file and copy it to another file<br>
 See also File Draw (P).<br>
 
@@ -214,13 +258,4 @@ New components:<br>
 [WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel),
 [ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ClearFile_'x'-Channel),
 [DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)
-
-### FileDraw (P)
- _Under construction - VirtualPanel V1.2.0_<br>
-Example extending Point Click (K) to save a drawing in a file and read the drawing from a file.<br>
-Reading in the standard construction (using PanelCallback) is complex. This example demonstrates using PanelSyncRequest()
-to read a file. This has some setback's but is much easier to implement.<br>
-
-New components:<br>
-[PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)
 
