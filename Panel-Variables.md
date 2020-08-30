@@ -33,4 +33,20 @@ In Panel.vpr_type you can find the type oft the variable received. As shown in t
 |:------------|:-------|
 |Panel.vpr_type |vp_type (of received value)|
 
+### PanelSyncRequest function
+For the PanelSyncRequest() function the built-in varable PanelSrqStatus contains the status after the call
+
+|ResultCode|Return|Description|
+|:---------|:-----|:-----------------------|
+|vpsrq_Success|true| Successful operation|
+|vpsrq_Timeout|false|Timeout occured|
+|vpsrq_InvalidChannel|false|Channel other then ReadLineFile_x or UnixTime used |
+|vpsrq_ConcurrencyErr|false|Concurrent use not supported |
+
+
+
+
+
+
+
 
