@@ -1,4 +1,5 @@
-Pen size special string can be used for GraphDrawLine and GraphValue.
+Pen size special string can be used for GraphDrawPixel, GraphDrawLine, GraphDrawCircle and GraphValue.<br>
+Each channel has its own Pen.<br>
 
 |size string|meaning |
 |------|---------------------|
