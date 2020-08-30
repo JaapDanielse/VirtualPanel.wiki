@@ -27,7 +27,8 @@ PanelCallback(vp_channel event) {
   switch (event) {  
     case UnixTime: 
       setTime(Panel.vpr_ulong); // setTime is a TimeLib function 
-      break; 
+      break;
+    ...
   } 
 } 
 ````
