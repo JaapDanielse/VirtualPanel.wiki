@@ -20,6 +20,7 @@ PanelCallback(vp_channel event) {
     case PanelConnected:
       Panel.sendf(Button_1, "on\noff");
       break;
+    ...
   }
 }
 ```
