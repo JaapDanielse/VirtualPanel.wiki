@@ -35,6 +35,7 @@ PanelCallback(vp_channel event) {
     case Button_1:
       Panel.send(Display_1, "button 1 pressed");
       break;
+    ...
   }
 }
 ```
