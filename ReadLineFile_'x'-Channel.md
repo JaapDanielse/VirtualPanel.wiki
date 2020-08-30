@@ -66,6 +66,8 @@ PanelCallback(vp_channel event)
         Panel.send(MonitorLog, "End Of File"); // show in monitor
       }
       break;
+
+      default: break;
   } 
 } 
 ```
