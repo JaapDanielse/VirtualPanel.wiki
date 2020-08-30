@@ -55,6 +55,7 @@ PanelCallback(vp_channel event) {
       if (Panel.vpr_type==vp_type::vp_int) 
         Panel.sendf(Display_2, "Frequency %d Hz", Panel.vpr_int);
       break;
+    ...
   }
 }
 ```
