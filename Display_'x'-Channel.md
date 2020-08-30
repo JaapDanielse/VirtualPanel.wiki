@@ -41,6 +41,7 @@ PanelCallback(vp_channel event) {
     case Display_2: 
       Panel.send(Display_2, "Display 1 double clicked"); 
       break; 
+    ...
   } 
 } 
 ```
