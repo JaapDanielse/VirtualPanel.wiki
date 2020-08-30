@@ -32,6 +32,7 @@ PanelCallback(vp_channel event) {
     case MonitorField_1: 
       Panel.send(MonitorField_2, "Field 1 double clicked"); 
       break; 
+    ...
   } 
 } 
 ```
