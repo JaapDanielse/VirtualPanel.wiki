@@ -25,7 +25,8 @@ PanelCallback(vp_channel event) {
   switch (event) { 
     case Slider_1: 
       Panel.sendf(Display_1, "Slider 1 value: %d", Panel.vpr_int); 
-      break; 
+      break;
+    ... 
   } 
 } 
 ```
