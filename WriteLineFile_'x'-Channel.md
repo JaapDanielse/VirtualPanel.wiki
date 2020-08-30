@@ -47,7 +47,9 @@ PanelCallback(vp_channel event)
            Panel.sendf(WriteLineFile_1, "Line %ld", i);
         }
       }
-    break;
+      break;
+
+    default: break;
   } 
 } 
 ```
