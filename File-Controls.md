@@ -35,8 +35,8 @@ In this diagram you can see what needs to happen.
 1. A button is pressed to indicate a file needs to be opened.
 2. The button event comes into the callback routine and an OpenFile is sent to the panel.
 3. The panel opens the file and sends an OpenFile event with the number of lines in the file.<br>
-The ReadFile function is called.
-4. The ReadFile() function uses PanelSyncRequest() function to request a read and get the answer back directly.<br>
+Handling this event a local function to read the file function is called.<br>
+4. The read file function uses PanelSyncRequest() function to request a read and get the answer back directly.<br>
 
 See: [Examples Read File Sync (O)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfilesync-o)<br>
 
