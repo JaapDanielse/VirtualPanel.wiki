@@ -48,8 +48,7 @@ PanelCallback(vp_channel event)
         }
       }
       break;
-
-    default: break;
+    ...
   } 
 } 
 ```
