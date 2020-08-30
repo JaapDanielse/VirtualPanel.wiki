@@ -33,6 +33,7 @@ PanelCallback(vp_channel event) {
     case DynamicDisplay:
       Panel.sendf(Display_1, "Sensor value: %d", SensorValue);
       break;
+    ...
   }
 }
 ```
