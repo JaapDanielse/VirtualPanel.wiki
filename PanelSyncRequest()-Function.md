@@ -54,15 +54,17 @@ void PanelCallback(vp_channel event)
   {
     case PanelConnected:
       Panel.send(Button_3, "open\nfile");
-    break;
+      break;
     
     case Button_3: 
       Panel.send(OpenFile_1, "");
-    break;
+      break;
     
     case OpenFile_1:
       ReadFile();
-    break;
+      break;
+
+    default: break;
   }
 }
 
