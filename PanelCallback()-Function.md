@@ -22,7 +22,7 @@ void PanelCallback(vp_channel event) { // Panel callback routine
 
     case Button_3: Power = !Power; break; // the led will be handled by StaticChange
     case Slider_1: ValueChange(Panel.vpr_int); break; // call routine to handle complex changes.
-
+    default: break; // default must be present to avoid warnings.
   }
   if( event != DynamicDisplay) StaticChange(); 
 }
