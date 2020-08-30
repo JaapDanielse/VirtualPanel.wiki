@@ -29,7 +29,10 @@ void PanelCallback(vp_channel event) {
 
     case GraphRightClick:
       Panel.send(GraphDrawLine); // start a new line.
-    break;
+      break;
+    ...
+  }
+}
 ```
 ### See also:
 
