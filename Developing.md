@@ -152,6 +152,7 @@ void PanelCallback(vp_channel event)
     case Slider_2: red   = Panel.vpr_int; break; // catch slider events, copy value
     case Slider_3: green = Panel.vpr_int; break;
     case Slider_4: blue  = Panel.vpr_int; break;
+    default: break;
   }
   Panel.sendf(Display_1, "R:%03d    G:%03d    B:%03d", red, green, blue); // send to display
   Panel.sendf(Display_2, "Brightness: %d%%", (int)((float)(red+green+blue)/7.65));
@@ -176,7 +177,7 @@ ideas with a pencil before coding.<br>
 ### Compiler Warnings
 When compiling I set the warning level to "All" (IDE File > Preferences > Compiler warnings).
 This will alert you to things that are not really correct and might cause errors that are hard to track.
-The VirtualPannel and ArduinoPort library code was constructed to build without warnings.
+The VirtualPannel and ArduinoPort library code including all examples were constructed to build without warnings.
 
 I had a hard time finding where to set specific switches to control warning levels. Here an overview:<br>
 AVR (Uno,Nano,Mega): `C:\Program Files (x86)\Arduino\hardware\arduino\avr\platform.txt`<br>
