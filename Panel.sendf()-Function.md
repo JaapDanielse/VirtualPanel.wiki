@@ -13,8 +13,8 @@ _%[flags][width]specifier_
 
 **specifiers**
 
-|specifier| specifies  |type|
-|---------|---|----|
+|specifier|specifies|type|
+|--|--|--|
 |%c| character |byte|
 |%d| signed decimal |int16 / byte|
 |%ld| long signed decimal |int32 |
@@ -24,6 +24,7 @@ _%[flags][width]specifier_
 |%x| unsigned hex |any|
 |%s| string |char[]|
 |%f*| float|float|
+
 '* Not AVR supported. See: _Fstring()
 
 **flags**
