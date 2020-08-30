@@ -25,7 +25,7 @@ _%[flags][width]specifier_
 |%s| string |char[]|
 |%f*| float|float|
 
-'* Not AVR supported. See: _Fstring()
+`*` Not AVR supported. See: _Fstring()
 
 **flags**
 
