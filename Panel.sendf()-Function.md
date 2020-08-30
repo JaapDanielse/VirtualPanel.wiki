@@ -14,15 +14,17 @@ _%[flags][width]specifier_
 **specifiers**
 
 |specifier| specifies  |
-|---------|---|
-|%d| signed decimal |
-|%ld| unsigned int32 |
-|%u| unsigned decimal |
-|%o| unsigned octal |
-|%x| unsigned hex |
-|%c| character |
-|%s| string |
-
+|---------|---|----|
+|%c| character |byte|
+|%d| signed decimal |int16 / byte|
+|%ld| long signed decimal |int32 |
+|%u| unsigned decimal | int16 |
+|%lu| long unsigned decimal | int32
+|%o| unsigned octal|any|
+|%x| unsigned hex |any|
+|%s| string |char[]|
+|%f*| float|float|
+'* Not AVR supported. See: _Fstring()
 
 **flags**
 
