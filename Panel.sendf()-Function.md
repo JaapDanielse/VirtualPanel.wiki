@@ -13,7 +13,7 @@ _%[flags][width]specifier_
 
 **specifiers**
 
-|specifier| specifies  |
+|specifier| specifies  |type|
 |---------|---|----|
 |%c| character |byte|
 |%d| signed decimal |int16 / byte|
