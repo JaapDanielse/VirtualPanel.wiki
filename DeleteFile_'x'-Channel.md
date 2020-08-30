@@ -37,7 +37,8 @@ PanelCallback(vp_channel event)
       {
         Panel.send(DeleteFile_1); // clear the file
       }
-    break;
+      break;
+    ...
   } 
 } 
 ```
