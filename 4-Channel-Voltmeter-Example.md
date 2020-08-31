@@ -1,6 +1,6 @@
 # (AVR) 4 Channel Voltmeter/Logger Example/Showcase
 
-![MeterPanel](https://user-images.githubusercontent.com/21175753/85872831-96d76300-b7d0-11ea-97a1-e5ac38d2b4ef.png)
+![MeterView](https://user-images.githubusercontent.com/21175753/91705570-6ff52e80-eb7d-11ea-91cf-026c63966669.png)
 
 [4ChannelVoltmeter_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/4842858/4ChannelVoltmeter_QuickReference.pdf)
 
@@ -97,7 +97,7 @@ When alarms are set an extra button appears on the left of the graph panel. This
 Alarm lines represent only set alarms. If an alarm is set to 0 it will not be shown. An alarm line starts with a channel color section to indicate the channel it belongs to. 
 
 ## Log View
-![LogViewPanel](https://user-images.githubusercontent.com/21175753/85900938-f8afc100-b800-11ea-9baf-7444bc31320a.png)
+![LogView](https://user-images.githubusercontent.com/21175753/91705726-a763db00-eb7d-11ea-8fda-0b3c57f3e786.png)
 
 In log view mode you can view a previously made recording. 
 You simply open a recorded log file and then play or page through it.
