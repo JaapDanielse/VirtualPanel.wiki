@@ -1,6 +1,4 @@
 # (AVR) 4 Channel Voltmeter/Logger Example/Showcase
-
-
 ![MeterView](https://user-images.githubusercontent.com/21175753/91705570-6ff52e80-eb7d-11ea-91cf-026c63966669.png)
 
 [4ChannelVoltmeter_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/4842858/4ChannelVoltmeter_QuickReference.pdf)
@@ -19,6 +17,13 @@ Application settings are saved in the EEPROM memory and restored on restart.
 Working (in principal) on just the Arduino hardware you can only measure positive between 0V and approx. 5V.
 All measurements use the same ground, and this is also the USB ground. If this is a problem, because the ground of the circuit that is to be measured has a different potential, you can avoid this by using a USB isolation module (about $10), which causes the entire unit to float.
 The voltage scale can be extended using voltage dividers (just a couple of resistors, _see:Attenuation_) but the common ground remains. 
+
+## Log View
+![LogView](https://user-images.githubusercontent.com/21175753/91705726-a763db00-eb7d-11ea-8fda-0b3c57f3e786.png)
+
+In log view mode you can view a previously made recording. 
+You simply open a recorded log file and then play or page through it.
+You can also search for the next or previous alarm condition.
 
 ## Settings
 ![Settings](https://user-images.githubusercontent.com/21175753/91707578-50133a00-eb80-11ea-91e4-99c7dbfa0b02.png)
@@ -96,13 +101,6 @@ If the threshold values are exceeded during a display interval the highest or lo
 ### Alarm Lines
 When alarms are set an extra button appears on the left of the graph panel. This allows to display or hide alarm lines in the graph panel.
 Alarm lines represent only set alarms. If an alarm is set to 0 it will not be shown. An alarm line starts with a channel color section to indicate the channel it belongs to. 
-
-## Log View
-![LogView](https://user-images.githubusercontent.com/21175753/91705726-a763db00-eb7d-11ea-8fda-0b3c57f3e786.png)
-
-In log view mode you can view a previously made recording. 
-You simply open a recorded log file and then play or page through it.
-You can also search for the next or previous alarm condition.
 
 ## Linear Correction Function
 In the application is a linear correction function implemented that brings the displayed values closer to reality (at least my DMM's reality).
