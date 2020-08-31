@@ -151,7 +151,8 @@ Values shown comply with an AC filter and 1 MΩ resistor which gives a 3x attenu
 To measure even higher voltages a readily available oscilloscope probe with a 10x attenuator may be used.<br>
 2 resistors (of 2MOhm each) bias the AD input pin to 2.5V (half the AD-converter reference voltage).<br>
 
-![StandardProbe](https://user-images.githubusercontent.com/21175753/91708283-67065c00-eb81-11ea-99f1-75990f7fa396.png)
+![StandardProbe](https://user-images.githubusercontent.com/21175753/91708569-ccf2e380-eb81-11ea-9f08-04613005b7bf.png)
+
 In both AC and DC configurations the AD-input resistance is 1 MΩ (which is standard to oscilloscopes).<br>
 
 2IΔ 2019
