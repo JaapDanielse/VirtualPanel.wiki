@@ -1,6 +1,6 @@
 # (AVR) Oscilloscope Example / Showcase
 
-![OscilloscopeQuickRefL](https://user-images.githubusercontent.com/21175753/57192166-aab96900-6f2d-11e9-9f25-e23c43e8606f.png)
+![OscilloscopePanelView](https://user-images.githubusercontent.com/21175753/91706869-476e3400-eb7f-11ea-98f1-42d0f21dcab2.png)
 
 [Oscilloscope_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3220245/Oscilloscope_QuickReference.pdf)
 
