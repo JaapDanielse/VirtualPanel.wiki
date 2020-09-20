@@ -1,5 +1,3 @@
-_VirtualPanel V1.1.0 - Under Construction_
-
 The _Circle function allows you to pack a set of circle parameters into a string to enable sending a complete circle (segment) as one entity.
 
 ### Declaration
