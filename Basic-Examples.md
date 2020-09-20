@@ -199,7 +199,6 @@ New components:<br>
 
 
 ### ReadFileClassic (N)
- _Under construction - VirtualPanel V1.2.0_<br>
 Read a file using PanelCallback(). 
 Opens an existing file in the sketch directory and displays the content in the monitor log screen.
 This example opens the file using the dialog but passing the expected name.<br>
@@ -209,7 +208,6 @@ New components:<br>
 
 
 ### ReadFileSync (O)
- _Under construction - VirtualPanel V1.2.0_<br>
 Read a file using PanelSyncRequest(). This provides a simpler way to read a file, 
 especially when using designated sections of a file.<br>
 The sketch has the same functionality as ReadFileClassic: It opens an existing file in the sketch directory and displays the content in the monitor log screen.<br>
@@ -220,7 +218,6 @@ New components:<br>
 
 
 ### FileDraw (P)
- _Under construction - VirtualPanel V1.2.0_<br>
 Example extending Point Click (K) to save a drawing in a file and read the drawing from a file.<br>
 The example also shows how to position read and write to edit the drawing by deleting the last entry.<br>
 
