@@ -28,7 +28,6 @@ A new line can be requested immediately hereafter and will again result in a Rea
 See: [Examples Read File Classic (N)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfileclassic-n)<br>
 
 ### PanelSyncRequest()
-_Under construction VirtualPanel V1.2.0_<br>
 A more convenient (but less reliable) function [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) allows to read files synchronously<br>
 ![SyncRequestRead](https://user-images.githubusercontent.com/21175753/91636744-431d0c00-ea03-11ea-9df8-e2e368e00d1f.jpg)<br>
 In this diagram you can see what needs to happen.
@@ -79,6 +78,5 @@ Delete a file.<br>
 Reserved Channel: [DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)
 
 ### PanelSyncRequest() Function
-_Under construction VirtualPanel V1.2.0_<br>
 Request a ReadLineFile_x and wait for the result.<br>
 [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)<br>
