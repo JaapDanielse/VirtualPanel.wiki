@@ -1,5 +1,5 @@
-### V1.2.0 Release notes
-
+### V1.2.0 Release notes (September 2020)
+ 
 * Added PanelSyncRequest() function for ReadLineFile_x and UnixTime.
 * Replaced O-Files eaxample with M-WriteFile, N-ReadFileClassic, O-ReadFileSync and P-FileDraw examples.
 * All examples have been checked for compiler warnings and corrected where necessary.
