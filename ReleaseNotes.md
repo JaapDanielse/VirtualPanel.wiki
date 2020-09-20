@@ -1,0 +1,68 @@
+### V1.2.0 Release notes
+
+* Added PanelSyncRequest() function for ReadLineFile_x and UnixTime.
+* Replaced O-Files eaxample with M-WriteFile, N-ReadFileClassic, O-ReadFileSync and P-FileDraw examples.
+* All examples have been checked for compiler warnings and corrected where necessary.
+* Bugfix for simultaneously activated file dialogs.
+* Bugfix to support 60 char line size for read.
+* Bugfix for DrawPixel pen size.
+* Removed (obsolete) reset button from message log panel.
+* Slider label now two lines.
+* Added $xPT (6,8,10,12,14,16PT) button point sizes, displays (10,12,14,16,18PT) point sizes.
+
+* QuickReference (VirtualPanel\extras) is revised correcting errors and updated to include the added functionality.
+
+_V1.2.0 is backward compatible:_<br>
+_The executable will operate correctly on earlier Arduino implementations. Recompiling Arduino implementations will compile unchanged._<br>
+
+_VirtualPanel V1.2.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
+_Testing of the Arduino code was done using Arduino 1.8.12 IDE_<br>
+
+
+### V1.1.0 Release notes 
+
+* Added File-IO, allow reading and writing files on the PC.
+* Added PanelColor channel, set color of the pannel collor bars to differentiate experiments. 
+* Added Inputs on Graph Labels, allow to use inputs on the graph labels similar to the inputs on the monitor labels.
+* Input handling improved, input colors change when editing, on discard old value is reset.
+* Added $SMALL for Buttons. 
+* Added GraphDrawCircle channel and _Circle and _VCircle functions allowing to draw circles and circle sections.
+* Added _FString() overload with user buffer param. This is needed when more float values are used in one string.
+* Added additonal examples, improved existing examples 
+
+* Made auxillary windows (Monitor, Graph etc.) keep their relative positions when moving the main window.
+* Made $BIG for buttons bigger.
+* Slider operation for values higher than 1110 corrected.
+* Fixed connection hangup problem when existing com port or bluetooth port is present.
+* Info Panel now handles unicode characters.
+* Setting graph label invisible also makes color bar invisible.
+* Corrected string length setting on Monitor inputs.
+
+* QuickReference (VirtualPanel\extras) is revised correcting errors and updated to include the added functionality.
+
+_V1.1.0 is backward compatible:_<br>
+_The executable will operate correctly on earlier Arduino implementations. Recompiling Arduino implementations will compile unchanged._<br>
+
+_VirtualPanel V1.1.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
+_Testing of the Arduino code was done using Arduino 1.8.12 IDE_<br>
+
+
+### V1.0.3 Release notes 
+* Changed MonitorLogPanel to Monitor Log, added $CLEAR on MonitorLog
+
+### V1.0.2 Release notes 
+* Small corrections in examples and test. Fixes for small bugs in panel. Inputs, reset.
+
+### V1.0.1 Release notes 
+* ArduinoPort now a separate Arduino library (included in package).
+* Using streaming object to allow different types of serial port
+* ArduinoPortRelay example added.
+
+### V1.0.0 Release notes 
+* Initial release 
+
+tested with Arduino IDE 1.8.9 on Uno, Nano, Mega, Mega 2560, Due, ESP8266-12E
+
+
+
+
