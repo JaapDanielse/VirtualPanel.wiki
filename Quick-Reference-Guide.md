@@ -1,5 +1,3 @@
-
-**Quick Reference Guide**<br>
 pdf: [VirtualPanel_QuickReference_V1.2.pdf](https://github.com/JaapDanielse/VirtualPanel/files/5251446/VirtualPanel_QuickReference_V1.2.pdf)
 ![VirtualPanel_QuickReference_V1 2-page-001C](https://user-images.githubusercontent.com/21175753/93780011-eab6e400-fc27-11ea-84d4-d31343e805fc.jpg)
 ***
