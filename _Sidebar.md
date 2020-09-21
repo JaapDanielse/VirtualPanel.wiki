@@ -78,6 +78,7 @@
   * [Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)
   * [Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)
   * [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)
+  * [Panel.delay()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.delay()-Function)
   * [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)
   * [_Sound()](https://github.com/JaapDanielse/VirtualPanel/wiki/_Sound()-Function)
   * [_Point()](https://github.com/JaapDanielse/VirtualPanel/wiki/_Point()-Function)
@@ -87,7 +88,6 @@
   * [_VLine()](https://github.com/JaapDanielse/VirtualPanel/wiki/_VLine()-Function)
   * [_VCircle()](https://github.com/JaapDanielse/VirtualPanel/wiki/_VCircle()-Function)
   * [_FString()](https://github.com/JaapDanielse/VirtualPanel/wiki/_FString()-Function)
-  * [Panel.delay()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.delay()-Function)
   * [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)
 * Examples
   * [Basic Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples)
