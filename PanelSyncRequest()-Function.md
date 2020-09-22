@@ -14,7 +14,7 @@ This however complicates things. In many cases it will work without problems and
 
 `bool PannelSyncRequest(vp_channel event);`
 
-Only allowed for ReadLineFile_x and UnixTime!
+There is _no dot_ between Panel and SyncRequest! Only allowed for ReadLineFile_x and UnixTime! 
 
 PannelSyncRequest indicates a boolean that indicates success (`true`) or an error (`fail`).
 The built-in varable PanelSrqStatus contains the status after the call
