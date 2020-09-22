@@ -17,8 +17,8 @@ _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br>
 
 _VirtualPanel V1.2.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
-_Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Mega2560, Due, ESP8266, ESP32_<br>
-_Tested on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32. Does not work on Leonardo_
+_Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32.<br>Does not work on Leonardo_<br>
+
 
 ### V1.1.0 Release notes 
 
@@ -46,11 +46,11 @@ _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br>
 
 _VirtualPanel V1.1.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
-_Testing of the Arduino code was done using Arduino 1.8.12 IDE_<br>
-
+_Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32.<br>Does not work on Leonardo_<br>
 
 ### V1.0.3 Release notes 
 * Changed MonitorLogPanel to Monitor Log, added $CLEAR on MonitorLog
+_Tested on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32. Does not work on Leonardo_
 
 ### V1.0.2 Release notes 
 * Small corrections in examples and test. Fixes for small bugs in panel. Inputs, reset.
