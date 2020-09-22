@@ -232,16 +232,16 @@ New components:<br>
 A set of showcases / examples to demonstrate how far you can take the panel<br>
 These only work on the AVR processor architecture  (UNO, Nano, Mega...)<br>
 Each example has it's own wiki page:<br>
-[Signal Generator](https://github.com/JaapDanielse/VirtualPanel/wiki/Signal-Generator-Example),
-[Frequency Counter](https://github.com/JaapDanielse/VirtualPanel/wiki/Frequency-Counter-Example),
-[Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example),
-[Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example),
-[4 Channel Voltmeter](https://github.com/JaapDanielse/VirtualPanel/wiki/4-Channel-Voltmeter-Example)
+* [Signal Generator](https://github.com/JaapDanielse/VirtualPanel/wiki/Signal-Generator-Example)
+* [Frequency Counter](https://github.com/JaapDanielse/VirtualPanel/wiki/Frequency-Counter-Example)
+* [Oscilloscope](https://github.com/JaapDanielse/VirtualPanel/wiki/Oscilloscope-Example)
+* [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
+* [4 Channel Voltmeter](https://github.com/JaapDanielse/VirtualPanel/wiki/4-Channel-Voltmeter-Example)
 
 ***
 
 ### ArduinoPortRelay (R)
 Two examples demonstrating comunication between two Arduino's using the ArduinoPort library which
 also provides the communication functions in VirtualPanel.<br>
-[ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
+* [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
 
