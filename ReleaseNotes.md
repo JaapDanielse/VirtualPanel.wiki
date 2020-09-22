@@ -50,7 +50,6 @@ _Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Meg
 
 ### V1.0.3 Release notes (July 2019)
 * Changed MonitorLogPanel to Monitor Log, added $CLEAR on MonitorLog
-_Tested on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32. Does not work on Leonardo_
 
 ### V1.0.2 Release notes (June 2019)
 * Small corrections in examples and test. Fixes for small bugs in panel. Inputs, reset.
