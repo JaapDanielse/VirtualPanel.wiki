@@ -228,7 +228,7 @@ New components:<br>
 
 ***
 
-### AVR (M)
+### AVR (Q)
 A set of showcases / examples to demonstrate how far you can take the panel<br>
 These only work on the AVR processor architecture  (UNO, Nano, Mega...)<br>
 Each example has it's own wiki page:<br>
@@ -240,7 +240,7 @@ Each example has it's own wiki page:<br>
 
 ***
 
-### ArduinoPortRelay (N)
+### ArduinoPortRelay (R)
 Two examples demonstrating comunication between two Arduino's using the ArduinoPort library which
 also provides the communication functions in VirtualPanel.<br>
 [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
