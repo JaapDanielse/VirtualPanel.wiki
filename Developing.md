@@ -1,10 +1,5 @@
 # Creating a panel for your experiment
 
-**Quick Reference Guide** (4 pages with the most important data)
-[VirtualPanel_QuickReference_V1.2.pdf](https://github.com/JaapDanielse/VirtualPanel/files/5251446/VirtualPanel_QuickReference_V1.2.pdf)<br>
-**Panel Layout Forms** (to help you design a layout for your panel)
-[PanelLayoutForms.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169472/PanelLayoutForms.pdf)<br>
-
 ## Getting started
 The first thing is, of course, setting up the library in your Arduino environment.
 Download the release zip from GitHub and copy the VirtualPanel and ArduinoPort folders into your (My)Documents/Arduino/libraries folder.<br>
@@ -171,7 +166,7 @@ void PanelCallback(vp_channel event)
 ```
 
  
-To help you design a suitable panel layout you can use the Panel Layout Forms [PanelLayoutForms.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169472/PanelLayoutForms.pdf) and sketch your
+To help you design a suitable panel layout you can use the Panel Layout Forms ([PanelLayoutForms.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169472/PanelLayoutForms.pdf)) and sketch your
 ideas with a pencil before coding.<br>
 
 ### Compiler Warnings
