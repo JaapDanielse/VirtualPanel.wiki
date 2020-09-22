@@ -13,11 +13,12 @@
 * QuickReference (VirtualPanel\extras) is revised correcting errors and updated to include the added functionality.
 
 _V1.2.0 is backward compatible:_<br>
-_The executable will operate correctly on earlier Arduino implementations. Recompiling Arduino implementations will compile unchanged._<br>
+_The executable will operate correctly on earlier Arduino implementations.<br>
+Recompiling Arduino implementations will compile unchanged._<br>
 
 _VirtualPanel V1.2.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
 _Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Mega2560, Due, ESP8266, ESP32_<br>
-
+_Tested on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32. Does not work on Leonardo_
 
 ### V1.1.0 Release notes 
 
@@ -41,7 +42,8 @@ _Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Meg
 * QuickReference (VirtualPanel\extras) is revised correcting errors and updated to include the added functionality.
 
 _V1.1.0 is backward compatible:_<br>
-_The executable will operate correctly on earlier Arduino implementations. Recompiling Arduino implementations will compile unchanged._<br>
+_The executable will operate correctly on earlier Arduino implementations.<br>
+Recompiling Arduino implementations will compile unchanged._<br>
 
 _VirtualPanel V1.1.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
 _Testing of the Arduino code was done using Arduino 1.8.12 IDE_<br>
@@ -61,7 +63,7 @@ _Testing of the Arduino code was done using Arduino 1.8.12 IDE_<br>
 ### V1.0.0 Release notes 
 * Initial release 
 
-tested with Arduino IDE 1.8.9 on Uno, Nano, Mega, Mega 2560, Due, ESP8266-12E
+
 
 
 
