@@ -171,7 +171,7 @@ void PanelCallback(vp_channel event)
 ```
 
  
-To help you design a suitable panel layout you can use the Panel Layout Forms (top of this page) and sketch your
+To help you design a suitable panel layout you can use the Panel Layout Forms [PanelLayoutForms.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169472/PanelLayoutForms.pdf) and sketch your
 ideas with a pencil before coding.<br>
 
 ### Compiler Warnings
@@ -189,6 +189,7 @@ MEGA2560: `C:\Users\...\AppData\Local\Arduino15\packages\arduino\hardware\megaav
 
 ### See also:
 
+* [Quick Reference Guide](https://github.com/JaapDanielse/VirtualPanel/wiki/Quick-Reference-Guide)
 * [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
 * [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
 * [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)
