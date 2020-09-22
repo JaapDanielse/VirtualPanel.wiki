@@ -44,7 +44,7 @@ _Visual studio 2019 / .NET Framework 4.7.2 - Arduino IDE 1.8.12 IDE_<br>
 _Backward compatible_<br>
 * Changed MonitorLogPanel to Monitor Log, added $CLEAR on MonitorLog
 
-_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.12 IDE_<br>
+_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8 IDE_<br>
 
 ### V1.0.2 Release notes (June 2019)
 _Backward compatible_<br>
