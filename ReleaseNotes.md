@@ -1,5 +1,8 @@
 ### V1.2.0 Release notes (September 2020)
- 
+_This version backward compatible with the previous version:_<br>
+_The executable will operate correctly on earlier Arduino implementations.<br>
+Recompiling Arduino implementations will compile unchanged._<br> 
+
 * Added PanelSyncRequest() function for ReadLineFile_x and UnixTime.
 * Replaced O-Files eaxample with M-WriteFile, N-ReadFileClassic, O-ReadFileSync and P-FileDraw examples.
 * All examples have been checked for compiler warnings and corrected where necessary.
@@ -9,19 +12,14 @@
 * Removed (obsolete) reset button from message log panel.
 * Slider label now two lines.
 * Added $xPT (6,8,10,12,14,16PT) button point sizes, displays (10,12,14,16,18PT) point sizes.
-
 * QuickReference (VirtualPanel\extras) is revised correcting errors and updated to include the added functionality.
-
-_V1.2.0 is backward compatible:_<br>
-_The executable will operate correctly on earlier Arduino implementations.<br>
-Recompiling Arduino implementations will compile unchanged._<br>
 
 _VirtualPanel V1.2.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
 _Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32.<br>Does not work on Leonardo_<br>
 
 
 ### V1.1.0 Release notes (June 2020)
-
+_Backward compatible_<br>
 * Added File-IO, allow reading and writing files on the PC.
 * Added PanelColor channel, set color of the pannel collor bars to differentiate experiments. 
 * Added Inputs on Graph Labels, allow to use inputs on the graph labels similar to the inputs on the monitor labels.
@@ -30,7 +28,6 @@ _Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Meg
 * Added GraphDrawCircle channel and _Circle and _VCircle functions allowing to draw circles and circle sections.
 * Added _FString() overload with user buffer param. This is needed when more float values are used in one string.
 * Added additonal examples, improved existing examples 
-
 * Made auxillary windows (Monitor, Graph etc.) keep their relative positions when moving the main window.
 * Made $BIG for buttons bigger.
 * Slider operation for values higher than 1110 corrected.
@@ -38,30 +35,34 @@ _Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Meg
 * Info Panel now handles unicode characters.
 * Setting graph label invisible also makes color bar invisible.
 * Corrected string length setting on Monitor inputs.
-
 * QuickReference (VirtualPanel\extras) is revised correcting errors and updated to include the added functionality.
 
-_V1.1.0 is backward compatible:_<br>
-_The executable will operate correctly on earlier Arduino implementations.<br>
-Recompiling Arduino implementations will compile unchanged._<br>
-
-_VirtualPanel V1.1.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
-_Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32.<br>Does not work on Leonardo_<br>
+_Visual studio 2019 / .NET Framework 4.7.2 - Arduino IDE 1.8.12 IDE_<br>
 
 ### V1.0.3 Release notes (July 2019)
+_Backward compatible_<br>
 * Changed MonitorLogPanel to Monitor Log, added $CLEAR on MonitorLog
 
+_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.12 IDE_<br>
+
 ### V1.0.2 Release notes (June 2019)
+_Backward compatible_<br>
 * Small corrections in examples and test. Fixes for small bugs in panel. Inputs, reset.
 
+_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8 IDE_<br>
+
 ### V1.0.1 Release notes (June 2019)
+_Backward compatible_<br>
 * ArduinoPort now a separate Arduino library (included in package).
 * Using streaming object to allow different types of serial port
 * ArduinoPortRelay example added.
 
+_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8 IDE_<br>
+
 ### V1.0.0 Release notes (May 2019)
 * Initial release 
 
+_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8 IDE_<br>
 
 
 
