@@ -55,7 +55,7 @@ New components:<br>
 * Receiving and handling  Dynamic display request(`DynamicDisplay` (event))
 A similar construction for static events (changes because of a button clicked or a slider moved can be caught
 in a standard pattern. 
-* See the `StaticChange();` function call in PannelCallback()
+* See the `StaticChange();` function call in [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function).
 
 [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel)
 
