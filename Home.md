@@ -10,7 +10,7 @@ _A few images of the example panels_<br>
 <br>
 The panel allows to select controls from an existing set of displays, LED’s, buttons, sliders and more.<br>
 A button click or Scroll-bar change causes an event in the Arduino code.<br>
-This way  you can set up control and output with a minimum of easy understandable extra code.<br>
+This way  you can set up control and output with a minimum of easily understandable extra code.<br>
 
 ### Experiment
 The first intended purpose of the panel is to support experiments, making it quick to setup control and display output.
