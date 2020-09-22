@@ -245,18 +245,3 @@ Two examples demonstrating comunication between two Arduino's using the ArduinoP
 also provides the communication functions in VirtualPanel.<br>
 [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
 
-***
-
-### Files (O)
- _Obsolete from - VirtualPanel V1.2.0_<br>
-Create and write a new file and copy it to another file<br>
-See also File Draw (P).<br>
-
-New components:<br>
-[OpenFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFile_'x'-Channel),
-[OpenFileDialogTitle_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/OpenFileDialogTitle_'x'-Channel),
-[ReadLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ReadLineFile_'x'-Channel),
-[WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel),
-[ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ClearFile_'x'-Channel),
-[DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)
-
