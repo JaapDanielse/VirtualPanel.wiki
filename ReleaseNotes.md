@@ -1,5 +1,5 @@
 ### V1.2.0 Release notes (September 2020)
-_This version backward compatible with the previous version:_<br>
+_This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
 
