@@ -38,19 +38,19 @@ _Backward compatible_<br>
 * Corrected string length setting on Monitor inputs.
 * QuickReference (VirtualPanel\extras) is revised correcting errors and updated to include the added functionality.
 
-_Visual studio 2019 / .NET Framework 4.7.2 - Arduino IDE 1.8.12 IDE_<br>
+_Visual studio 2019 / .NET Framework 4.7.2 - Arduino IDE 1.8.12_<br>
 
 ### V1.0.3 Release notes (July 2019)
 _Backward compatible_<br>
 * Changed MonitorLogPanel to Monitor Log, added $CLEAR on MonitorLog
 
-_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8 IDE_<br>
+_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8_<br>
 
 ### V1.0.2 Release notes (June 2019)
 _Backward compatible_<br>
 * Small corrections in examples and test. Fixes for small bugs in panel. Inputs, reset.
 
-_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8 IDE_<br>
+_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8_<br>
 
 ### V1.0.1 Release notes (June 2019)
 _Backward compatible_<br>
@@ -58,12 +58,12 @@ _Backward compatible_<br>
 * Using streaming object to allow different types of serial port
 * ArduinoPortRelay example added.
 
-_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8 IDE_<br>
+_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8_<br>
 
 ### V1.0.0 Release notes (May 2019)
 * Initial release 
 
-_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8 IDE_<br>
+_Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8_<br>
 
 
 
