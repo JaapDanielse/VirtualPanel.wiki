@@ -55,7 +55,8 @@ void loop() {
 }
 
 void PanelCallback(vp_channel event) { // Panel callback routine
-  switch (event) {
+  switch (event) 
+  {
     case PanelConnected: // Event received when connected to the panel
       Panel.send(ApplicationName,"Minimal"); // Set the application name
       Panel.send(Led_1,"$OFF"); // Led 1 off
