@@ -152,11 +152,13 @@ void PanelCallback(vp_channel event)
       Panel.send(Slider_4, blue);
       break;
     case Button_3: power = !power;  break; // catch button 3 power toggle
-    case Slider_2: red   = Panel.vpr_int; break; // catch slider events, copy value
-    case Slider_3: green = Panel.vpr_int; break;
-    case Slider_4: blue  = Panel.vpr_int; break;
+    case Slider_2: red   = (byte)Panel.vpr_int; break; // catch slider events, copy value
+    case Slider_3: green = (byte)Panel.vpr_int; break;
+    case Slider_4: blue  = (byte)Panel.vpr_int; break;
     default: break;
   }
+
+  // this happens after every panel action
   Panel.sendf(Display_1, "R:%03d    G:%03d    B:%03d", red, green, blue); // send to display
   Panel.sendf(Display_2, "Brightness: %d%%", (int)((float)(red+green+blue)/7.65));
 
