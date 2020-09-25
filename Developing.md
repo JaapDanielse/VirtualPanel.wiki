@@ -117,7 +117,8 @@ See my solution below:<br>
 
 #define NEOPIXPIN 14 // NeoPixels Data pin
 #define NEOPIXCNT 1  // NeoPixels Pixel Count
-Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NEOPIXCNT, NEOPIXPIN, NEO_GRB + NEO_KHZ800);
+
+Adafruit_NeoPixel Pixels = Adafruit_NeoPixel(NEOPIXCNT, NEOPIXPIN, NEO_GRB + NEO_KHZ800);
 
 bool power = false;
 byte red   = 0;
