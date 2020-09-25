@@ -93,13 +93,15 @@ As an example this color mixer using a NeoPixel (multicolor LED).
 
 Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NEOPIXCNT, NEOPIXPIN, NEO_GRB + NEO_KHZ800);
 
-void setup() {
+void setup() 
+{
   pixels.begin(); // Init NeoPixel library.
   pixels.setPixelColor(0, pixels.Color(255,0,0)); // Output. (R,G,B) So just red here.
   pixels.show(); // Show on the (Led) pixel
 }
 
-void loop() {
+void loop() 
+{
 }
 ```
 
@@ -113,7 +115,9 @@ See my solution below:<br>
 #include "VirtualPanel.h" // VirtualPanel library
 #include <Adafruit_NeoPixel.h> // NeoPixel (LedRing) library
 
-Adafruit_NeoPixel Pixels = Adafruit_NeoPixel(1, A5, NEO_GRB + NEO_KHZ800);
+#define NEOPIXPIN 14 // NeoPixels Data pin
+#define NEOPIXCNT 1  // NeoPixels Pixel Count
+Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NEOPIXCNT, NEOPIXPIN, NEO_GRB + NEO_KHZ800);
 
 bool power = false;
 byte red   = 0;
@@ -121,18 +125,21 @@ byte green = 0;
 byte blue  = 0;
 
 void setup() 
-{ Panel.begin();
+{
+  Panel.begin();
   Pixels.begin(); // Init NeoPixel library.
 }
 
 void loop() 
-{ Panel.receive();
+{
+  Panel.receive();
 }
 
 void PanelCallback(vp_channel event)
 {
   switch (event)
-  { case PanelConnected:
+  {
+    case PanelConnected:
       Panel.send(Button_3, "on\noff"); //set button label
       Panel.send(Slider_2, "red"); // set slider labels
       Panel.send(Slider_3, "green");
@@ -143,7 +150,7 @@ void PanelCallback(vp_channel event)
       Panel.send(Slider_2, red);  // set slider current value
       Panel.send(Slider_3, green);
       Panel.send(Slider_4, blue);
-    break;
+      break;
     case Button_3: power = !power;  break; // catch button 3 power toggle
     case Slider_2: red   = Panel.vpr_int; break; // catch slider events, copy value
     case Slider_3: green = Panel.vpr_int; break;
