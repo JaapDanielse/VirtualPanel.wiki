@@ -13,9 +13,7 @@ The radius (0-255) by rad.
 The angle defines the starting point of the circle (0-360) starting at the top clockwise.
 The arc defines the arc of the circle (0-360) to be drawn. (360 is a full circle).
 
-![Circle](https://user-images.githubusercontent.com/21175753/94362534-4a940b80-00bc-11eb-9578-09d85ad7a11e.png)
-
-
+![Circle](https://user-images.githubusercontent.com/21175753/94362577-9e065980-00bc-11eb-9f43-7fcc87beeaba.png)
 
 ### Example
 
