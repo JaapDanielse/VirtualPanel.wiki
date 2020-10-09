@@ -1,8 +1,19 @@
-### V1.2.0 Release notes (September 2020)
+
+### V1.2.1 Release notes (October 2020)
 _This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
 
+* Bugfix: Files_2, 3 and 4 now also create file (if not exist) after dialog.
+* Display_3 and 4 slightly longer.
+* Inputs now (also) respond to Enter as send and Esc as discard.
+
+_VirtualPanel V1.2.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
+_Testing of the Arduino code was done using Arduino 1.8.13 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32._<br>
+_Does not (yet) work on atmega32u4 (Micro, Leonardo)_<br>
+
+### V1.2.0 Release notes (September 2020)
+_Backward compatible_<br>
 * Added PanelSyncRequest() function for ReadLineFile_x and UnixTime.
 * Replaced O-Files eaxample with M-WriteFile, N-ReadFileClassic, O-ReadFileSync and P-FileDraw examples.
 * All examples have been checked for compiler warnings and corrected where necessary.
@@ -14,10 +25,7 @@ Recompiling Arduino implementations will compile unchanged._<br>
 * Added $xPT (6,8,10,12,14,16PT) button point sizes, displays (10,12,14,16,18PT) point sizes.
 * QuickReference (VirtualPanel\extras) is revised correcting errors and updated to include the added functionality.
 
-_VirtualPanel V1.2.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
-_Testing of the Arduino code was done using Arduino 1.8.12 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32._<br>
-_Does not (yet) work on atmega32u4 (Micro, Leonardo)_<br>
-
+_Visual studio 2019 / .NET Framework 4.7.2 - Arduino IDE 1.8.12_<br>
 
 ### V1.1.0 Release notes (June 2020)
 _Backward compatible_<br>
