@@ -4,7 +4,7 @@ _This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
 
-* Bugfix: Files_2, 3 and 4 now also create file (if not exist) after dialog.
+* Bugfix for OpenFile_2, 3 and 4 which now also create the selected file (if not existent) after dialog.
 * Display_3 and 4 slightly longer.
 * Inputs now (also) respond to Enter as send and Esc as discard.
 
