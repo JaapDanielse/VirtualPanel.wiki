@@ -33,18 +33,18 @@ Selects time in micro Seconds per sample. Time per division is derived from this
 
 |Time per sample|Time per division|
 |---------------|-----------------|
-|      2 μs/Sa|	  20 μS/div|
-|      5 μs/Sa|	  50 μS/div|
-|    10 μs/Sa|	100 μS/div|
-|    20 μs/Sa|	200 μS/div|
-|    50 μs/Sa|	500 μS/div|
-|  100 μs/Sa*|	    1 mS/div|
-|  200 μs/Sa|	    2 mS/div|
-|  500 μs/Sa|	    5 mS/div|
-|      1 ms/Sa|	  10 mS/div|
-|      2 ms/Sa|	  20 mS/div|
-|      5 ms/Sa|	  50 mS/div|
-|    10 ms/Sa|	100 mS/div|
+|      2 μs/Sa|	  20 μs/div|
+|      5 μs/Sa|	  50 μs/div|
+|    10 μs/Sa|	100 μs/div|
+|    20 μs/Sa|	200 μs/div|
+|    50 μs/Sa|	500 μs/div|
+|  100 μs/Sa*|	    1 ms/div|
+|  200 μs/Sa|	    2 ms/div|
+|  500 μs/Sa|	    5 ms/div|
+|      1 ms/Sa|	  10 ms/div|
+|      2 ms/Sa|	  20 ms/div|
+|      5 ms/Sa|	  50 ms/div|
+|    10 ms/Sa|	100 ms/div|
 
 `* default`<br>
 
