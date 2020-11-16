@@ -103,7 +103,7 @@ To set the default path to the sketch directory you can use this snippet to extr
   Panel.send(OpenFile_1, "MyDataFile.txt/f"); // open file in sketch directory without dialog
 ...
 ```
-NB: This does not work on all processor architectures. AVR supports __FILE__ including path, ESP only provides the filename.
+_Note: This does not work on all processor architectures. AVR supports '__FILE__' including path, ESP only provides the filename._
 
 
 
