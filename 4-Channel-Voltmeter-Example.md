@@ -118,13 +118,13 @@ const float OffsetCorrection = 0.012479;  // linear correction function b
 ```
 Change this to use the out commented values (1.0 and 0.0)
 Now connect a voltage source of about 1.0V - 1.5V to an un-attenuated channel and measure with both a DMM and the application.
-Write down the values as D1 and A1.
-Do the same with a voltage of between 3.5 and 4.5 volts. Write down the values as D2 and A2.
-Now we will construct a linear function (y=ax+b) that transforms input (A) = x into display value (D) = y.
+Write down the values as x1 (Display) and y1 (DMM).
+Do the same with a voltage of between 3.5 and 4.5 volts. Write down the values as x2 and y2.
+Now we will construct a linear function (y=ax+b) that transforms input (x) into display value (y).
 
-To find a (SlopeCorrection) calculate **(D2 - D1) / (A2 - A1)** _(should be close to 1)_
+To find SlopeCorrection (a) calculate **(y2 - y1) / (x2 - x1)** _(should be close to 1)_
 
-To find b (OffsetCorrection) calculate **D2 - (A2 * SlopeCorrection)** _(should be close to 0)_
+To find OffsetCorrection (b) calculate **y2 - (x2 * SlopeCorrection)** _(should be close to 0)_
 
 Now fill the found values into the code as accurate as reasonable and check the results.
 
