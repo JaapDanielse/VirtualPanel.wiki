@@ -243,5 +243,6 @@ Each example has it's own wiki page:<br>
 ### ArduinoPortRelay (R)
 Two examples demonstrating comunication between two Arduino's using the ArduinoPort library which
 also provides the communication functions in VirtualPanel.<br>
+This too has it's own Wiki page:<br>
 * [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
 
