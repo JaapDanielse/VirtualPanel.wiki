@@ -36,7 +36,7 @@ _Backward compatible_<br>
 * Added $SMALL for Buttons. 
 * Added GraphDrawCircle channel and _Circle and _VCircle functions allowing to draw circles and circle sections.
 * Added _FString() overload with user buffer param. This is needed when more float values are used in one string.
-* Added additonal examples, improved existing examples 
+* Added additonal examples, improved existing examples.
 * Made auxillary windows (Monitor, Graph etc.) keep their relative positions when moving the main window.
 * Made $BIG for buttons bigger.
 * Slider operation for values higher than 1110 corrected.
@@ -49,8 +49,9 @@ _Backward compatible_<br>
 _Visual studio 2019 / .NET Framework 4.7.2 - Arduino IDE 1.8.12_<br>
 
 ### V1.0.3 Release notes (July 2019)
-_With the exception of the MonitorLogPanel channel, backward compatible_<br>
-* Changed MonitorLogPanel to MonitorLog, added $CLEAR on MonitorLog
+_With the exception of the MonitorLog channel name change, backward compatible_<br>
+* Changed MonitorLogPanel to MonitorLog.
+* Added $CLEAR on MonitorLog.
 
 _Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8_<br>
 
@@ -63,13 +64,13 @@ _Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8_<br>
 ### V1.0.1 Release notes (June 2019)
 _Backward compatible_<br>
 * ArduinoPort now a separate Arduino library (included in package).
-* Using streaming object to allow different types of serial port
+* Using streaming object to allow different types of serial port.
 * ArduinoPortRelay example added.
 
 _Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8_<br>
 
 ### V1.0.0 Release notes (May 2019)
-* Initial release 
+* Initial release.
 
 _Visual studio 2017 / .NET Framework 4.6.1 - Arduino IDE 1.8.8_<br>
 
