@@ -8,7 +8,7 @@ Recompiling Arduino implementations will compile unchanged._<br>
 * Display_3 and 4 slightly longer.
 * Inputs now (also) respond to Enter as send and Esc as discard.
 
-_VirtualPanel V1.2.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
+_VirtualPanel V1.2.1 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
 _Testing of the Arduino code was done using Arduino 1.8.13 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32._<br>
 _Does not (yet) work on atmega32u4 (Micro, Leonardo)_<br>
 
