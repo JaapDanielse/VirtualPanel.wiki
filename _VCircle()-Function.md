@@ -24,8 +24,8 @@ byte rad = 50;
 int16_t angle = 90; 
 int16_t arc = 180; 
 
-Panel.send(GraphCircle, _Circle(x, y, rad)); // Draw a full circle at 128,110 radius 50.
-Panel.send(GraphCircle, _Circle(x, y, rad, angle, arc)); // Draw the bottom half circle (smile) at 128,110 radius 50.
+Panel.send(GraphDrawCircle, _Circle(x, y, rad)); // Draw a full circle at 128,110 radius 50.
+Panel.send(GraphDrawCircle, _Circle(x, y, rad, angle, arc)); // Draw the bottom half circle (smile) at 128,110 radius 50.
 ```
 
 ### See also
