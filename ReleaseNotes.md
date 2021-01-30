@@ -6,6 +6,7 @@ Recompiling Arduino implementations will compile unchanged._<br>
 
 * Button_1 .. 17 can be set to repeat.
 * Bugfix: Input edit color reset on new input value.
+* Documentation pages and QuickReference are updated to include the added functionality.
 
 _VirtualPanel V1.3.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
 _Testing of the Arduino code was done using Arduino 1.8.13 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32._<br>
