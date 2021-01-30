@@ -1,16 +1,23 @@
 
-### V1.2.1 Release notes (October 2020)
+### V1.3.0 Release notes (January 2021)
 _This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
 
+* Button_1 .. 17 can be set to repeat.
+* Bugfix: Input edit color reset on new input value.
+
+_VirtualPanel V1.3.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
+_Testing of the Arduino code was done using Arduino 1.8.13 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32._<br>
+_Does not (yet) work on atmega32u4 (Micro, Leonardo)_<br>
+
+### V1.2.1 Release notes (October 2020)
+_Backward compatible_<br>
 * Bugfix for OpenFile_2, 3 and 4 which now also create the selected file (if not existent) after dialog.
 * Display_3 and 4 slightly longer.
 * Inputs now (also) respond to Enter as send and Esc as discard.
 
-_VirtualPanel V1.2.1 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
-_Testing of the Arduino code was done using Arduino 1.8.13 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32._<br>
-_Does not (yet) work on atmega32u4 (Micro, Leonardo)_<br>
+_Visual studio 2019 / .NET Framework 4.7.2 - Arduino IDE 1.8.13_<br>
 
 ### V1.2.0 Release notes (September 2020)
 _Backward compatible_<br>
