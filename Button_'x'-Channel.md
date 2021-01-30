@@ -16,7 +16,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |number| Sets visible and changes button name text. |
 |[Color](https://github.com/JaapDanielse/VirtualPanel/wiki/Color)| Changes text color. |
 |[Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-size)| Changes text size. |
-|[Repeat](https://github.com/JaapDanielse/VirtualPanel/wiki/Function-Strings)*| Sets Button to (not)repeat. _Will be available in V1.3.0_ |
+|[Repeat](https://github.com/JaapDanielse/VirtualPanel/wiki/Function-Strings)*| Sets Button to (not)repeat.|
 
 `*` Default
 
