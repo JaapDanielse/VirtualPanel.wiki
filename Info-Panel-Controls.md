@@ -1,7 +1,8 @@
 ### Panel Overview
 Overview of the Monitor panel. Channel names in blue.
 
-![InfoPanel](https://user-images.githubusercontent.com/21175753/57582370-3ef27580-74c4-11e9-8210-ef8f3709af28.png)
+![InfoPanel](https://user-images.githubusercontent.com/21175753/106357378-0af95c80-6306-11eb-8ea6-52cb49032ae8.png)
+
 
 ### Info (panel)
 Controls the panel's visibility from the sketch (can also be controlled via the menu).<br>
