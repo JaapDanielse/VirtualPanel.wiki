@@ -1,6 +1,7 @@
 Two special strings that invoke functional change: $CLEAR clears Channel target, $REPEAT sets buttons to repeat.
 
 ## Clear Function
+_Will be available in V1.3.0_<br>
 Reserved for channels: _MonitorLog, Info, Graph, GraphValue_
 
 |Function string |Description|
