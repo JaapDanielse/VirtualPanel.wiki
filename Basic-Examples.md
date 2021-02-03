@@ -75,7 +75,7 @@ The info panel is to provide info on the experiment
 * Setting the Info Panel Title (`InfoTitle` (channel)) also clears the text
 * Sending textlines Info text field (`InfoText` (channel))
 
-Sending a valid url results in a link.<br.
+Sending a valid url results in a link.
 
 [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls),
 [Monitor](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Channel),
