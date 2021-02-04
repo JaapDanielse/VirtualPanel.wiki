@@ -8,10 +8,10 @@ _Message log format_
 |Section|content |
 |:------|:---------------------|
 |Sequence number| Message Sequence number since start |
-|Direction indicator| S/R (R-receive, messages incomming to the panel) (S-Send, messages outgoing from the panel)|
-|Channel Name| ChannelName: (e.g.Button_1) |
+|Direction indicator| S or R (R-receive, messages incomming to the panel) (S-Send, messages outgoing from the panel)|
+|Channel Name| ChannelName: (e.g. Button_1) |
 |Data Type| Data type: (vp_void, vp_bool, vp_string, vp_byte, vp_int, vp_uint, vp_long, vp_ulong, vp_float)|
-|Data| value or string |
+|Data| value or string (e.g. "20:05:24") |
 
 
 The message stream to the log can be put on hold and the log data can be saved to a file.<br>
