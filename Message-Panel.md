@@ -16,3 +16,4 @@ _Message log format_
 
 The message stream to the log can be put on hold and the log data can be saved to a file.<br>
 When on hold incoming data will not be retained.<br>
+After 2500 messages the message window will be cleared, The sequence number will continue counting from the start.
