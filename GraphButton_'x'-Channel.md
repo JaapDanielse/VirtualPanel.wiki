@@ -1,5 +1,5 @@
 **Controls visibility, text and color of buttons on the Graph Panel**<br>
-The panel has 4 buttons with each their own channel (Button_1 - Button_4).
+The panel has 4 buttons with each their own channel (GarphButton_1 - GraphButton_4).
 When clicked a button generates a (void) button channel event.
 
 _Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
