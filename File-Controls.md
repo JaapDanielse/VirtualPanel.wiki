@@ -29,7 +29,9 @@ See: [Examples Read File Classic (N)](https://github.com/JaapDanielse/VirtualPan
 
 ### PanelSyncRequest()
 A more convenient (but less reliable) function [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) allows to read files synchronously<br>
-![SyncRequestRead](https://user-images.githubusercontent.com/21175753/91636744-431d0c00-ea03-11ea-9df8-e2e368e00d1f.jpg)<br>
+
+![SyncRequestRead-2](https://user-images.githubusercontent.com/21175753/111342199-81fe7080-867a-11eb-8a8f-56269835c63c.jpg)<br>
+
 In this diagram you can see what needs to happen.
 1. A button is pressed to indicate a file needs to be opened.
 2. The button event comes into the callback routine and an OpenFile is sent to the panel.
