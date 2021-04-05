@@ -1,6 +1,6 @@
 **Setup (send) and request (receive) a display updates for dynamic values (sensor input, process status) from the panel**<br>
 The DynamicDisplay event requests updates at a configurable regular interval<br>
-Where updating from a process or sensor retrieval can be so fast that the communication gets congested 
+Where updating from a process or sensor retrieval can be so fast that the communication gets congested, 
 DynamicDisplay requests an update at a suitable pace.<br>
 <br>
 
