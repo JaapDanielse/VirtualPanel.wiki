@@ -6,7 +6,7 @@ Download the release zip from GitHub and copy the VirtualPanel and ArduinoPort f
 From the same zip copy the VirtualPanelExe folder and copy it to a convenient place. (I always choose the (My)Documents/Arduino folder. Then create a shortcut to the .exe file so it can be easily used.
 
 You will find a number of examples in the Arduino/libraries/VirtualPanel/examples. 
-Load the first example (A-Button) See: [Documentation page](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a) on this, load it into your Arduino and start the panel application. You will find this in the VirtualPanel folder named VirtualPanel.exe and ArduinoPort.dll (together the windows application) in the VirtualPanel folder.<br>
+Load the first example (A-Button) See: [Basic Examples, Button](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a) on this, load it into your Arduino and start the panel application. You will find this in the VirtualPanel folder named VirtualPanel.exe and ArduinoPort.dll (together the windows application) in the VirtualPanel folder.<br>
 You can start this directly from there or setup a shortcut on a convenient place like your desktop.
 If all goes well the panel will connect to the Arduino which will setup it's layout.<br>
 
