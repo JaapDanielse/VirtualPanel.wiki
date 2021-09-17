@@ -3,8 +3,8 @@ _This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
 
-* Bugfix: $DELETE not working ($DEL did). Now both work.
-* Bugfix: $DEL(ETE) for GraphDrawCircle did not work.
+* Bugfix: $DELETE for GrapgDrawLine not working ($DEL did). Now both work.
+* Bugfix: $DEL(ETE) for GraphDrawCircle did not work at all.
 * Bugfix: Display_3 and _4 set to front actively when needed.
 
 _VirtualPanel V1.3.1 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
