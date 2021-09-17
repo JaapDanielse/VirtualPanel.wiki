@@ -1,16 +1,24 @@
-
-### V1.3.0 Release notes (January 2021)
+### V1.3.1 Release notes (September 2021)
 _This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
+
+* Bugfix: $DELETE not working ($DEL did). Now both work.
+* Bugfix: $DEL(ETE) for GraphDrawCircle did not work.
+* Bugfix: Display_3 and _4 set to front actively when needed.
+
+_VirtualPanel V1.3.1 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
+_Testing of the Arduino code was done using Arduino 1.8.16 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32._<br>
+_Does not (yet) work on atmega32u4 (Micro, Leonardo)_<br>
+
+### V1.3.0 Release notes (January 2021)
+_Backward compatible_<br>
 
 * Button_1 .. 17 can be set to repeat.
 * Bugfix: Input edit color reset on new input value.
 * QuickReference (VirtualPanel\extras) is updated to include the added functionality.
 
-_VirtualPanel V1.3.0 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
-_Testing of the Arduino code was done using Arduino 1.8.13 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32._<br>
-_Does not (yet) work on atmega32u4 (Micro, Leonardo)_<br>
+_Visual studio 2019 / .NET Framework 4.7.2 - Arduino IDE 1.8.13_<br>
 
 ### V1.2.1 Release notes (October 2020)
 _Backward compatible_<br>
