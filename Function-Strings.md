@@ -13,7 +13,9 @@ Reserved for channels: _Button_1..17_.
 |Function String |Description|
 |:----------|:-----|
 | $REPEAT|Sets a button to repeat |
-| $NOREPEAT|Sets a button to click function|
+| $NOREPEAT|Sets a button to click function *|
+
+`*` _Default_
 
 
 
