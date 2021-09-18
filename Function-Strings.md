@@ -7,6 +7,13 @@ Reserved for channels: _MonitorLog, Info, Graph, GraphValue_
 |:----------|:-----|
 | $CLEAR|Clears content of channel |
 
+## Delete Function
+Reserved for channels: _GraphDrawLine, GraphDrawCircle_
+
+|Function string |Description|
+|:----------|:-----|
+| $DEL(ETE)|Deletes Line segment or circle |
+
 ## Repeat function
 Reserved for channels: _Button_1..17_.
 
