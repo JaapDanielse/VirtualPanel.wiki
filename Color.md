@@ -16,8 +16,8 @@ Color special strings can be used to set colors on PanelColor, Display, Button, 
 | $RED|
 | $WHITE|
 
-` * draw only`<br>
-`** Led and Graph Label only`<br>
+` *` _draw only_<br>
+`**` _Led and Graph Label only_<br>
 
 ### See also:
   * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
