@@ -3,7 +3,7 @@ _This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
 
-* Bugfix: $DELETE for GrapgDrawLine not working ($DEL did). Now both work.
+* Bugfix: $DELETE for GraphDrawLine not working ($DEL did). Now both work.
 * Bugfix: $DEL(ETE) for GraphDrawCircle did not work at all.
 * Bugfix: Display_3 and _4 set to front actively when needed.
 
