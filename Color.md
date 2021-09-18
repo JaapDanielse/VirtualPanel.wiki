@@ -2,7 +2,7 @@ Color special strings can be used to set colors on PanelColor, Display, Button, 
 
 |Color name|
 |:----------|
-| $DELETE*|
+| $DEL(ETE)*|
 | $OFF**|
 | $BLACK|
 | $GRAY|
