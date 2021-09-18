@@ -8,4 +8,4 @@
 ***
 ![VirtualPanel_QuickReference_V1 3-3](https://user-images.githubusercontent.com/21175753/111453287-b3774a80-8713-11eb-8336-5a90b2ca6545.jpg)
 ***
-![VirtualPanel_QuickReference_V1 3-4](https://user-images.githubusercontent.com/21175753/111453293-b5410e00-8713-11eb-9ffe-de0764dc2a59.jpg)
+![VirtualPanel_QuickReference_V1 3-4](https://user-images.githubusercontent.com/21175753/133890138-169e7608-8cc1-4346-b70f-20acf8ff9d00.jpg)
