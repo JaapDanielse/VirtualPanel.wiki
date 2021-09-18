@@ -1,8 +1,8 @@
 **Quick Reference Guide** (4 pages with the most important data)
-[VirtualPanel_QuickReference_V1.3.pdf](https://github.com/JaapDanielse/VirtualPanel/files/7189937/VirtualPanel_QuickReference_V1.3.pdf)<br>
+[VirtualPanel_QuickReference_V1.3.pdf](https://github.com/JaapDanielse/VirtualPanel/files/7189954/VirtualPanel_QuickReference_V1.3.pdf)<br>
 **Panel Layout Forms** (to help you design a layout for your panel)
 [PanelLayoutForms.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169472/PanelLayoutForms.pdf)<br>
-![VirtualPanel_QuickReference_V1 3-1](https://user-images.githubusercontent.com/21175753/111453276-aeb29680-8713-11eb-98cb-0763973ad3bf.jpg)
+![VirtualPanel_QuickReference_V1 3-1](https://user-images.githubusercontent.com/21175753/133890438-8a50489e-f017-4a37-ae30-c5f60b3dfac7.jpg)
 ***
 ![VirtualPanel_QuickReference_V1 3-2](https://user-images.githubusercontent.com/21175753/111453281-b114f080-8713-11eb-8c80-bf157bb004ba.jpg)
 ***
