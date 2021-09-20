@@ -7,3 +7,9 @@ Depending on the Arduino frequency's up to 4 MHz can be measured.
 
 This example does not work on the Mega2560 / Mega1280 since TimerCounter input T1 is not connected to the edge.
 If needed, rewrite to use T5
+
+### Optional for low voltage signals
+When connecting a Arduino Due (3.3v) experiment i found the Uno does not detect the signal.
+Using the circuit below that problem can be fixed.
+
+![FreqCounterCircuit](https://user-images.githubusercontent.com/21175753/133975455-475e6bb3-4656-4a12-9e6e-ea8a462bf916.png)
