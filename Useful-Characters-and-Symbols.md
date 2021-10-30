@@ -81,7 +81,7 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 |▮◁|to start|
 |🞇◁|to marker|
 |▷🞇|to marker|
-|📈|Graph|
+|📈|Graph (appears inverted)|
 |≡|Menu|
 |☰|Menu|
 |⌥|regulator|
