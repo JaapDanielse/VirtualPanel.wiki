@@ -80,9 +80,9 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 |≡|Menu|
 |☰|Menu|
 |⌥|regulator|
-|🡢|🡠|calibrate|
-|┄\n🡩|upper threshold|
-|🡫\n┄|lower threshold|
+|🡢&#124;🡠|calibrate|
+|🡩|upper threshold (use with horizontal bar and newline ┄┄\n🡩)|
+|🡫|lower threshold (use with horizontal bar and newline 🡫\n┄┄)|
 |2IΔ |Two Iota Delta|
 
 ### Mathematical symbols
