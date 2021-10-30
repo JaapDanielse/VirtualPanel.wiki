@@ -2,7 +2,7 @@ When creating panels I often found the need for special characters, either as co
 Note that the way symbols are depicted in this page are not always the same in the panel. Sometimes symbols appear bigger or smaller than you might expect. If so, use [Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-Size) to get it right.
 
 _example button:_
-```Panel.send(Button_1, "$BIG")```
+```Panel.send(Button_1, "$BIG")```<br>
 ```Panel.send(Button_1, "☰")```
 
 _example display sendf():_
