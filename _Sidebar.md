@@ -100,3 +100,5 @@
   * [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
   * [4 Channel Voltmeter](https://github.com/JaapDanielse/VirtualPanel/wiki/4-Channel-Voltmeter-Example)
   * [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
+* Miscellaneous
+  * [Release Notes](https://github.com/JaapDanielse/VirtualPanel/wiki/ReleaseNotes)
