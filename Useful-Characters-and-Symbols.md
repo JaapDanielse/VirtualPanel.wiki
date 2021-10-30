@@ -81,13 +81,6 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 |▮◁|to start|
 |🞇◁|to marker|
 |▷🞇|to marker|
-|▶| media control play|
-|⏸| media control pause|
-|⏹| media control stop|
-|⏺| media control record|
-|⏮| media control skip to start|
-|⏭| media control skip to end|
-|⏏| media control eject|
 |📈|Graph|
 |≡|Menu|
 |☰|Menu|
