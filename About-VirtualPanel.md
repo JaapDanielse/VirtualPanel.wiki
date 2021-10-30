@@ -3,5 +3,5 @@ I have had long career in software engineering and architecture and still workin
 
 During the past years we have working on a range of microcontrollerboards (Basic-stamp, C-control, Propeller, Duemillanove/Uno/Nano, Mega, Due, Leonardo, Esp8266, Esp32) and loads of experiments and projects. From quite early on we felt a need to have 
 
-![PanelJanS](https://user-images.githubusercontent.com/21175753/139557105-049fcbca-fc21-4c31-a9ba-7a04e63e654d.jpg)
+![PanelJanS](https://user-images.githubusercontent.com/21175753/139557188-df4c4179-55c5-41c5-b1b7-9f7c7dc8b7d1.jpg)
 ![PanelHistoryS](https://user-images.githubusercontent.com/21175753/139557107-69289928-6066-44c5-88b1-b8a22438df11.jpg)
