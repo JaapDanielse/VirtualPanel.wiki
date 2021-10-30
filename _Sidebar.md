@@ -74,7 +74,7 @@
   * [Pen Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-Size)
   * [Graph Type](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Type)
   * [Function strings](https://github.com/JaapDanielse/VirtualPanel/wiki/Function-Strings)
-  * [Characters and Symbols](https://github.com/JaapDanielse/VirtualPanel/wiki/Useful-Characters-and-Symbols)
+  * [Characters and Symbols](https://github.com/JaapDanielse/VirtualPanel/wiki/Characters-and-Symbols)
 * Functions
   * [Panel.begin()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.begin()-Function)
   * [Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.receive()-Function)
