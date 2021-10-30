@@ -102,3 +102,4 @@
   * [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
 * Miscellaneous
   * [Release Notes](https://github.com/JaapDanielse/VirtualPanel/wiki/ReleaseNotes)
+  * [About](https://github.com/JaapDanielse/VirtualPanel/wiki/About-VirtualPanel)
