@@ -68,7 +68,7 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 ### Miscellaneous Control symbols
 |Character|Description|
 |:---------|:-----------------------|
-|⚫⚪|on/off|
+|⚫⚪|on/off use "$6PT"|
 |◀|left (just a black arrow no blue square)|
 |▶|right / play (just a black arrow no blue square)|
 |▲|up|
