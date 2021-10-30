@@ -1,34 +1,62 @@
 Under construction
+## International System of Units<br>
+### Base units and (selected) derived units
+|Symbol|Unit|Quantity|
+|:---------|:-----------------------|:-----------------------|
+|s|second|time (T)|
+|m|metre|Length (L)|
+|kg|kilogram|mass (M)|
+|A|Ampere|electric current (I)|
+|K|Kelvin|thermondynamic temperature (Θ)|
+|mol|mole|amount of substance (N)|
+|cd|candela|luminous intensity (J)|
+|Hz|Herz|frequency|
+|V|Volt|electrical potential|
+|W|Watt|power|
+|F|Farad|capacitance|
+|Ω|Ohm|resistance|
+|°C|degree Celcius|temperature|
+|lx|lux|illuminance|
 
+### Prefixes
+|symbol|name|decimal|
+|:---------|:-----------------------|----------------------|
+|G|giga|1 000 000 000|
+|M|giga|1 000 000|
+|k|kilo|1 000|
+|-| | 1|
+|d|deci|0.1|
+|m|milli|0.001|
+|μ|micro|0.000 001|
+|n|nano|0.000 000 001|
+|p|pico|0.000 000 000 001|
 
+_Source: Wikipedia. for complete set see:[Wikipedia International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units)_
+
+### Applied prefixes
+|Symbol|Unit|Decimal|
+|:---------|:-----------------------|:-----------------------|
+|s|second|1 s|
+|ms|milli-second|0.001 s|
+|μs|micro-second|0.000 001 s|
+||||
+|MHz|Mega-Herz|1 000 000 Hz|
+|kHz|kilo-Herz|1 000 Hz|
+|Hz|Herz|1 Hz|
+|dHz|deci-Herz|0.1 Hz|
+||||
+|A|Ampere|1 A|
+|mA|milli-Ampere|0.001 A|
+|μA|micro-Ampere|0.000 001 A|
+||||
+|V|Volt|1 V|
+|mV|milli-Volt|0.001 V|
+|μV|micro-Volt|0.000 001 V|
+
+### Miscellaneous Control symbols
 |Character|Description|
 |:---------|:-----------------------|
-|📈|Graph|
-|🡢|🡠|calibrate|
-|┄\n🡩|upper threshold|
-|🡫\n┄|lower threshold|
-|2IΔ |Two Iota Delta|
-|≡|Menu|
-|☰|Menu|
-|μ|Mu Micro (one millionth)|
-|𝜇|Mu Micro italic| 
-|σ|Lc Sigma (standard deviation)|
-|σ²|Lc Sigma (variance)|
-|Σ|Sigma (summation)|
-|∑|Sigma Large (summation)|
-|Δ|Delta (difference)|
-|𝑓|frequency|
-|𝑇|period|
-|φ|phase|
-|°|degree|
-|²|square|
-|⎓|DC current|
-|⏦|AC current|
-|∞| infinity|
-|∿|Sine wave| 
-|∧|triangle wave|
-|⩘|sawtooth wave|
-|⎍|block wave|
+|⚫⚪|on/off|
 |◀|left|
 |▶|right / play|
 |▲|up|
@@ -41,8 +69,6 @@ Under construction
 |▮◁|to start|
 |🞇◁|to marker|
 |▷🞇|to marker|
-|⚫⚪|on/off|
-|⌥|regulator|
 |▶| media control play|
 |⏸| media control pause|
 |⏹| media control stop|
@@ -50,32 +76,38 @@ Under construction
 |⏮| media control skip to start|
 |⏭| media control skip to end|
 |⏏| media control eject|
+|📈|Graph|
+|≡|Menu|
+|☰|Menu|
+|⌥|regulator|
+|🡢|🡠|calibrate|
+|┄\n🡩|upper threshold|
+|🡫\n┄|lower threshold|
+|2IΔ |Two Iota Delta|
 
-International System of Units
-Base Units
-|Symbol|Unit|Quantity|
-|:---------|:-----------------------|:-----------------------|
-|s|second|time (T)|
-|m|metre|Length (L)|
-|kg|kilogram|mass (M)|
-|A|Ampere|electric current (I)|
-|K|Kelvin|thermondynamic temperature (Θ)|
-|mol|mole|amount of substance (N)|
-|cd|candela|luninous intensity (J)|
+### Mathematical symbols
+|Character|Description|
+|:---------|:-----------------------|
+|σ|Lc Sigma (standard deviation)|
+|σ²|Lc Sigma (variance)|
+|Σ|Sigma (summation)|
+|∑|Sigma Large (summation)|
+|Δ|Delta (difference)|
+|𝑓|frequency|
+|𝑇|Tau (period)|
+|φ|Phi (phase)|
+|°|degree|
+|²|square|
+|∞| infinity|
+
+### Elextronic symbols
+|Character|Description|
+|:---------|:-----------------------|
+|⎓|DC current|
+|⏦|AC current|
+|∿|Sine wave| 
+|∧|triangle wave|
+|⩘|sawtooth wave|
+|⎍|block wave|
 
 
-|Symbol|Unit|Quantity|
-|:---------|:-----------------------|:-----------------------|
-|**s**|**second**|time (T)|
-|ms|milli second (1/1000)|time (T)|
-|μs|micro second (1/1000000)|time (T)|
-|MHz|Mega Herz|time (T)|
-|KHz|Kilo Herz|time (T)|
-|Hz|Herz|time (T)|
-|dHz|deci Herz|time (T)|
-|A|Ampere|electric current (I)|
-|V|Volt|time (T)|
-|mV|milli Volt (1/1000)|time (T)|
-|μV|micro Volt (1/1000000)|time (T)|
-
-     
