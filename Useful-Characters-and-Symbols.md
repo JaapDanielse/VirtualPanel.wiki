@@ -29,7 +29,7 @@ _example display sendf():_<br>
 |lx|lux|illuminance|
 
 ### Prefixes
-|symbol|name|decimal|
+|symbol |name |decimal |
 |:---------|:-----------------------|----------------------|
 |G|giga|1 000 000 000|
 |M|giga|1 000 000|
@@ -45,7 +45,7 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 
 
 ### Applied prefixes
-|Symbol|Unit|Decimal|
+|Symbol |Unit |Decimal |
 |:---------|:-----------------------|:-----------------------|
 |s|second|1 s|
 |ms|milli-second|0.001 s|
@@ -66,7 +66,7 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 
 
 ### Miscellaneous Control symbols
-|Character|Description|
+|Character |Description |
 |:---------|:-----------------------|
 |⚫⚪|on/off use "$6PT"|
 |◀|left (just a black arrow no blue square)|
@@ -91,7 +91,7 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 
 
 ### Mathematical symbols
-|Character|Description|
+|Character |Description |
 |:---------|:-----------------------|
 |σ|Lc Sigma (standard deviation)|
 |σ²|Lc Sigma (variance)|
@@ -105,8 +105,8 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 |²|square|
 |∞| infinity|
 
-### Elextronic symbols
-|Character|Description|
+### Electronics symbols
+|Character |Description |
 |:---------|:-----------------------|
 |⎓|DC current|
 |⏦|AC current|
