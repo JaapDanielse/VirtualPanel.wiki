@@ -1,6 +1,16 @@
-Under construction
-## International System of Units<br>
-### Base units and (selected) derived units
+When creating panels I often found the need for special characters, either as controls (e.g. up/down arrows on buttons) or units in the displays (e.g. μV). I found I often used a wrong case (e.g. it is kHz and not KHz and s not S). So below a summery of symbols and characters I used.
+Note that the way symbols are depicted in this page are not always the same in the panel. Sometimes symbols appear bigger or smaller than you might expect. If so, use [Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-Size) to get it right.
+
+_example button:_
+```Panel.send(Button_1, "$BIG")```
+```Panel.send(Button_1, "☰")```
+
+_example display sendf():_
+```Panel.sendf(Display_1, "φ %03d°", Phase)```
+
+
+
+### International System of Units: base units and (selected) derived units
 |Symbol|Unit|Quantity|
 |:---------|:-----------------------|:-----------------------|
 |s|second|time (T)|
@@ -33,6 +43,7 @@ Under construction
 
 _Source: Wikipedia. for complete set see:[Wikipedia International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units)_
 
+
 ### Applied prefixes
 |Symbol|Unit|Decimal|
 |:---------|:-----------------------|:-----------------------|
@@ -52,6 +63,7 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 |V|Volt|1 V|
 |mV|milli-Volt|0.001 V|
 |μV|micro-Volt|0.000 001 V|
+
 
 ### Miscellaneous Control symbols
 |Character|Description|
@@ -83,7 +95,7 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 |🡢&#124;🡠|calibrate|
 |🡩|upper threshold (use with horizontal bar and newline ┄┄\n🡩)|
 |🡫|lower threshold (use with horizontal bar and newline 🡫\n┄┄)|
-|2IΔ |Two Iota Delta|
+
 
 ### Mathematical symbols
 |Character|Description|
