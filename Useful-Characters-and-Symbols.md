@@ -1,12 +1,12 @@
 When creating panels I often found the need for special characters, either as controls (e.g. up/down arrows on buttons) or units in the displays (e.g. μV). I found I often used a wrong case (e.g. it is kHz and not KHz and s not S). So below a summery of symbols and characters I used.
 Note that the way symbols are depicted in this page are not always the same in the panel. Sometimes symbols appear bigger or smaller than you might expect. If so, use [Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-Size) to get it right.
 
-_example button:_
+_example button:_<br>
 ```Panel.send(Button_1, "$BIG")```<br>
-```Panel.send(Button_1, "☰")```
+```Panel.send(Button_1, "☰")```<br>
 
-_example display sendf():_
-```Panel.sendf(Display_1, "φ %03d°", Phase)```
+_example display sendf():_<br>
+```Panel.sendf(Display_1, "φ %03d°", Phase)```<br>
 
 
 
