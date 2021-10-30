@@ -69,8 +69,8 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 |Character|Description|
 |:---------|:-----------------------|
 |⚫⚪|on/off|
-|◀|left|
-|▶|right / play|
+|◀|left (just a black arrow no blue square)|
+|▶|right / play (just a black arrow no blue square)|
 |▲|up|
 |▼|down|
 |◁|left|
