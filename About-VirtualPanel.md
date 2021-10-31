@@ -19,12 +19,12 @@ Moreover the layered approach allows more flexible use of the components.
 * Fourth, the actual application an terms of the thing you want the microcontroler to do and the way it reacts on controls and the configured panel on the Window-side.
 
 This layering also allows to, for instance, create a specific dedicated panel overwriting the VirtualPanel layer, but still using the ArduinoPort
-or use the ArduinoPort to implement comunications between two microcontrolers.
+or use the ArduinoPort to implement communications between two microcontrolers.
 
 ## Protocol
 
 ### Requirements
-* Little Overhead
+* Little Overhead both in code as in computing time
 * Readable messages
 * Different Channels
 * Basic data types (void, string, bool, byte, int, uint, long, ulong, float)
