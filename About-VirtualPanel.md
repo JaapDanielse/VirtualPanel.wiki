@@ -53,7 +53,7 @@ _examples:_
 |:----|:----|:----|:----|
 |010◁|channel 1|void||
 |021Hello◁|channel 2|string|“Hello”|
-|022FF◁|channel 2|{byte}|255|
+|022FF◁|channel 2|byte|255|
 |033FFF0◁|channel 3|int|-16|
 
 ## History
@@ -75,8 +75,6 @@ Doing this I learned a lot of do's and don't and features that are worth having.
 So I started developing this time in C# since there is a free version of MS Visual Studio. And I chose Windows Forms which, in hindsight, was probably not the best choice since it makes porting to other OS-es almost impossible. I also got some help from my two sons Tim and Paul who have chosen a career in IT and are both excellent C# programmers. Where there is shady code in VP it is not their doing :).
 
 The result was the first implementation of VirtualPanel. Initially built for my own use, but having found it very useful published to the public domain.
-Since this first release a number of functions have been added to support functionality I needed
+Since this first release a number of functions have been added to support functionality I thought useful and generic enough to add.
 
-
-
-
+The result is something I use on, practically, a daily basis and really enables me to setup control over an experiment or prototype fast and easy.
