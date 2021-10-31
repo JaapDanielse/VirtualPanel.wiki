@@ -61,7 +61,10 @@ Something better was needed and this came along when I got hold of Visual Basic.
 
 ![PanelHistory2S](https://user-images.githubusercontent.com/21175753/139574972-d272c672-9922-464e-a5fd-6cfa4a30d224.jpg)<br>
 
-Doing this I learned a lot of do's and don't and features that are worth having. I also found that I used, more or less, the same general layout over and over again.<br>
-So it was not hard to envision a generic panel that could be controlled entirely from the Microcontroller. 
+Doing this I learned a lot of do's and don't and features that are worth having. I also found that I used, more or less, the same general layout over and over again. So it was not hard to envision a generic panel that could be controlled entirely from the Microcontroller. 
+
+So I started developing this time in C# since there is a free version of MS Visual Studio. And I chose Windows Forms which, in hindsight, was probably not the best choice since it makes porting to other OS-es almost impossible. I also got some help from my two sons Tim and Paul who have chosen a career in IT and are both excellent C# programmers. Where there is shady code in VP it is not their doing :).
+
+
 
 
