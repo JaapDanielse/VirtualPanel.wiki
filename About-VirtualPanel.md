@@ -14,7 +14,7 @@ Documentation review and electronics advice: Jan Daniëlse<br>
 
 ## Protocol
 
-Requirements
+### Requirements
 * Little Overhead
 * Readable messages
 * Different Channels
@@ -22,7 +22,7 @@ Requirements
 * Simple setup (one callback, event per channel)
 * Chanel definitions independent of use
 
-Implementation
+### Implementation
 * Each control has it's own channel (more if needed)
 * Datatype defines functions specific for a channel or control
 > * Button: string = button text, bool = visibility, void ontvangen = button click
@@ -31,9 +31,12 @@ Implementation
 * Protocol helper functions to pack data:
 > * byte x,y > int16 point and byte x1,y1,x2,y2 > int32 line segment
 
-Message structure
+### Message structure
 ![Protocol](https://user-images.githubusercontent.com/21175753/139574307-2ce6c29f-1973-4174-bdec-788a0597f85a.jpg)<br>
 
+A message is written in ascii text data using Ascii-Hex to encode values.<br>
+Each message starts with two hex characters defining the channel followed by on hex character indicating the datatype.<br>
+Then a variable section depending on the datatype and closed off with a CR (cariage return) character.
 
 _examples:_
 
