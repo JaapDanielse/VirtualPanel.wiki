@@ -25,28 +25,27 @@ Documentation review and electronics advice: Jan Daniëlse<br>
 ### Implementation
 * Each control has it's own channel (more if needed)
 * Datatype defines functions specific for a channel or control
-> * Button: string = button text, bool = visibility, void ontvangen = button click
-> * Graph: GraphDrawLine > Int16 = lijnpunt, int32 = lijnsegment
+> * Button: string = button text, bool = visibility (on/off), void receive = button click
+> * Graph: GraphDrawLine > Int16 = line point, int32 = line segment
 * Special strings for color, text size, graph type etc. (e.g. "$RED")
 * Protocol helper functions to pack data:
 > * byte x,y > int16 point and byte x1,y1,x2,y2 > int32 line segment
 
 ### Message structure
-![Protocol](https://user-images.githubusercontent.com/21175753/139574307-2ce6c29f-1973-4174-bdec-788a0597f85a.jpg)<br>
 
 A message is written in ascii text data using Ascii-Hex to encode values.<br>
 Each message starts with two hex characters defining the channel followed by on hex character indicating the datatype.<br>
 Then a variable section depending on the datatype and closed off with a CR (cariage return) character.
 
-_examples:_
+![Protocol](https://user-images.githubusercontent.com/21175753/139574307-2ce6c29f-1973-4174-bdec-788a0597f85a.jpg)<br>
 
+_examples:_
 |message|channel|datatype|content|
 |:----|:----|:----|:----|
 |010◁|channel 1|void||
 |021Hello◁|channel 2|string|“Hello”|
 |022FF◁|channel 2|{byte}|255|
 |033FFF0◁|channel 3|int|-16|
-
 
 ## History
 For the last 17 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
@@ -62,6 +61,7 @@ Something better was needed and this came along when I got hold of Visual Basic.
 
 ![PanelHistoryS](https://user-images.githubusercontent.com/21175753/139557107-69289928-6066-44c5-88b1-b8a22438df11.jpg)<br>
 
-Doing this I learned a lot of do's and don't and features that are worth having. I also found that I used, more or less, the same general layout over and over again. So it was not hard to envision a generic panel that could be controlled entirely from the Microcontroller 
+Doing this I learned a lot of do's and don't and features that are worth having. I also found that I used, more or less, the same general layout over and over again.<br>
+So it was not hard to envision a generic panel that could be controlled entirely from the Microcontroller. 
 
 
