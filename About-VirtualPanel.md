@@ -8,8 +8,16 @@ Documentation review and electronics advice: Jan Daniëlse<br>
 © 2021, J.C. Daniëlse, Published under MIT Licence<br>
 
 ## Architecture
+Like all good architecture VirtualPanel is layered. With each layer having it's own responsibility.
+Moreover the layered approach allows more flexible use of the components.
 
 ![Architecture](https://user-images.githubusercontent.com/21175753/139574023-43c629f5-0d67-493c-bf6e-728bdd8e9a04.jpg)<br>
+
+First (bottom), the hardware connection (usb)serial.
+Second, the ArduinoPort message protocol (explained below).
+Third, the VirtualPanel Application on the Windows-side and Virtual PanelLibrary
+Fourth, the 
+
 
 
 ## Protocol
