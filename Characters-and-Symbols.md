@@ -94,15 +94,16 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 |Character |Description |
 |:---------|:-----------------------|
 |σ|Lc Sigma (standard deviation)|
-|σ²|Lc Sigma (variance)|
+|σ²|Lc Sigma squared (variance)|
 |Σ|Sigma (summation)|
-|∑|Sigma Large (summation)|
+|∑|Sigma large(summation)|
 |Δ|Delta (difference)|
 |𝑓|frequency|
 |𝑇|Tau (period)|
 |φ|Phi (phase)|
 |°|degree|
 |²|square|
+|³|cubic|
 |∞| infinity|
 
 ### Electronics symbols
