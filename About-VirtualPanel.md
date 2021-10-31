@@ -59,7 +59,7 @@ Jan built this nice hardware panel which had a display, a number of buttons, led
 A good start, but it had its problems: You lost a lot of pins and had to carry around a lot of 'driver' software for the different panel components each with their own way of control. 
 Something better was needed and this came along when I got hold of Visual Basic. After som experimenting i got the serial connection right and created a makshift protocol that changes with each new implementation.<br>
 
-![PanelHistoryS](https://user-images.githubusercontent.com/21175753/139557107-69289928-6066-44c5-88b1-b8a22438df11.jpg)<br>
+![PanelHistory2S](https://user-images.githubusercontent.com/21175753/139574972-d272c672-9922-464e-a5fd-6cfa4a30d224.jpg)<br>
 
 Doing this I learned a lot of do's and don't and features that are worth having. I also found that I used, more or less, the same general layout over and over again.<br>
 So it was not hard to envision a generic panel that could be controlled entirely from the Microcontroller. 
