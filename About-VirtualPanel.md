@@ -22,6 +22,7 @@ Requirements
 * Simple setup (one callback, event per channel)
 * Chanel definitions independent of use
 
+Implementation
 * Each control has it's own channel (more if needed)
 * Datatype defines functions specific for a channel or control
 > * Button: string = button text, bool = visibility, void ontvangen = button click
@@ -30,7 +31,19 @@ Requirements
 * Protocol helper functions to pack data:
 > * byte x,y > int16 point and byte x1,y1,x2,y2 > int32 line segment
 
+Message structure
 ![Protocol](https://user-images.githubusercontent.com/21175753/139574307-2ce6c29f-1973-4174-bdec-788a0597f85a.jpg)<br>
+
+
+_examples:_
+
+|message|channel|datatype|content|
+|:----|:----|:----|:----|
+|010◁|channel 1|void||
+|021Hello◁|channel 2|string|“Hello”|
+|022FF◁|channel 2|{byte}|255|
+|033FFF0◁|channel 3|int|-16|
+
 
 ## History
 For the last 17 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
