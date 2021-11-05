@@ -11,7 +11,7 @@ Documentation review and electronics advice: Jan Daniëlse<br>
 Like all good architecture VirtualPanel is layered. With each layer having it's own responsibility.
 Moreover the layered approach allows more flexible use of the components.
 
-![Architecture](https://user-images.githubusercontent.com/21175753/139574023-43c629f5-0d67-493c-bf6e-728bdd8e9a04.jpg)<br>
+![Architecture](https://user-images.githubusercontent.com/21175753/140498377-a34f6a44-1b98-4803-9598-e899ce496261.jpg)<br>
 
 * First (bottom), the hardware connection (usb)serial which transports the data back and forth between microcontroller and pc.
 * Second, the ArduinoPort message protocol (explained below) which formats a message so it can be checked and decoded on the other side.
