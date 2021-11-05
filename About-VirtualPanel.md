@@ -78,6 +78,6 @@ The result was the first implementation of VirtualPanel. Initially built for my 
 Since this first release a number of functions have been added to support functionality I thought useful and generic enough to add.
 
 The result is something I use on, practically, a daily basis and really enables me to setup control over an experiment or prototype fast and easy.
-I hope it helps you too.
+I hope it helps you too!
 
 Jaap Daniëlse
