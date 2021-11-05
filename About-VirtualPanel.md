@@ -58,23 +58,26 @@ _examples:_
 
 ## History
 For the last 17 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
-I have had long career in software engineering and architecture and still working as an IT architect.
+I have had long career in software engineering and architecture and am still working as an IT architect.
 
-During the past years we have working on a range of microcontrollerboards (Basic-stamp, C-control, Propeller, Duemillanove/Uno/Nano, Mega, Due, Leonardo, Esp8266, Esp32) and loads of experiments and projects. From quite early on we felt a need to have generic way of interfacing with experiments.
+During the past years we have been working on a range of microcontrollerboards (Basic-stamp, C-control, Propeller, Duemillanove/Uno/Nano, Mega, Due, Leonardo, Esp8266, Esp32) and loads of experiments and projects. From quite early on we felt the need to have generic way of interfacing with experiments.
 Jan built this nice hardware panel which had a display, a number of buttons, led's and a buzzer:<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![PanelJanS](https://user-images.githubusercontent.com/21175753/139557188-df4c4179-55c5-41c5-b1b7-9f7c7dc8b7d1.jpg)<br>
 
 A good start, but it had its problems: You lost a lot of pins and had to carry around a lot of 'driver' software for the different panel components each with their own way of control. 
-Something better was needed and this came along when I got hold of Visual Basic. After som experimenting i got the serial connection right and created a makshift protocol that changes with each new implementation.<br>
+Something better was needed and this came along when I got hold of Visual Basic. After some experimenting I got the serial connection right and created a makshift protocol which changed with each new implementation.<br>
 
 ![PanelHistory2S](https://user-images.githubusercontent.com/21175753/139574972-d272c672-9922-464e-a5fd-6cfa4a30d224.jpg)<br>
 
-Doing this I learned a lot of do's and don't and features that are worth having. I also found that I used, more or less, the same general layout over and over again. So it was not hard to envision a generic panel that could be controlled entirely from the Microcontroller. 
+Doing this I learned a lot of do's and don't and features that are worth having. I also found that I used, more or less, the same general layouts over and over again. So it was not hard to envision a generic panel that could be controlled entirely from the Microcontroller. 
 
-So I started developing this time in C# since there is a free version of MS Visual Studio. And I chose Windows Forms which, in hindsight, was probably not the best choice since it makes porting to other OS-es almost impossible. I also got some help from my two sons Tim and Paul who too have chosen a career in IT and are both excellent C# programmers. Where there is shady code in VP it is not their doing :).
+So I started developing this time in C# since a free version of MS Visual Studio had become avaialble. And I chose Windows Forms which, in hindsight, was probably not the best choice since it makes porting to other OS-es almost impossible. Luckily I got some help from my two sons Tim and Paul who too have chosen a career in IT and are both excellent C# programmers. Where there is shady code in VP it is not their doing :).
 
 The result was the first implementation of VirtualPanel. Initially built for my own use, but having found it very useful published to the public domain.
 Since this first release a number of functions have been added to support functionality I thought useful and generic enough to add.
 
 The result is something I use on, practically, a daily basis and really enables me to setup control over an experiment or prototype fast and easy.
+I hope it helps you too.
+
+Jaap Daniëlse
