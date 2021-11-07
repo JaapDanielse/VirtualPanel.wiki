@@ -72,7 +72,7 @@ Something better was needed and this came along when I got hold of Visual Basic.
 
 Doing this I learned a lot of do's and don't and features that are worth having. I also found that I used, more or less, the same general layouts over and over again. So it was not hard to envision a generic panel that could be controlled entirely from the Microcontroller. 
 
-So I started developing this time in C# since a free version of MS Visual Studio had become avaialble. And I chose Windows Forms which, in hindsight, was probably not the best choice since it makes porting to other OS-es almost impossible. Luckily I got some help from my two sons Tim and Paul who too have chosen a career in IT and are both excellent C# programmers. Where there is shady code in VP it is not their doing :).
+So I started developing this time in C# since a free version of MS Visual Studio had become avaialble. And I chose Windows Forms which, in hindsight, was probably not the best choice since it makes porting to other OS-es almost impossible. Not very experienced in C# I was lucky to get some help from my two sons Tim and Paul who too have chosen a career in IT and are both excellent C# programmers. Where there is shady code in VP it is not their doing :).
 
 The result was the first implementation of VirtualPanel. Initially built for my own use, but having found it very useful published to the public domain.
 Since this first release a number of functions have been added to support functionality I thought useful and generic enough to add.
