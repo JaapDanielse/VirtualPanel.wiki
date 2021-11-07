@@ -25,9 +25,9 @@ or use the ArduinoPort to implement communications between two microcontrolers.
 
 ### Requirements
 * Little Overhead both in code as in computing time
-* Readable messages
+* Readable messages (ASCII)
 * Different Channels
-* Basic data types (void, string, bool, byte, int, uint, long, ulong, float)
+* Transfer basic data types (void, string, bool, byte, int, uint, long, ulong, float)
 * Simple setup (one callback, event per channel)
 * Chanel definitions independent of use
 
