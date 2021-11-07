@@ -1,4 +1,4 @@
-When creating panels I often found the need for special characters, either as controls (e.g. up/down arrows on buttons) or units in the displays (e.g. μV). I found I often used a wrong case (e.g. it is kHz and not KHz and s not S). So below a summery of symbols and characters I used.
+When creating panels I often found the need for special characters, either as controls (e.g. up/down arrows on buttons) or units in the displays (e.g. μV). I found I often used a wrong case (e.g. it is kHz and not KHz and s not S). So below a summery of symbols and characters used frequently.
 Note that the way symbols are depicted in this page are not always the same in the panel. Sometimes symbols appear bigger or smaller than you might expect. If so, use [Text size](https://github.com/JaapDanielse/VirtualPanel/wiki/Text-Size) to get it right.
 
 _example button:_<br>
@@ -98,7 +98,7 @@ _Source: Wikipedia. for complete set see:[Wikipedia International System of Unit
 |Σ|Sigma (summation)|
 |∑|Sigma large(summation)|
 |Δ|Delta (difference)|
-|𝑓|frequency|
+|𝑓|Math. f (frequency)|
 |𝑇|Tau (period)|
 |φ|Phi (phase)|
 |°|degree|
