@@ -5,7 +5,7 @@ Functional design: Jaap Daniëlse<br>
 Application design and development: Jaap, Tim and Paul Daniëlse<br>
 Documentation review and electronics advice: Jan Daniëlse<br>
 
-© 2021, J.C. Daniëlse, Published under MIT Licence<br>
+© 2021, J.C. Daniëlse, Published under MIT License<br>
 
 ## Architecture
 Like all good architecture VirtualPanel is layered. With each layer having it's own responsibility.
@@ -16,10 +16,10 @@ Moreover the layered approach allows more flexible use of the components.
 * First (bottom), the hardware connection (usb)serial which transports the data back and forth between microcontroller and pc.
 * Second, the ArduinoPort message protocol (explained below) which formats a message so it can be checked and decoded on the other side.
 * Third, the VirtualPanel Application on the Windows-side and VirtualPanel Library which implements controls (displays, buttons etc.) and defines the channels connected to these controls.
-* Fourth, the actual application an terms of the thing you want the microcontroler to do and the way it reacts on controls and the configured panel on the Window-side.
+* Fourth, the actual application an terms of the thing you want the microcontroller to do and the way it reacts on controls and the configured panel on the Window-side.
 
 This layering also allows to, for instance, create a specific dedicated panel overwriting the VirtualPanel layer, but still using the ArduinoPort
-or use the ArduinoPort to implement communications between two microcontrolers.
+or use the ArduinoPort to implement communications between two microcontrollers or use a different connection layer for instance websocket.
 
 ## Protocol
 
@@ -44,7 +44,7 @@ or use the ArduinoPort to implement communications between two microcontrolers.
 
 A message is written in ascii text data using Ascii-Hex to encode values.<br>
 Each message starts with two hex characters defining the channel followed by on hex character indicating the datatype.<br>
-Then a variable section depending on the datatype and closed off with a CR (cariage return) character.
+Then a variable section depending on the datatype and closed off with a CR (carriage return) character.
 
 ![Protocol](https://user-images.githubusercontent.com/21175753/139574307-2ce6c29f-1973-4174-bdec-788a0597f85a.jpg)<br>
 
@@ -58,7 +58,7 @@ _examples:_
 
 ## History
 For the last 17 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
-I have had long career in software engineering and architecture and am still working as an IT architect.
+I myself have had long career in software engineering and architecture and am still working as an IT architect.
 
 During the past years we have been working on a range of microcontrollerboards (Basic-stamp, C-control, Propeller, Duemillanove/Uno/Nano, Mega, Due, Leonardo, Esp8266, Esp32) and loads of experiments and projects. From quite early on we felt the need to have generic way of interfacing with experiments.
 Jan built this nice hardware panel which had a display, a number of buttons, led's and a buzzer:<br>
@@ -72,9 +72,9 @@ Something better was needed and this came along when I got hold of Visual Basic.
 
 Doing this I learned a lot of do's and don't and features that are worth having. I also found that I used, more or less, the same general layouts over and over again. So it was not hard to envision a generic panel that could be controlled entirely from the Microcontroller. 
 
-So I started developing this time in C# since a free version of MS Visual Studio had become avaialble. And I chose Windows Forms which, in hindsight, was probably not the best choice since it makes porting to other OS-es almost impossible. Not very experienced in C# I was lucky to get some help from my two sons Tim and Paul who too have chosen a career in IT and are both excellent C# programmers. Where there is shady code in VP it is not their doing :).
+So I started developing this time in C# since a free version of MS Visual Studio had become avaialable. And I chose Windows Forms which, in hindsight, was probably not the best choice since it makes porting to other OS-es almost impossible. Not very experienced in C# I was lucky to get some help from my two sons Tim and Paul who too have chosen a career in IT and are both excellent C# programmers. Where there is shady code in VP it is not their doing :).
 
-The result was the first implementation of VirtualPanel. Initially built for my own use, but having found it very useful published to the public domain.
+The result was the first implementation of VirtualPanel. Initially built for my own use, but having found it very useful, published to the public domain.
 Since this first release a number of functions have been added to support functionality I thought useful and generic enough to add.
 
 The result is something I use on, practically, a daily basis and really enables me to setup control over an experiment or prototype fast and easy.
