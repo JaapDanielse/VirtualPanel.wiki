@@ -2,7 +2,7 @@
 
 **Current Release: VirtualPanel V1.3.1 (September 2021)** _See: [ReleaseNotes](https://github.com/JaapDanielse/VirtualPanel/wiki/ReleaseNotes)_<br>
 
-Virtual Panel is an Arduino UI toolbox for experiment control and display. It is a combination of a Windows application and two small Arduino libraries. Writing only Arduino code it is easy to setup control over experiments and display results on the Panel application on your PC.
+Virtual Panel is an Arduino UI toolbox for experiment control and display. It is a combination of a Windows application and two small Arduino libraries. _Writing only Arduino code_ it is easy to setup control over experiments and display results on the Panel application on your PC.
 
 ![Examples](https://user-images.githubusercontent.com/21175753/59791879-54349e00-92d3-11e9-8792-c237c23989e2.png)
 <br>
