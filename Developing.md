@@ -166,13 +166,12 @@ void PanelCallback(vp_channel event)
   if (power)
   { Panel.send(Led_1, "$RED"); // set led on (red)
     Pixels.setPixelColor(0, Pixels.Color(red,green,blue)); // set Pixel color
-    Pixels.show(); // send to Pixel
   }
   else
   { Panel.send(Led_1, "$OFF"); // set led off
     Pixels.setPixelColor(0, Pixels.Color(0,0,0)); // Pixel off
-    Pixels.show(); // send to Pixel
   }
+  Pixels.show(); // send to Pixel}
 }
 ```
 
