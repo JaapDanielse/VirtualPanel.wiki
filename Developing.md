@@ -127,13 +127,13 @@ byte blue  = 0;
 
 void setup() 
 {
-  Panel.begin();
+  Panel.begin(); // Initialize Panel
   Pixels.begin(); // Init NeoPixel library.
 }
 
 void loop() 
 {
-  Panel.receive();
+  Panel.receive(); // Receive panel events
 }
 
 void PanelCallback(vp_channel event)
