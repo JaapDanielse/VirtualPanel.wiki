@@ -69,3 +69,4 @@ PanelCallback(vp_channel event) {
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
 [Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)<br>
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
+[Basic Examples F](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#input-f)<br>
