@@ -24,3 +24,4 @@ Panel.send(InfoText, "Application Info line\n");
 [send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Info-Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel)<br>
 [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls)<br>
+[Basic Examples D](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#monitor-and-info-d)<br>
