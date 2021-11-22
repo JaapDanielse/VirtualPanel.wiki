@@ -40,3 +40,4 @@ while(1) {
 [Pen Size](https://github.com/JaapDanielse/VirtualPanel/wiki/Pen-Size)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
 [Basic Examples H](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#rolling-graph-h)<br>
+[Basic Examples I](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#static-graph-i)<br>
