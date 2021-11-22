@@ -43,3 +43,4 @@ void PanelCallback(vp_channel event) { // Panel callback routine
 [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
 [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)<br>
 [MonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorInput_'x'-Channel)<br>
+[Basic Examples A](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a)<br>
