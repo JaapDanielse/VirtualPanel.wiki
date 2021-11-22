@@ -114,3 +114,4 @@ _Note: This does not work on all processor architectures. AVR supports ```__FILE
 [WriteLineFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/WriteLineFile_'x'-Channel)<br> 
 [ClearFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/ClearFile_'x'-Channel)<br> 
 [DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)<br> 
+[Basic Examples M](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#writefile-m)<br>
