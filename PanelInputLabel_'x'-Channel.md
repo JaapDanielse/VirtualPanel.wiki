@@ -43,3 +43,4 @@ PanelCallback(vp_channel event) {
 [send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)<br>
+[Basic Examples F](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#input-f)<br>
