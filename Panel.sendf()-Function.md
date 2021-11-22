@@ -72,4 +72,5 @@ Panel.sendf(Display_1, “Value %s”, _FString((float)123.456, 7, 2); // : Valu
 [Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [_FString()](https://github.com/JaapDanielse/VirtualPanel/wiki/_FString()-Function)<br>
 [F() Macro](https://github.com/JaapDanielse/VirtualPanel/wiki/F()-Macro)<br>
+[Basic Examples B](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#slider-b)<br>
 
