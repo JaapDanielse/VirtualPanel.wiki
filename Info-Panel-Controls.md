@@ -19,3 +19,6 @@ Body text of the info panel. Allows you to add basic documentation to the panel.
 Reserved Channel:
 [InfoText](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoText-Channel)
 
+### See also:
+[Basic Examples D](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#monitor-and-info-d)<br>
+
