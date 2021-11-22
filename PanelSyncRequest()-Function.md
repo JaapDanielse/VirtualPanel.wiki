@@ -111,3 +111,4 @@ void ReadFile()
 [UnixTime](https://github.com/JaapDanielse/VirtualPanel/wiki/UnixTime-Channel)<br>
 [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)<br>
 [Panel Variables](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel-Variables)<br>
+[Basic Examples O](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfilesync-o)<br>
