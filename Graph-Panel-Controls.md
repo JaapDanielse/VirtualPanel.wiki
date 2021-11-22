@@ -59,4 +59,6 @@ Clicking the mouse in the graph pane generates events in the sketch that can be 
 [GraphClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel),
 [GraphRightClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel),
 [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
+
+### See also:
 [Basic Examples H](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#roling-graph-h)<br>
