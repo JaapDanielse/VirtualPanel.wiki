@@ -80,7 +80,7 @@ Sending a valid url results in a link.
 [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls),
 [Monitor](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Channel),
 [MonitorField_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorField_'x'-Channel),
-[MonitorLogPanel](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorLogPanel-Channel),
+[MonitorLog](https://github.com/JaapDanielse/VirtualPanel/wiki/MonitorLog-Channel),
 [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls),
 [Info](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Channel),
 [InfoTitle](https://github.com/JaapDanielse/VirtualPanel/wiki/InfoTitle-Channel),
