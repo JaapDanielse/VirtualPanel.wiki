@@ -27,3 +27,4 @@ Panel.sendf(GraphCaption_1, "Average value %d", AverageValue);
 [sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
 [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
+[Basic Examples H](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#rolling-graph-h)<br>
