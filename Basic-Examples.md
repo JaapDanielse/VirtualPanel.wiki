@@ -23,7 +23,7 @@ The panel itself just has one button which controls the "process" which is just 
 
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls),
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls),
-[Panel.begin()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Init()-Function),
+[Panel.begin()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.begin()-Function),
 [Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Receive()-Function),
 [PanelConnected](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelConnected-Channel),
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function),
