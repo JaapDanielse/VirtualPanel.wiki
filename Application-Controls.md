@@ -33,3 +33,5 @@ Reserved Channel: [Beep](https://github.com/JaapDanielse/VirtualPanel/wiki/Beep-
 Set of controls to open, create, read, write, clear and delete files<br>
 Extended Control Description: [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)
 
+### See also:
+[Basic Examples A](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a)<br>
