@@ -49,3 +49,4 @@ PanelCallback(vp_channel event) {
 [MaxPanelInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxPanelInput_'x'-Channel)<br>
 [send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)<br>
+[Basic Examples F](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#input-f)<br>
