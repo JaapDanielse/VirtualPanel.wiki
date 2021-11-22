@@ -35,3 +35,4 @@ Panel.send(Beep, _Sound(300, 500));
 [_Sound()](https://github.com/JaapDanielse/VirtualPanel/wiki/_Sound()-Function)<br>
 [send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)<br>
+[Basic Examples E](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#beep-e)<br>
