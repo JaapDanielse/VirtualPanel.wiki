@@ -11,4 +11,5 @@ _The F() macro cannot be used on Arduino DUE_
 
 [Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)<br>
+[Basic Examples L](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#fmacro-l)<br>
 [Adafruit Learn](https://learn.adafruit.com/memories-of-an-arduino/optimizing-sram)<br>
