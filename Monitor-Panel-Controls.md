@@ -26,3 +26,5 @@ Reserved Channels:
 [MinMonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MinMonitorInput_'x'-Channel),
 [MaxMonitorInput_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/MaxMonitorInput_'x'-Channel)
 
+### See also:
+[Basic Examples D](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#monitor-and-info-d)<br>
