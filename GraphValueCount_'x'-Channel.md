@@ -29,3 +29,4 @@ while(1) {
 
 [send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)<br>
+[Basic Examples H](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#rolling-graph-h)<br>
