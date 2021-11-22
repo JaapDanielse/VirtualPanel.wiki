@@ -20,3 +20,4 @@ void setup() {
 [Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Send()-Function)<br>
 [Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.Sendf()-Function)<br>
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
+[Basic Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a)<br>
