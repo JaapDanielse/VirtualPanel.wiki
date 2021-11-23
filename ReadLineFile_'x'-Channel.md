@@ -82,4 +82,4 @@ PanelCallback(vp_channel event)
 [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)<br>
 [Basic Examples N](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfileclassic-n)<br>
 [Basic Examples O](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfilesync-o) (_synchronous read PanelSyncRequest()_)<br>
-[Basic Examples P](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#filedraw-p) (_read positioning_)<br>
+[Basic Examples P](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#filedraw-p) (_read/write positioning_)<br>
