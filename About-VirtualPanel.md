@@ -77,7 +77,7 @@ So I started developing this time in C# since a free version of MS Visual Studio
 The result was the first implementation of VirtualPanel. Initially built for my own use, but having found it very useful, published to the public domain.
 Since this first release a number of functions have been added to support functionality I thought useful and generic enough to add.
 
-The result is something I use on, practically, a daily basis and really enables me to setup control over an experiment or prototype fast and easy.
+I use VirtualPanel almost on a daily basis and it really enables me to setup display and control over an experiment or prototype fast and easy.
 I hope it helps you too!
 
 Jaap Daniëlse
