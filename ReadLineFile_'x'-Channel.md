@@ -81,5 +81,5 @@ PanelCallback(vp_channel event)
 [DeleteFile_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/DeleteFile_'x'-Channel)<br>
 [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)<br>
 [Basic Examples N](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfileclassic-n)<br>
-[Basic Examples O](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfilesync-o) Using Synchronous Request<br>
-[Basic Examples P](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#filedraw-p) Using position in file<br>
+[Basic Examples O](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfilesync-o) (_synchronous read PanelSyncRequest()_)<br>
+[Basic Examples P](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#filedraw-p) (_read positioning_)<br>
