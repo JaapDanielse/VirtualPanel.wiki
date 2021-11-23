@@ -40,3 +40,4 @@ PanelCallback(vp_channel event) {
 [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function)<br>
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)<br>
 [TimeLib](https://www.pjrc.com/teensy/td_libs_Time.html)<br>
+[Basic Examples G](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#clock-g)<br>
