@@ -1,5 +1,6 @@
 # (AVR) Oscilloscope Example / Showcase
-_VirtualPane\Examples\Q-AVR Showcases_<br>
+
+_VirtualPane\Examples\Q-AVR Showcases\Oscilloscope_<br>
 
 ![OscilloscopePanelView](https://user-images.githubusercontent.com/21175753/91706869-476e3400-eb7f-11ea-98f1-42d0f21dcab2.png)
 
