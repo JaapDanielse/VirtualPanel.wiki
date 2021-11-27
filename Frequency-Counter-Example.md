@@ -1,6 +1,7 @@
 # (AVR) Frequency Counter  Example / Showcase
 
-_VirtualPane\Examples\Q-AVR Showcases_<br>
+_VirtualPanel\Examples\Q-AVR Showcases\FrequencyCounter_<br>
+
 The frequency Counter example uses the AVR interrupt mechanism to count frequency on the D5 pin.
 Depending on the Arduino frequency's up to 4 MHz can be measured.
 
