@@ -50,5 +50,5 @@ The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266 and
 
 * [Developing](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing)
 * [Quick Reference Guide](https://github.com/JaapDanielse/VirtualPanel/wiki/Quick-Reference-Guide)
-* [About](https://github.com/JaapDanielse/VirtualPanel/wiki/About)
+* [About](https://github.com/JaapDanielse/VirtualPanel/wiki/About-VirtualPanel)
 
