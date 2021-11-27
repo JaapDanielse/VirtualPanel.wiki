@@ -1,4 +1,7 @@
 ### Panel1Remote
+
+_VirtualPanel\Examples\R-ArduinoPort-Relay_<br>
+
 Demonstrates use of the underlying ArduinoPort library to communicate between Arduino's<br>
 There are three sketches one for a 2-Arduino setup (Panel<->Remote) and one for a 3-Arduino setup (Panel<->2 remotes)
 and last a Remote sketch which can be used for both setups.
