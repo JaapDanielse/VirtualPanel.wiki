@@ -1,4 +1,5 @@
 # (AVR) Signal Generator Example / Showcase
+_VirtualPane\Examples\Q-AVR Showcases_<br>
 Using the AVR fast pwm functionality the Signal generator generates square waves up to 50 KHz.
 Due to the way this works frequency steps increase when the frequency becomes higher.
 To avoid gigantic steps we limmited the maximum frequency to 50 KHz.
