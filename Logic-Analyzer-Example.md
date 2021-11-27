@@ -1,5 +1,6 @@
 # (AVR) Logic Analyzer Example/Showcase
 
+_VirtualPane\Examples\Q-AVR Showcases_<br>
 ![LogicAnalyzerQuickref](https://user-images.githubusercontent.com/21175753/59147709-2449e880-89ff-11e9-8468-3bd6021d6f91.png)
 
 [LogicAnalyzer_QuickReference.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3268568/LogicAnalyzer_QuickReference.pdf)
