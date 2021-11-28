@@ -1,6 +1,6 @@
 # (AVR) 4 Channel Voltmeter/Logger Example/Showcase
 
-_VirtualPane\Examples\Q-AVR Showcases\FourChannelVoltmeter_<br>
+_VirtualPanel\Examples\Q-AVR Showcases\FourChannelVoltmeter_<br>
 
 ![MeterView](https://user-images.githubusercontent.com/21175753/91705570-6ff52e80-eb7d-11ea-91cf-026c63966669.png)
 
