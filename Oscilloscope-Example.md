@@ -132,8 +132,7 @@ The addition of a 10kOhm resistor in series with the input source provides an ov
 
 In this case only AC voltages can be measured. To separate the AC signal from the incoming signal a 1 μF capacitor is connected as shown in the circuit diagram.<br>
 
-![ADCAttenuator](https://user-images.githubusercontent.com/21175753/91708748-0cb9cb00-eb82-11ea-89df-f36ba3d4fb34.png)
-
+![ADCAttenuator](https://user-images.githubusercontent.com/21175753/91708748-0cb9cb00-eb82-11ea-89df-f36ba3d4fb34.png)<br>
 Rin = 1M // 1M = 500k<br>
 |Attenuation| Rx |Max DC input|Max AC ampl|
 |:------------:|:------------:|:------------:|:------------:|
