@@ -17,9 +17,7 @@ void PanelCallback(vp_channel event) { // Panel callback routine
       Panel.send(Led_1,"$OFF"); // Led 1 off
       Panel.send(Button_3,"on/off"); // Button 3 visible, text "on\noff"
       Panel.send(Slider_1,"value"); // Slider 1 visible, text "value" (max slider default = 100)
-
       break;
-
     case Button_3: Power = !Power; break; // the led will be handled by StaticChange
     case Slider_1: ValueChange(Panel.vpr_int); break; // call routine to handle complex changes.
     default: break; // default must be present to avoid warnings.
