@@ -134,7 +134,14 @@ In this case only AC voltages can be measured. To separate the AC signal from th
 
 ![ADCAttenuator](https://user-images.githubusercontent.com/21175753/91708748-0cb9cb00-eb82-11ea-89df-f36ba3d4fb34.png)
 
-![ScopeCircuitsResitorTable](https://user-images.githubusercontent.com/21175753/58384464-08e3e400-7fe2-11e9-8d5c-b40960f964a6.png)
+Rin = 1M // 1M = 500k
+|Attenuation| Rx |Max DC input|Max AC ampl|
+|:------------:|:------------:|:------------:|:------------:|
+|1x|short|+5V|2.5V|
+|3x|1M|+15V|7.5V|
+|5x|2M|+25V|12.5V|
+|7x|3M|+35V|17.5V|
+|9x|4M|+45V|22.5V|
 
 If DC voltages are to be measured, the upper 1MΩ resistor has to be disconnected from the 5V supply and paralleled with
 the 1MΩ resistor to ground (with a switch) (see diagram). 
