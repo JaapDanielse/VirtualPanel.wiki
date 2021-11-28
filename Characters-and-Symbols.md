@@ -14,7 +14,7 @@ _example display sendf():_<br>
 |Symbol|Unit|Quantity|
 |:---------|:-----------------------|:-----------------------|
 |s|second|time (T)|
-|m|metre|Length (L)|
+|m|metre|length (L)|
 |kg|kilogram|mass (M)|
 |A|Ampere|electric current (I)|
 |K|Kelvin|thermondynamic temperature (Θ)|
