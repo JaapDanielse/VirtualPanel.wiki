@@ -106,12 +106,12 @@ When triggers occurs at exactly the same point on a recurring waveform, a steady
 Rising: A trigger occurs on a rising voltage when the set trigger level is reached.<br>
 Falling: A trigger occurs on a falling voltage when the set trigger level is reached.<br>
 
-**Mode Auto:** trace is displayed even if no trigger is found.<br>  
+**Mode Auto:** trace is displayed even if no trigger is found.  
 **Mode Normal:** trace is only displayed if a trigger point is found.<br>
 **Mode Single event:** Waits for (first) trigger, displays and activates pause.<br>
 This is used to view voltage changes during switch on or switch off (e.g.).<br>
 
-![OscilloscopeSingleEvent](https://user-images.githubusercontent.com/21175753/57193793-8b2b3c00-6f3f-11e9-82ca-a1b2703b69dc.png)
+![OscilloscopeSingleEvent](https://user-images.githubusercontent.com/21175753/57193793-8b2b3c00-6f3f-11e9-82ca-a1b2703b69dc.png)<br>
 _Power supply switch on.<br>_
 _Measurements (in blue) show it takes ±27 mS to stabilize.<br>_
 
