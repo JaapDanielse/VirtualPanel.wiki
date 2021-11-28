@@ -112,7 +112,6 @@ Falling: A trigger occurs on a falling voltage when the set trigger level is rea
 This is used to view voltage changes during switch on or switch off (e.g.).<br>
 
 ![OscilloscopeSingleEvent](https://user-images.githubusercontent.com/21175753/57193793-8b2b3c00-6f3f-11e9-82ca-a1b2703b69dc.png)
- 
 _Power supply switch on.<br>_
 _Measurements (in blue) show it takes ±27 mS to stabilize.<br>_
 
