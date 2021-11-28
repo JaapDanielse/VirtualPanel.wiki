@@ -1,6 +1,6 @@
 # (AVR) Oscilloscope Example / Showcase
 
-_VirtualPane\Examples\Q-AVR Showcases\Oscilloscope_<br>
+_VirtualPanel\Examples\Q-AVR Showcases\Oscilloscope_<br>
 
 ![OscilloscopePanelView](https://user-images.githubusercontent.com/21175753/91706869-476e3400-eb7f-11ea-98f1-42d0f21dcab2.png)
 
@@ -85,7 +85,7 @@ Volts are displayed vertically.<br>
 The display size depends on the attenuator setting in mV or V/div. Attenuation can be set to 2 V/div, 1 V/div or 500, 200 and 100 mV/div. <br>
 
 ![PanelOneGraphImage3](https://user-images.githubusercontent.com/21175753/57193753-02ac9b80-6f3f-11e9-8cd7-a86324aef220.png)<br>
-_Same wave but now 2.0 V/div instead of 1.0 V/div. (2.02V)_<br>
+_Same wave but now 2.0 V/div instead of 1.0 V/div._<br>
 
 In this showcase application the AVR AD converter uses the USB 5V supply voltage as reference. Therefore the input signal should lie between 0V and 5V. The voltage setting allows you to vertically shrink or enlarge the image to a convenient size.<br>
 
