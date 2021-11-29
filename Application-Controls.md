@@ -34,4 +34,7 @@ Set of controls to open, create, read, write, clear and delete files<br>
 Extended Control Description: [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)
 
 ### See also:
-[Basic Examples A](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a)<br>
+[Basic Examples A](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a) (button)<br>
+[Basic Examples B](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#slider-b) (slider)<br>
+[Basic Examples C](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#dynamicdisplay-c) ()<br>
+[Basic Examples E](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#beep-e) ()<br>
