@@ -61,4 +61,7 @@ Clicking the mouse in the graph pane generates events in the sketch that can be 
 [GraphDoubleClick](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphClick-Channel)
 
 ### See also:
-[Basic Examples H](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#rolling-graph-h)<br>
+[Basic Examples H](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#rolling-graph-h) (_roling graph_)<br>
+[Basic Examples I](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#static-graph-i) (_static graph_)<br>
+[Basic Examples J](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#draw-j) (_draw_)<br>
+[Basic Examples K](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#point-click-k) (_point click_)<br>
