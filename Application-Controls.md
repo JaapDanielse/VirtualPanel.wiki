@@ -36,6 +36,6 @@ Extended Control Description: [File Controls](https://github.com/JaapDanielse/Vi
 ### See also:
 [Basic Examples A](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a) (_button_)<br>
 [Basic Examples B](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#slider-b) (_slider_)<br>
-[Basic Examples C](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#dynamicdisplay-c) (_beep_)<br>
+[Basic Examples C](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#dynamicdisplay-c) (_dynamic display_)<br>
 [Basic Examples G](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#clock-g) (_clock_)<br>
 [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)<br>
