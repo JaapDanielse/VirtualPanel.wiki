@@ -65,7 +65,7 @@ Jan built this nice hardware panel which had a display, a number of buttons, "le
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![PanelJanS](https://user-images.githubusercontent.com/21175753/139557188-df4c4179-55c5-41c5-b1b7-9f7c7dc8b7d1.jpg)<br>
 
-In itself a good concept, but it had its problems: a lot of pins were needed to connect the panel and had to carry around a lot of 'driver' software for the different panel components each with their own way of control. 
+In itself a good concept, but it had its problems: a lot of pins were needed to connect the panel and we had to carry around a lot of 'driver' software for the different panel components, each with their own way of control. 
 Something better was needed and this came along when I got hold of Visual Basic. After some experimenting I got the serial connection right and created a makshift protocol which changed with each new implementation.<br>
 
 ![PanelHistory2S](https://user-images.githubusercontent.com/21175753/139574972-d272c672-9922-464e-a5fd-6cfa4a30d224.jpg)<br>
