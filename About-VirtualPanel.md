@@ -57,7 +57,7 @@ _examples:_
 |033FFF0◁|channel 3|int|-16|
 
 ## History
-For the last 17 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
+For the last 20 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
 I myself have had long career in software engineering and architecture and am still working as an IT architect.
 
 During the past years we have been working on a range of microcontrollerboards (Basic-stamp, C-control, Propeller, Duemillanove/Uno/Nano, Mega, Due, Leonardo, Esp8266, Esp32) and loads of experiments and projects. From quite early on we felt the need to have generic way of interfacing with experiments.
