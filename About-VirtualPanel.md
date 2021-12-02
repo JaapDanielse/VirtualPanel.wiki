@@ -61,7 +61,7 @@ For the last 20 odd years I have been tinkering with microcontrollers together w
 I myself have had long career in software engineering and architecture and am still working as an IT architect.
 
 During the past years we have been working with a range of microcontrollerboards (Basic-stamp, C-control, Propeller, Duemillanove/Uno/Nano, Mega, Due, Leonardo, Esp8266, Esp32) doing loads of experiments and projects. From quite early on we felt the need to have generic way of interfacing with experiments.
-Jan built this nice hardware panel which had a display, a number of buttons, "led's" and a buzzer:<br>
+Jan built this nice hardware panel which had a display, a number of buttons, led's and a buzzer:<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![PanelJanS](https://user-images.githubusercontent.com/21175753/139557188-df4c4179-55c5-41c5-b1b7-9f7c7dc8b7d1.jpg)<br>
 
