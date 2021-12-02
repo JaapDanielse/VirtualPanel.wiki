@@ -60,12 +60,12 @@ _examples:_
 For the last 20 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
 I myself have had long career in software engineering and architecture and am still working as an IT architect.
 
-During the past years we have been working on a range of microcontrollerboards (Basic-stamp, C-control, Propeller, Duemillanove/Uno/Nano, Mega, Due, Leonardo, Esp8266, Esp32) and loads of experiments and projects. From quite early on we felt the need to have generic way of interfacing with experiments.
-Jan built this nice hardware panel which had a display, a number of buttons, led's and a buzzer:<br>
+During the past years we have been working with a range of microcontrollerboards (Basic-stamp, C-control, Propeller, Duemillanove/Uno/Nano, Mega, Due, Leonardo, Esp8266, Esp32) doing loads of experiments and projects. From quite early on we felt the need to have generic way of interfacing with experiments.
+Jan built this nice hardware panel which had a display, a number of buttons, "led's" and a buzzer:<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![PanelJanS](https://user-images.githubusercontent.com/21175753/139557188-df4c4179-55c5-41c5-b1b7-9f7c7dc8b7d1.jpg)<br>
 
-A good start, but it had its problems: You lost a lot of pins and had to carry around a lot of 'driver' software for the different panel components each with their own way of control. 
+In itself a good concept, but it had its problems: a lot of pins were needed to connect the panel and had to carry around a lot of 'driver' software for the different panel components each with their own way of control. 
 Something better was needed and this came along when I got hold of Visual Basic. After some experimenting I got the serial connection right and created a makshift protocol which changed with each new implementation.<br>
 
 ![PanelHistory2S](https://user-images.githubusercontent.com/21175753/139574972-d272c672-9922-464e-a5fd-6cfa4a30d224.jpg)<br>
