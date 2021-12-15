@@ -195,17 +195,5 @@ MEGA2560: `C:\Users\...\AppData\Local\Arduino15\packages\arduino\hardware\megaav
 ### See also:
 
 * [Quick Reference Guide](https://github.com/JaapDanielse/VirtualPanel/wiki/Quick-Reference-Guide)
-* [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
-* [Main Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel-Controls)
-* [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)
-* [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
-* [Graph Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Graph-Panel-Controls)
-* [Info-Panel-Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Info-Panel-Controls)
-* [Message Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Message-Panel-Controls)
-* [Panel.begin()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.begin()-Function)
-* [Panel.receive()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.receive()-Function)
-* [Panel.send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)
-* [Panel.sendf()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.sendf()-Function)
-* [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)
-
+* [Basic-Examples](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples)
 
