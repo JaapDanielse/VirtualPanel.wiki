@@ -57,9 +57,13 @@ _examples:_
 |033FFF0◁|channel 3|int|-16|
 
 ## Testing
-![image](https://user-images.githubusercontent.com/21175753/146681456-e06d2ef9-a20d-4447-9796-c600aca023f6.png)
-![ArduinoTestSet](https://user-images.githubusercontent.com/21175753/146681401-136d76b6-bf1b-4f50-8d70-33671fdcfc40.png)
+For testing I created a multi-panel sketch allowing me to test all functionality from one sketch.
 
+![VirtualPanelTestSketch](https://user-images.githubusercontent.com/21175753/146681614-bc0bbc4f-de2d-4d42-857c-92a1c1cab40f.png)
+
+To test on I use a collection of different boards. I don't have all there is avaialble but i think the main stream boards and usb-chips are covered. 
+
+![ArduinoTestSet](https://user-images.githubusercontent.com/21175753/146681401-136d76b6-bf1b-4f50-8d70-33671fdcfc40.png)
 
 
 ## History
