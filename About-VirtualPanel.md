@@ -56,6 +56,12 @@ _examples:_
 |022FF◁|channel 2|byte|255|
 |033FFF0◁|channel 3|int|-16|
 
+## Testing
+![image](https://user-images.githubusercontent.com/21175753/146681456-e06d2ef9-a20d-4447-9796-c600aca023f6.png)
+![ArduinoTestSet](https://user-images.githubusercontent.com/21175753/146681401-136d76b6-bf1b-4f50-8d70-33671fdcfc40.png)
+
+
+
 ## History
 For the last 20 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
 I myself have had long career in software engineering and architecture and am still working as an IT architect.
