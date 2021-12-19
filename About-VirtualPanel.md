@@ -61,10 +61,12 @@ For testing I created a multi-panel sketch allowing me to test all functionality
 
 ![VirtualPanelTestSketch](https://user-images.githubusercontent.com/21175753/146681614-bc0bbc4f-de2d-4d42-857c-92a1c1cab40f.png)
 
-To test on I use a collection of different boards. I don't have all there is avaialble but i think the main stream boards and usb-chips are covered. 
+To test on I use a collection of different boards. I don't have all there is available but i think the main stream boards and usb-chips are covered.
+I found there are quite a bit of differences that somehow must be represented in the code.
 
-![ArduinoTestSet](https://user-images.githubusercontent.com/21175753/146681401-136d76b6-bf1b-4f50-8d70-33671fdcfc40.png)
-
+![ArduinoTestSet](https://user-images.githubusercontent.com/21175753/146681401-136d76b6-bf1b-4f50-8d70-33671fdcfc40.png)<br>
+In addition all examples have been tested on all boards. In some cases an example cannot be run of a certain type of board. In which case you will find a note in the sketch comment and in the example documentation.<br>
+If you have additional boards and can assert the usability of VP please let me know. And if you run into problems too!
 
 ## History
 For the last 20 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
