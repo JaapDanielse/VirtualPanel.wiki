@@ -58,10 +58,8 @@ _examples:_
 
 ## Testing
 For testing I created a multi-panel sketch allowing me to test all functionality from one sketch. You can find it in the github repo under arduino\test.
-
+(One of the buttons switches to the next panel).
 ![VirtualPanelTestSketch](https://user-images.githubusercontent.com/21175753/146681614-bc0bbc4f-de2d-4d42-857c-92a1c1cab40f.png)<br>
-One of the buttons switches to the next panel.
-
 To test on I use a collection of different boards. I don't have all there is available but i think the main stream boards and usb-chips are covered.
 I found there are quite a bit of differences that somehow must be taken care of in the code.
 
