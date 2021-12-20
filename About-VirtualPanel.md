@@ -59,14 +59,16 @@ _examples:_
 ## Testing
 For testing I created a multi-panel sketch allowing me to test all functionality from one sketch. You can find it in the github repo under arduino\test.
 (One of the buttons switches to the next panel).
+
 ![VirtualPanelTestSketch](https://user-images.githubusercontent.com/21175753/146681614-bc0bbc4f-de2d-4d42-857c-92a1c1cab40f.png)<br>
+
 To test on I use a collection of different boards. I don't have all there is available, but I think the mainstream boards and usb-chips are covered.
 I found there are quite a bit of differences that somehow must be taken care of in the code.
 
 ![ArduinoTestSet](https://user-images.githubusercontent.com/21175753/146681401-136d76b6-bf1b-4f50-8d70-33671fdcfc40.png)
 
 In addition all examples have been tested on all boards. However the Due won't run the F-Macro examples because this is not supported. This is noted in the sketch's comments and in the example documentation.<br>
-If you have additional boards and can assert the usability of VP please let me know. (and if you run into problems too of course!)
+If you have additional boards and can assert the usability of VP please let me know (and if you run into problems too of course).
 
 ## History
 For the last 20 odd years I have been tinkering with microcontrollers together with my brother Jan who is a retired electronics engineer.
