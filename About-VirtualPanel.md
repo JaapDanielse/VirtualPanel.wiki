@@ -67,7 +67,7 @@ I found there are quite a bit of differences that somehow must be taken care of 
 
 ![ArduinoTestSet](https://user-images.githubusercontent.com/21175753/146681401-136d76b6-bf1b-4f50-8d70-33671fdcfc40.png)
 
-In addition all examples have been tested on all boards. However the Due won't run the F-Macro examples because this is not supported. This is noted in the sketch's comments and in the example documentation.<br>
+In addition all examples (save the explicit architecture ones and the F-Macro on Due) have been tested on all boards.<br>
 If you have additional boards and can assert the usability of VP please let me know (and if you run into problems too of course).
 
 ## History
