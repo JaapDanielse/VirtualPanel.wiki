@@ -1,6 +1,6 @@
 ![VirtualPanelBanner](https://user-images.githubusercontent.com/21175753/57934315-c0307a80-78bf-11e9-8036-76c70648bdcb.png)
 
-**Current Release: VirtualPanel V1.3.1 (September 2021)** _See: [ReleaseNotes](https://github.com/JaapDanielse/VirtualPanel/wiki/ReleaseNotes)_<br>
+**Current Release: VirtualPanel V1.4.0 (Januari 2022)** _See: [ReleaseNotes](https://github.com/JaapDanielse/VirtualPanel/wiki/ReleaseNotes)_<br>
 
 Virtual Panel is an Arduino UI toolbox for experiment control and display. It is a combination of a Windows application and two small Arduino libraries. _Writing only Arduino code_ it is easy to setup control over experiments and display results on the Panel application on your PC.
 
@@ -44,7 +44,7 @@ An additional feature is file control. Allowing to create, read, update and dele
 * [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)<br>
 
 On startup the panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
-The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266 and ESP32. It does not (yet) work on Leonardo.
+The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266, ESP32 and Micro(Leonardo).
 
 ### See also:
 
