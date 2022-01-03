@@ -238,11 +238,17 @@ Each example has it's own wiki page:<br>
 * [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
 * [4 Channel Voltmeter](https://github.com/JaapDanielse/VirtualPanel/wiki/4-Channel-Voltmeter-Example)
 
+_These examples compile and load for Arduino Micro/Leonardo but dont work._
+
 ***
 
 ### ArduinoPortRelay (R)
-Two examples demonstrating comunication between two Arduino's using the ArduinoPort library which
+Two examples demonstrating communication between two Arduino's using the ArduinoPort library which
 also provides the communication functions in VirtualPanel.<br>
 This too has it's own Wiki page:<br>
 * [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
 
+### MultiPanel (s)
+Example demonstrating the use of multiple panel designs within one application.<br>
+This is also used in the 4-ChannelVoltmeter example/showcase.<br>
+[PanelReset()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelReset)
