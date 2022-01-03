@@ -251,4 +251,4 @@ This too has it's own Wiki page:<br>
 ### MultiPanel (s)
 Example demonstrating the use of multiple panel designs within one application.<br>
 This is also used in the 4-ChannelVoltmeter example/showcase.<br>
-[PanelReset()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelReset)
+[Reset](https://github.com/JaapDanielse/VirtualPanel/wiki/Reset-Channel)
