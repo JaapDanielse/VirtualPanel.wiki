@@ -7,7 +7,7 @@ Recompiling Arduino implementations will compile unchanged._<br>
 * Added S-MultiPanel example to demonstrate panel reset use. 
 * Added $7PT, $9PT and $11PT for buttons.
 * Added $11PT and $13PT for displays. 
-* Bugfix: Discard cross on inputs not always avaialble in newer Windows distributions. Replaced by unicode char.
+* Bugfix: Discard cross on inputs not always available in newer Windows distributions. Replaced by unicode char.
 * Bugfix: Solved declaration mismatch for event in VirtualPanel.h and in ArduinoPort.h now both uint16_t.
 * Bugfix: Solved warnings on PanelTest (not in release package) added workaround for use with DUE.
 * Bugfix: Reset and reconnect of ESP8266 corrected. (RTS control).
