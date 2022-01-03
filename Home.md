@@ -44,7 +44,7 @@ An additional feature is file control. Allowing to create, read, update and dele
 * [File Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/File-Controls)<br>
 
 On startup the panel automatically looks for a Virtual Panel enabled Arduino board and connects to it when found.<br>
-The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266, ESP32 and Micro(Leonardo).
+The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266, ESP32 and Micro (Leonardo).
 
 ### See also:
 
