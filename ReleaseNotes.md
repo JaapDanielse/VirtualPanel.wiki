@@ -1,15 +1,29 @@
-### V1.3.1 Release notes (September 2021)
+VirtualPanel Release 1.4.0 (Januari 2022)
 _This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
+
+* Added ATmega32U4 (Leonardo / Micro / Esplora) support (DTR control). Note: Reset not available.
+* Added S-MultiPanel example to demonstrate panel reset use. 
+* Added PT, PT and 1PT for buttons.
+* Added 1PT and 3PT for displays. 
+* Bugfix: Discard cross on inputs not always avaialble in newer Windows distributions. Replaced by unicode char.
+* Bugfix: Solved declaration mismatch for event in VirtualPanel.h and in ArduinoPort.h now both uint16_t.
+* Bugfix: Solved warnings on PanelTest (not in release package) added workaround for use with DUE.
+* Bugfix: Reset and reconnect of ESP8266 corrected. (RTS control).
+* Quick reference updated.
+
+VirtualPanel V1.4.0 was built with Visual studio 2019 - 16.9.5 / .NET Framework 4.7.2<br>
+Testing of the Arduino code was done using Arduino 1.8.19 IDE<br>
+
+### V1.3.1 Release notes (September 2021)
+_Backward compatible_<br>
 
 * Bugfix: $DELETE for GraphDrawLine not working ($DEL did). Now both work.
 * Bugfix: $DEL(ETE) for GraphDrawCircle did not work at all.
 * Bugfix: Display_3 and _4 set to front actively when needed.
 
-_VirtualPanel V1.3.1 was built with Visual studio 2019 / .NET Framework 4.7.2_<br>
-_Testing of the Arduino code was done using Arduino 1.8.16 IDE on Uno, Nano, Mega, Mega 2560, Due, ESP8266, ESP32._<br>
-_Does not (yet) work on atmega32u4 (Micro, Leonardo)_<br>
+_Visual studio 2019 / .NET Framework 4.7.2 - Arduino IDE 1.8.16_<br>
 
 ### V1.3.0 Release notes (January 2021)
 _Backward compatible_<br>
