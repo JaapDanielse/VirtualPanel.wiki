@@ -22,3 +22,4 @@ Panel.send(Reset);
 
 [send()](https://github.com/JaapDanielse/VirtualPanel/wiki/Panel.send()-Function)<br>
 [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)<br>
+[Basic Examples S](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#multipanel-s)<br>
