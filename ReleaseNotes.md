@@ -13,8 +13,8 @@ Recompiling Arduino implementations will compile unchanged._<br>
 * Bugfix: Reset and reconnect of ESP8266 corrected. (RTS control).
 * Quick reference updated.
 
-VirtualPanel V1.4.0 was built with Visual studio 2019 - 16.9.5 / .NET Framework 4.7.2<br>
-Testing of the Arduino code was done using Arduino 1.8.19 IDE<br>
+_VirtualPanel V1.4.0 was built with Visual studio 2019 - 16.9.5 / .NET Framework 4.7.2<br>_
+_Testing of the Arduino code was done using Arduino 1.8.19 IDE_<br>
 
 ### V1.3.1 Release notes (September 2021)
 _Backward compatible_<br>
