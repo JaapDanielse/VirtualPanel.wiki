@@ -5,8 +5,8 @@ Recompiling Arduino implementations will compile unchanged._<br>
 
 * Added ATmega32U4 (Leonardo / Micro / Esplora) support (DTR control). Note: Reset not available.
 * Added S-MultiPanel example to demonstrate panel reset use. 
-* Added PT, PT and 1PT for buttons.
-* Added 1PT and 3PT for displays. 
+* Added $7PT, $9PT and $11PT for buttons.
+* Added $11PT and $13PT for displays. 
 * Bugfix: Discard cross on inputs not always avaialble in newer Windows distributions. Replaced by unicode char.
 * Bugfix: Solved declaration mismatch for event in VirtualPanel.h and in ArduinoPort.h now both uint16_t.
 * Bugfix: Solved warnings on PanelTest (not in release package) added workaround for use with DUE.
