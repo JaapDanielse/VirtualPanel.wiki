@@ -1,4 +1,4 @@
-### VirtualPanel Release 1.4.0 (Januari 2022)
+### VirtualPanel Release 1.4.0 (January 2022)
 _This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
