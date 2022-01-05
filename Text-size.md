@@ -20,7 +20,7 @@ Text size special string can be used for Display_'x', Button_'x' and GraphButton
 
 
 `* Buttons`
-`** Displays`
+`** Displays` `s,n,b small, normal, big`
 
 ### See also
 [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)<br>
