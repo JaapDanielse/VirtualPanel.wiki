@@ -101,5 +101,6 @@
   * [4 Channel Voltmeter](https://github.com/JaapDanielse/VirtualPanel/wiki/4-Channel-Voltmeter-Example)
   * [ArduinoPort Relay](https://github.com/JaapDanielse/VirtualPanel/wiki/ArduinoPort-Relay)
 * Miscellaneous
+  * Tips, Tricks and Remarks
   * [Release Notes](https://github.com/JaapDanielse/VirtualPanel/wiki/ReleaseNotes)
   * [About](https://github.com/JaapDanielse/VirtualPanel/wiki/About-VirtualPanel)
