@@ -22,6 +22,6 @@ MEGA2560: `C:\Users\...\AppData\Local\Arduino15\packages\arduino\hardware\megaav
 
 ### MultiPanel Tricks
 When using multiple panels to build an application I often ran into the problem that after the PanelReset something was still sent to the panel from the old panel which of course was handled in the "new" panel. Mostly this was (static) display data. This can easily be avoided by only displaying under the condition we are still in the right panel.<br>
-`if( PanelMode == ONE) OneStaticDisplay();`
+`if( PanelMode == ONE) OneStaticDisplay();`<br>
 _See: [MultiPanel-s Example](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#multipanel-s)_<br>
 
