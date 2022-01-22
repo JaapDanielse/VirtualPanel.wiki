@@ -20,4 +20,35 @@ ESP32: `C:\Users\...\AppData\Local\Arduino15\packages\esp32\hardware\esp32\1.0.4
 SAM (Arduino Due): `C:\Users\...\AppData\Local\Arduino15\packages\arduino\hardware\sam\1.6.12\platform.txt`<br>
 MEGA2560: `C:\Users\...\AppData\Local\Arduino15\packages\arduino\hardware\megaavr\1.8.6\platform.txt`<br>
 
+### MultiPanel Tricks
+When using multiple panels to build an application I often ran into the problem that after the PanelReset something was still sent to the panel from the old panel which of course was handled in the "new" panel. Mostly this was (static) display data. This can easily be avoided by only displaying under the condition we are still in the right panel.
+
+```
+// Actual Callback dispatching to OnePanelCallback() and TwoPanelCallback()
+void PanelCallback(vp_channel event) 
+{ 
+  switch (PanelMode)
+  {
+    case ONE:
+      OnePanelCallback(event); break;
+    case TWO:
+      TwoPanelCallback(event); break;
+    default: break;
+  }
+}
+
+// Panel One Callback
+void OnePanelCallback(vp_channel event)
+{ 
+  switch (event) 
+  {
+    case PanelConnected: InitPanelOne(); break; 
+    case Button_3, SwitchPanel(); break;
+    ...
+    default: break;
+  }
+  if( PanelMode == ONE) OneStaticDisplay();
+}
+```
+
 
