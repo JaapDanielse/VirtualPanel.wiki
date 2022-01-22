@@ -1,4 +1,4 @@
-# Miscellaneous Tips, tricks and Remarks
+# Miscellaneous Tips, Tricks and Remarks
  
 ### Communication Problems
 The ArduinoPort protocol is a very simple protocol with only limited message checking  and a Fire and forget strategy.
