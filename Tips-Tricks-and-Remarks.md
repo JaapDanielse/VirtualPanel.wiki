@@ -2,8 +2,8 @@
  
 ### Communication Problems
 The ArduinoPort protocol is a very simple protocol with only limited message checking  and a Fire and forget strategy.
-This makes it fast and low cost (in time and code) and it works fine in almost all case, but in some cases I have seen it missing out, mostly because of overruns in the Arduino input buffer.
-This often occurs when there is slider data coming from the panel while the Arduino is busy calculating the result of the previous slider value.
+This makes it fast and low cost (in time and code) and it works fine in almost all cases, but on exception I have seen it missing out, mostly because of overruns in the Arduino input buffer.
+This mostly occurs when there is slider data coming from the panel while the Arduino is busy calculating the result of the previous slider value.
 If this happens consider just storing the slider value and using the DynamicDisplay function to time the rendering of results. When the slider no longer moves you can switch the DynamicDisplay off again. An example of this can be found in the Logic Analyzer example/showcase.<br>
 _See: [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel),_
 _[Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)<br>_
@@ -11,7 +11,7 @@ _[Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyz
 ### Compiler Warnings
 When compiling I set the warning level to "All" (IDE File > Preferences > Compiler warnings).
 This will alert you to things that are not really correct and might cause errors that are hard to track.
-The VirtualPannel and ArduinoPort library code including all examples were constructed to build without warnings.
+The VirtualPannel and ArduinoPort library code including all examples were tested to build without warnings.
 
 I had a hard time finding where to set specific switches to control warning levels. Here is an overview:<br>
 AVR (Uno,Nano,Mega): `C:\Program Files (x86)\Arduino\hardware\arduino\avr\platform.txt`<br>
