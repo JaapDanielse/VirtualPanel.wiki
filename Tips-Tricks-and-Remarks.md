@@ -3,7 +3,7 @@
 ### Communication Problems
 The ArduinoPort protocol is a very simple protocol with only limited message checking  and a Fire and forget strategy.
 This makes it fast and low cost (in time and code) and it works fine in almost all cases, but on occasion I have seen it missing out, mostly because of overruns in the Arduino input buffer.
-This mostly occurs when there is slider data coming from the panel while the Arduino is busy calculating the result of the previous slider value.
+This occurs when there is (most likely) slider data coming from the panel while the Arduino is still busy calculating the result of the previous slider value.
 If this happens consider just storing the slider value and using the DynamicDisplay function to time the rendering of results. When the slider no longer moves you can switch the DynamicDisplay off again. An example of this can be found in the Logic Analyzer example/showcase.<br>
 _See: [DynamicDisplay](https://github.com/JaapDanielse/VirtualPanel/wiki/DynamicDisplay-Channel),_
 _[Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)<br>_
