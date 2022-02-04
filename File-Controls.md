@@ -53,7 +53,8 @@ To open a file you can pass a file path, filename or file extension this will be
 
 ### Clear and delete
 There are also options to clear an open file or delete it.
-You don't need to close a file. Opening a new one on the same channel will do this automatically. 
+You don't need to close a file. It is closed automatically when nothing is writen to it.
+Opening a new file on the same channel will also close the old file automatically and open the new one. 
 
 ### OpenFile
 Requests opening a file. There can be four files open at one time.<br>
