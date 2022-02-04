@@ -28,7 +28,7 @@ A new line can be requested immediately hereafter and will again result in a Rea
 See: [Examples Read File Classic (N)](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#readfileclassic-n)<br>
 
 ### Read File using PanelSyncRequest()
-A more convenient (but less reliable) function [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) allows to read files synchronously<br>
+A more convenient (but possibly less reliable) function [PanelSyncRequest()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelSyncRequest()-Function) allows to read files synchronously<br>
 
 ![SyncRequestRead-2](https://user-images.githubusercontent.com/21175753/111342199-81fe7080-867a-11eb-8a8f-56269835c63c.jpg)<br>
 
