@@ -26,7 +26,7 @@ When using multiple panels to build an application I often ran into the problem 
 _See also: [MultiPanel-s Example](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#multipanel-s)_<br>
 
 ### Waiting for the panel to connect
-Sometimes it is necessary to wait for the panel to connect and initialize. 
+Sometimes it is necessary to wait for the panel to connect and initialize.<br>
 The code snippets below show you how to set this up. 
 ```C
 #include "VirtualPanel.h"
