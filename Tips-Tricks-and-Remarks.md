@@ -29,6 +29,7 @@ _See also: [MultiPanel-s Example](https://github.com/JaapDanielse/VirtualPanel/w
 Sometimes it is necessary to wait for the panel to connect and initialize. 
 The code snippets below show you how to set this up. 
 ```C
+#include "VirtualPanel.h"
 bool PanelInit = false; // global panel initialization flag
 
 void setup() {
@@ -37,7 +38,8 @@ void setup() {
   while(!PanelInit) Panel.receive(); // keep receiving till panel initialization completed
 }
 
-void loop(){
+void loop() {
+  Panel.receive(); 
   ...
 }
 
