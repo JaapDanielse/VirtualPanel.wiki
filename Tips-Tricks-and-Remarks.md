@@ -46,7 +46,6 @@ void loop() {
 void PanelCallback(vp_channel event) { 
   switch (event) {
     case PanelConnected: // receive panel connected event
-      Panel.send(ApplicationName,""); 
       ...
       PanelInit = true; // flag panel initialisation finished
       break;
