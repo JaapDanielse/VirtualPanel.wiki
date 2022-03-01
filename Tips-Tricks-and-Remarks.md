@@ -39,7 +39,7 @@ void setup() {
 }
 
 void loop() {
-  Panel.receive(); 
+  Panel.receive(); // the regular receive in the main loop
   ...
 }
 
