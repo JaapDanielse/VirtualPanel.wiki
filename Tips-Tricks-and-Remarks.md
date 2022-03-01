@@ -25,3 +25,33 @@ When using multiple panels to build an application I often ran into the problem 
 `if( PanelMode == ONE) OneStaticDisplay();` (not in eaxmple code)<br>
 _See also: [MultiPanel-s Example](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#multipanel-s)_<br>
 
+### Waiting for the panel to connect
+Sometimes it is necessary to wait for the panel to connect and initialize. 
+The code snippets below show you how to set this up. 
+```
+bool PanelInit = false;
+
+void setup() {
+ Panel.begin();
+  ...
+  while(!PanelInit) Panel.receive();
+}
+
+void loop(){
+  ...
+}
+
+void PanelCallback(vp_channel event) { 
+  switch (event) 
+  {
+    case PanelConnected: // receive panel connected event
+      Panel.send(ApplicationName,""); 
+      ...
+      PanelInit = true;
+      break;
+
+    default: break;
+  }
+}
+```
+
