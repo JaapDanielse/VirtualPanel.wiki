@@ -28,7 +28,7 @@ _See also: [MultiPanel-s Example](https://github.com/JaapDanielse/VirtualPanel/w
 ### Waiting for the panel to connect
 Sometimes it is necessary to wait for the panel to connect and initialize. 
 The code snippets below show you how to set this up. 
-```
+```C
 bool PanelInit = false; // global panel initialization flag
 
 void setup() {
