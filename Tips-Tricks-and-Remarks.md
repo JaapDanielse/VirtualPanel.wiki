@@ -29,12 +29,12 @@ _See also: [MultiPanel-s Example](https://github.com/JaapDanielse/VirtualPanel/w
 Sometimes it is necessary to wait for the panel to connect and initialize. 
 The code snippets below show you how to set this up. 
 ```
-bool PanelInit = false;
+bool PanelInit = false; // global panel initialization flag
 
 void setup() {
  Panel.begin();
   ...
-  while(!PanelInit) Panel.receive();
+  while(!PanelInit) Panel.receive(); // keep receiving till panel initialization completed
 }
 
 void loop(){
@@ -47,7 +47,7 @@ void PanelCallback(vp_channel event) {
     case PanelConnected: // receive panel connected event
       Panel.send(ApplicationName,""); 
       ...
-      PanelInit = true;
+      PanelInit = true; // flag panel initialisation finished
       break;
 
     default: break;
