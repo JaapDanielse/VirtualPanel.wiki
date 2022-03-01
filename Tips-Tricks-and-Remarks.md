@@ -35,7 +35,7 @@ bool PanelInit = false; // global panel initialization flag
 void setup() {
  Panel.begin();
   ...
-  while(!PanelInit) Panel.receive(); // keep receiving till panel initialization completed
+  while(!PanelInit) Panel.receive(); // keep receiving until panel initialization completed
 }
 
 void loop() {
