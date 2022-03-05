@@ -55,3 +55,13 @@ void PanelCallback(vp_channel event) {
 }
 ```
 
+### Code exceptions for specific boards
+I frequently came across differences in code or hardware references for different boards.
+Sometimes it is hard to find the correct define for this.
+I found a library by Matt Fryer that helps you out.
+[Matt Fryer Board identify library](https://github.com/MattFryer/Board_Identify)
+
+
+
+
+
