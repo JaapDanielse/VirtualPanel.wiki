@@ -7,9 +7,12 @@ Color special strings can be used to set colors on PanelColor, Display, Button, 
 | $BLACK|
 | $GRAY|
 | $PURPLE|
+| $DPURPLE***|
 | $PINK|
 | $BROWN|
+| $LBLUE***|
 | $BLUE|
+| $DBLUE***|
 | $GREEN|
 | $YELLOW|
 | $ORANGE|
@@ -18,6 +21,7 @@ Color special strings can be used to set colors on PanelColor, Display, Button, 
 
 ` *` _draw only_<br>
 `**` _Led and Graph Label only_<br>
+`***` _Not panel_<br>
 
 ### See also:
   * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
