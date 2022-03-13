@@ -7,8 +7,8 @@ Recompiling Arduino implementations will compile unchanged._<br>
 * Added $8PX and $16PX to draw really fat lines circles and pixels
 * Quick reference updated.
 
-VirtualPanel V1.5.0 was built with Visual studio 2019 - 16.9.5 / .NET Framework 4.7.2<br>
-Testing of the Arduino code was done using Arduino 1.8.19 IDE<br>
+_VirtualPanel V1.5.0 was built with Visual studio 2019 - 16.9.5 / .NET Framework 4.7.2<br>_
+_Testing of the Arduino code was done using Arduino 1.8.19 IDE<br>_
 
 ### V1.4.0 Release notes (January 2022)
 _Backward compatible_<br>
