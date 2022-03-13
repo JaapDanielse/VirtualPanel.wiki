@@ -9,7 +9,8 @@ Each channel has its own Pen.<br>
 |$4PX| Four pixel line width|
 |$8PX*| Four pixel line width|
 |$16PX*| Four pixel line width|
-'*' Not value
+
+`*` Not value
 
 ### See also
 [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)<br>
