@@ -1,7 +1,17 @@
-### V1.4.0 Release notes (January 2022)
+### V1.5.0 Release notes (March 2022)
 _This version is backward compatible with the previous version:_<br>
 _The executable will operate correctly on earlier Arduino implementations.<br>
 Recompiling Arduino implementations will compile unchanged._<br> 
+
+* Added $LBLUE, $DBLUE and $DPURPLE colors to enable creating a scale. N.B. Not available as panel color.
+* Added $8PX and $16PX to draw really fat lines circles and pixels
+* Quick reference updated.
+
+VirtualPanel V1.5.0 was built with Visual studio 2019 - 16.9.5 / .NET Framework 4.7.2<br>
+Testing of the Arduino code was done using Arduino 1.8.19 IDE<br>
+
+### V1.4.0 Release notes (January 2022)
+_Backward compatible_<br>
 
 * Added ATmega32U4 (Leonardo / Micro / Esplora) support (DTR control). Note: Reset not available.
 * Added S-MultiPanel example to demonstrate panel reset use. 
