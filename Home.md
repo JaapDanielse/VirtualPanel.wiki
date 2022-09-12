@@ -47,7 +47,7 @@ On startup the panel automatically looks for a Virtual Panel enabled Arduino boa
 The panel library has been tested on UNO, NANO, MEGA, MEGA2560, DUE, ESP8266, ESP32 and Micro (Leonardo).
 
 ### See also:
-
+* [Getting Started](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing#getting-started)
 * [Developing](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing)
 * [Quick Reference Guide](https://github.com/JaapDanielse/VirtualPanel/wiki/Quick-Reference-Guide)
 * [About](https://github.com/JaapDanielse/VirtualPanel/wiki/About-VirtualPanel)
