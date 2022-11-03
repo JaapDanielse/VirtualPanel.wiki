@@ -1,5 +1,5 @@
 **Quick Reference Guide** (4 pages with the most important data)
-[VirtualPanel_QuickReference_V1.5.pdf](https://github.com/JaapDanielse/VirtualPanel/files/8483759/VirtualPanel_QuickReference_V1.5.pdf)<br>
+[VirtualPanel_QuickReference_V1.5.pdf](https://github.com/JaapDanielse/VirtualPanel/files/9932929/VirtualPanel_QuickReference_V1.5.pdf)<br>
 **Panel Layout Forms** (to help you design a layout for your panel)
 [PanelLayoutForms.pdf](https://github.com/JaapDanielse/VirtualPanel/files/3169472/PanelLayoutForms.pdf)<br>
 
