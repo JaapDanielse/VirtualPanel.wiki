@@ -72,7 +72,7 @@ Use left- (X1) and right (X2) mouse click to set measure-ment points. Points can
 Opens/closes info screen.<br>
 
 ## FourBit-Sample Generator
-To have a source of signals to experiment with I built a simple SampelGenerator.
+To have a source of signals to experiment with I built a simple Sample Generator.
 It generates a choice of different signals and allows to change the delays between changes
 in effect setting the frequency.
 
