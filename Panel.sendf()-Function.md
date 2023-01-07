@@ -23,9 +23,9 @@ _%[flags][width]specifier_
 |%o| unsigned octal|any|
 |%x| unsigned hex |any|
 |%s| string |char*|
-|%f*| float|float|
+|%f**| float|float|
 
-`*` Not AVR supported. See: _Fstring()
+`**` Not AVR supported. See: _Fstring()
 
 **flags**
 
