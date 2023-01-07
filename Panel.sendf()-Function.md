@@ -22,7 +22,7 @@ _%[flags][width]specifier_
 |%lu| long unsigned decimal | int32
 |%o| unsigned octal|any|
 |%x| unsigned hex |any|
-|%s| string |char[]|
+|%s| string |char*|
 |%f*| float|float|
 
 `*` Not AVR supported. See: _Fstring()
