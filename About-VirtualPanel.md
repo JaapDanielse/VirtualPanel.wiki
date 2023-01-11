@@ -16,7 +16,7 @@ Moreover the layered approach allows more flexible use of the components.
 * First (bottom), the hardware connection (usb)serial which transports the data back and forth between microcontroller and pc.
 * Second, the ArduinoPort message protocol (explained below) which formats a message so it can be checked and decoded on the other side.
 * Third, the VirtualPanel Application on the Windows-side and VirtualPanel Library which implements controls (displays, buttons etc.) and defines the channels connected to these controls.
-* Fourth, the actual application an terms of the thing you want the microcontroller to do and the way it reacts on controls and the configured panel on the Window-side.
+* Fourth, the actual application an terms of the thing you want the microcontroller to do and the way it reacts to controls and the configured panel on the Window-side.
 
 This layering also allows to, for instance, create a specific dedicated panel overwriting the VirtualPanel layer, but still using the ArduinoPort
 or use the ArduinoPort to implement communications between two microcontrollers or use a different connection layer for instance websocket.
