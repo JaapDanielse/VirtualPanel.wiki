@@ -25,14 +25,13 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 ### Example:
 ```C
-Panel.send(OpenFile_1); // Open file using dialog
+Panel.send(OpenFile_1, ""); // Open file using dialog
 
 PanelCallback(vp_channel event) 
 { 
   switch (event)
   {
     case OpenFile_1:
-      // write a file 
       if(Panel.vpr_type == vp_type::vp_long) 
       {
         Panel.send(DeleteFile_1); // clear the file
