@@ -15,10 +15,6 @@ VirtualPanel Windows executable
 * To add to the Start menu right click VirtualPanel.exe and select Pin to Start.
 * VirtualPanel.exe is not code certified. 
 
-See examples at: myDocuments\Arduino\libraries\VirtualPanel\examples
-If you activate the VirtualPanel.exe after compiling and uploading an example sketch, it will connect automatically.
-
-
 V2.0.0 Release notes
 - Supporting SAMD (Arduino 0, - Zero, MKR) and RENESAS (UNOR4) (exclude non available program memory functions same as for SAM (DUE)).
 - Beep is now asynchronous. Panel will not delay during beep.
@@ -46,22 +42,12 @@ V2.0.0 Release notes
 - R-ArduinoPort-Relay sketch adapted to work with combined VP and AP libraries
 - Moved to .NET Framework 4.8
 
-V2.0.0 is NOT backward compatible: the executable will not operate correctly on earlier Arduino compiled implementations.
-Recompiling Arduino and re-uploding existing implementations, however, will work unchanged.
-
-VirtualPanel V2.0.0 was built with Visual studio 2022 - 17.8.3 / .NET Framework 4.8
-Testing of the Arduino code was done using Arduino 2.3.1 IDE
-
-
-
-
-
+_VirtualPanel V2.0.0 was built with Visual studio 2022 - 17.8.3 / .NET Framework 4.8_
+_Testing of the Arduino code was done using Arduino 2.3.1 IDE_
 
 
 ### V1.5.1 Release notes (April 2022)
-_This version is backward compatible with the previous version:_<br>
-_The executable will operate correctly on earlier Arduino implementations.<br>
-Recompiling Arduino implementations will compile unchanged._<br> 
+_Backward compatible_<br>
 
 * Panel.delay() now accepts 0 as value to detect panel activity.
 
