@@ -5,7 +5,7 @@ Functional design: Jaap Daniëlse<br>
 Application design and development: Jaap, Tim and Paul Daniëlse<br>
 Documentation review and electronics advice: Jan Daniëlse<br>
 
-© 2022, J.C. Daniëlse, Published under MIT License<br>
+© 2024, J.C. Daniëlse, Published under MIT License<br>
 
 ## Architecture
 Like all good architecture VirtualPanel is layered. With each layer having it's own responsibility.
