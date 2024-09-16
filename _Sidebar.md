@@ -1,5 +1,5 @@
 * [Home](https://github.com/JaapDanielse/VirtualPanel/wiki)
-* [Developing](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing)
+* [Getting started / Developing](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing)
 * [Quick Reference Guide](https://github.com/JaapDanielse/VirtualPanel/wiki/Quick-Reference-Guide)
 * [Command-line](https://github.com/JaapDanielse/VirtualPanel/wiki/Command-line)
 * [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)
