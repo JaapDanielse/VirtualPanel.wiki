@@ -1,13 +1,19 @@
 # Creating a panel for your experiment
 
 ## Getting started
-The first thing is, of course, setting up the library in your Arduino environment.
-Download the release zip from GitHub and copy the VirtualPanel and ArduinoPort folders into your (My)Documents/Arduino/libraries folder.<br>
-From the same zip copy the VirtualPanelExe folder and copy it to a convenient place. (I always choose the (My)Documents/Arduino folder. Then create a shortcut to the .exe file so it can be easily used.
+Download the VirtualPanel release zip from the latest release on Github:
+(https://github.com/JaapDanielse/VirtualPanel/releases/download/V2.0.0/VirtualPanel_V2.0.0.zip)
+. In the Arduino IDE select: Sketch->Include Library->Add .ZIP Library...
+. Select VirtualPanel.zip from your download location.
+
+_!! WHEN UPDATING an earlier version of VirtualPanel (before Release 2.0.0) _
+_delete both the myDocuments\Arduino\libraries\ArduinoPort and the myDocuments\Arduino\libraries\VirtualPanel directory and their contents._
+
+The VirtualPanel.exe is located in the myDocuments\Arduino\libraries\VirtualPanel\exe directory.
+For convenience you can pin it to start (right mouse) or create a shortcut (drag and drop holding Alt key).
 
 You will find a number of examples in the Arduino/libraries/VirtualPanel/examples. 
-Load the first example (A-Button) See: [Basic Examples, Button](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a) on this, load it into your Arduino and start the panel application. You will find this in the VirtualPanelExe folder you copied earlier. The panel program is called VirtualPanel.exe (the ArduinoPort.dll file must be in this folder too).<br>
-You can start this directly from there or setup a shortcut on a convenient place like your desktop.
+Load the first example (A-Button) See: [Basic Examples, Button](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a) on this, load it into your Arduino and start the VirtualPanel application.  The panel program is called VirtualPanel.exe.<br>
 If all goes well the panel will connect to the Arduino which will setup it's layout.<br>
 
 ## Programming
