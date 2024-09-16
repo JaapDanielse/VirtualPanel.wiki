@@ -10,7 +10,7 @@ _Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualP
 |Type|Description|
 |:---------|:-----------------------|
 |void| On connect event. |
-|true| When connected. (for sync. call)|
+|true| When already connected. (for SyncRequest)|
 
 
 ### Example:
