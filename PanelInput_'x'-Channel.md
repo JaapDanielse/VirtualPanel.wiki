@@ -24,7 +24,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |number**| Sets input initial value. |
 |string| Sets input initial text. |
 
-`  * Volatile is default`<br>
+` * Volatile is default`<br>
 ` ** The sent type is maintained when submitted `<br>
 
 
