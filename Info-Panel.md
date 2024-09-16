@@ -2,7 +2,7 @@ The info panel allows you to add an informational text to the panel from the ske
 This is convenient for data as, for instance, the pin on which to attach an input or output.<br>
 The info panel has a title and a text. The panel's visibility can be controlled via the menu and/or via a Info channel.<br>.
 
-![InfoPanel](https://user-images.githubusercontent.com/21175753/106357378-0af95c80-6306-11eb-8ea6-52cb49032ae8.png)
+![InfoPanel V2 0 0](https://github.com/user-attachments/assets/70215224-b2f3-4106-93b3-4cacb10c17f6)
 
 If a valid url is added in the info text this will be recognized and displayed as a clickable link.<br>
 This way you can link to additional documentation on your sketch.<br> 
