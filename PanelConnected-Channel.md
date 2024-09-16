@@ -14,7 +14,7 @@ _Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualP
 
 
 ### Example:
-
+Normal use in callback routine:<br>
 ```C
 PanelCallback(vp_channel event) { 
   switch (event) {
@@ -26,17 +26,15 @@ PanelCallback(vp_channel event) {
 }
 ```
 
+Use with PanelSyncRequest(): <br>
 ```C
 if(PanelSyncRequest(PanelConnected)) // if panel connected
 {
   ...
 }
 ```
-* the result is true when the PanelConnected message was received. Otherwise false because of timeout.
-
-
-
-
+The result is true when the PanelConnected message was received. Otherwise false because of timeout.<br>
+Do not use this in a while{} waiting for connection! It will prevent the connection.<br>
 
 
 ### See also:
