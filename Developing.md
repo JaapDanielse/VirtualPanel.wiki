@@ -1,16 +1,19 @@
 # Creating a panel for your experiment
 
 ## Getting started
+###Install
 * Download the VirtualPanel release zip from the latest release: [VirtualPanel_V2.0.0.zip](https://github.com/JaapDanielse/VirtualPanel/releases/download/V2.0.0/VirtualPanel_V2.0.0.zip)
 * In the Arduino IDE select: Sketch->Include Library->Add .ZIP Library...
 * Select VirtualPanel.zip from your download location.
 
-_!! WHEN UPDATING an earlier version of VirtualPanel (before Release 2.0.0) _
-_delete both the myDocuments\Arduino\libraries\ArduinoPort and the myDocuments\Arduino\libraries\VirtualPanel directory and their contents._
+_WHEN UPDATING AND EARLIER VERSION (before Release 2.0.0)_ <br>
+_In myDocuments\Arduino\libraries\ delete both the ArduinoPort and the VirtualPanel directory and their contents._
 
+### VirtualPanel exe
 The VirtualPanel.exe is located in the myDocuments\Arduino\libraries\VirtualPanel\exe directory.
 For convenience you can pin it to start (right mouse) or create a shortcut (drag and drop holding Alt key).
 
+###examples
 You will find a number of examples in the Arduino/libraries/VirtualPanel/examples. 
 Load the first example (A-Button) See: [Basic Examples, Button](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a) on this, load it into your Arduino and start the VirtualPanel application.  The panel program is called VirtualPanel.exe.<br>
 If all goes well the panel will connect to the Arduino which will setup it's layout.<br>
