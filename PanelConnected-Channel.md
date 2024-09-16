@@ -26,6 +26,19 @@ PanelCallback(vp_channel event) {
 }
 ```
 
+```C
+if(PanelSyncRequest(PanelConnected)) // if panel connected
+{
+  ...
+}
+```
+* the result is true when the PanelConnected message was received. Otherwise false because of timeout.
+
+
+
+
+
+
 ### See also:
 
 [PanelCallback()](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelCallback()-Function)<br>
