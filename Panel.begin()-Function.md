@@ -15,7 +15,7 @@ void setup() {
   Panel.begin(); // Initialize the panel communications
 }
 ```
-Alternative speed (in combination with [Command-line](https://github.com/JaapDanielse/VirtualPanel/wiki/Command-line)<br>
+Alternative speed (in combination with [Command-line](https://github.com/JaapDanielse/VirtualPanel/wiki/Command-line))<br>
 ```C
 void setup() {
   Panel.begin(9600); // Initialize the panel communications
