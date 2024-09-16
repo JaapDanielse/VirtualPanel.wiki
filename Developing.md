@@ -6,7 +6,7 @@
 * In the Arduino IDE select: Sketch->Include Library->Add .ZIP Library...
 * Select VirtualPanel.zip from your download location.
 
-_WHEN UPDATING AND EARLIER VERSION (before Release 2.0.0)_ <br>
+_WHEN UPDATING AN EARLIER VERSION (before Release 2.0.0)_ <br>
 In **myDocuments\Arduino\libraries** delete both the ArduinoPort and the VirtualPanel directory and their contents.<br>
 
 ### VirtualPanel exe
