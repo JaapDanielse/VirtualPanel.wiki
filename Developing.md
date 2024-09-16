@@ -1,7 +1,7 @@
 # Creating a panel for your experiment
 
 ## Getting started
-Download the VirtualPanel release zip from the latest release: https://github.com/JaapDanielse/VirtualPanel/releases/download/V2.0.0/VirtualPanel_V2.0.0.zip
+Download the VirtualPanel release zip from the latest release: [VirtualPanel_V2.0.0.zip](https://github.com/JaapDanielse/VirtualPanel/releases/download/V2.0.0/VirtualPanel_V2.0.0.zip)
 . In the Arduino IDE select: Sketch->Include Library->Add .ZIP Library...
 . Select VirtualPanel.zip from your download location.
 
