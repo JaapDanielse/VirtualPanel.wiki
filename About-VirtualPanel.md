@@ -46,6 +46,8 @@ A message is written in ascii text data using Ascii-Hex to encode values.<br>
 Each message starts with two hex characters defining the channel followed by on hex character indicating the datatype.<br>
 Then a variable section depending on the datatype and closed off with a CR (carriage return) character.
 
+![protocol](https://github.com/user-attachments/assets/47595fcc-6c5a-4ae7-88f0-950494eba065)
+
 ![Protocol](https://user-images.githubusercontent.com/21175753/139574307-2ce6c29f-1973-4174-bdec-788a0597f85a.jpg)<br>
 
 _examples:_
