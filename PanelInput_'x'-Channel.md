@@ -20,11 +20,11 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets button non-volatile (true) or volatile (false*). |
+|bool| `true` sets button non-volatile*, `false` hides input. |
 |number**| Sets input initial value. |
 |string| Sets input initial text. |
 
-`  * Default`<br>
+`  * Volatile is default`<br>
 ` ** The sent type is maintained when submitted `<br>
 
 
