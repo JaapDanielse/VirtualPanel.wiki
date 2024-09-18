@@ -53,7 +53,7 @@ _examples:_
 |message|channel|datatype|content|
 |:----|:----|:----|:----|
 |010◁|channel 1|void||
-|021Hello◁|channel 2|string|“Hello”|
+|02105Hello◁|channel 2|string|“Hello”|
 |022FF◁|channel 2|byte|255|
 |033FFF0◁|channel 3|int|-16|
 
