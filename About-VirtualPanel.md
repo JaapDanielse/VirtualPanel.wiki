@@ -66,7 +66,7 @@ For testing I created a multi-panel sketch allowing me to test all functionality
 To test on I use a collection of different boards. I don't have all there is available, but I think the mainstream boards and usb-chips are covered.
 I found there are quite a bit of differences that somehow must be taken care of in the code.
 
-![VP TestSet V2 0](https://github.com/user-attachments/assets/29273fff-15f5-4927-bb3e-27583cd58905)
+![ArduinoTestSet V2 0](https://github.com/user-attachments/assets/c49398fb-3f94-4753-a050-4af56496797a)
 
 In addition all examples (save the explicit architecture ones and the F-Macro on Due) have been tested on all boards.<br>
 If you have additional boards and can assert the usability of VP please let me know (and if you run into problems too of course).
