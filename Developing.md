@@ -16,6 +16,7 @@ For convenience you can pin it to start (right mouse) or create a shortcut (drag
 ### examples
 You will find a number of examples in the **myDocuments\Arduino\libraries\VirtualPanel\examples**.<br>
 Load the first example (A-Button) See: [Basic Examples, Button](https://github.com/JaapDanielse/VirtualPanel/wiki/Basic-Examples#button-a) on this, load it into your Arduino and start the VirtualPanel application.<br>
+Don't forget to close the IDE's serial monitor!<br>
 If all goes well the panel will connect to the Arduino which will setup it's layout.<br>
 
 ## Programming
