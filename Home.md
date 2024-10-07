@@ -1,6 +1,6 @@
 ![VirtualPanelBanner](https://user-images.githubusercontent.com/21175753/57934315-c0307a80-78bf-11e9-8036-76c70648bdcb.png)
 
-**Current Release: _VirtualPanel V2.0.0 (September 2024)_** _See: [ReleaseNotes](https://github.com/JaapDanielse/VirtualPanel/wiki/ReleaseNotes)_<br>
+**Current Release: _VirtualPanel V2.0.1 (October 2024)_** _See: [ReleaseNotes](https://github.com/JaapDanielse/VirtualPanel/wiki/ReleaseNotes)_<br>
 
 [Getting Started](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing#getting-started)<br>
 
