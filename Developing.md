@@ -2,7 +2,7 @@
 
 ## Getting started
 ### Install
-* Download the VirtualPanel release zip from the latest release: [VirtualPanel_V2.0.1.zip](https://github.com/JaapDanielse/VirtualPanel/releases/download/V2.0.0/VirtualPanel_V2.0.1.zip)
+* Download the VirtualPanel release zip from the latest release: [VirtualPanel_V2.0.1.zip](https://github.com/JaapDanielse/VirtualPanel/releases/download/V2.0.1/VirtualPanel_V2.0.1.zip)
 * In the Arduino IDE select: Sketch->Include Library->Add .ZIP Library...
 * Select VirtualPanel.zip from your download location.
 
