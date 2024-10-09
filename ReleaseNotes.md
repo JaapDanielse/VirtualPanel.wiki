@@ -1,3 +1,16 @@
+### VirtualPanel Release 2.0.1 (October 2024)
+_This version is backward compatible with the previous version:_<br>
+_The executable will NOT operate correctly on Arduino implementations before V2.0.0. Recompiling is then necessary.<br>
+Recompiling previous Arduino implementations will compile without problem._<br> 
+
+
+V2.0.1 Release notes
+
+- Corrected grey background on button_13 to light color.
+
+VirtualPanel V2.0.1 was built with Visual studio 2022 - 17.8.3 / .NET Framework 4.8
+Testing of the Arduino code was done using Arduino 2.3.1 IDE
+
 ### VirtualPanel Release 2.0.0 (September 2024)
 _This version is NOT backward compatible with the previous version:_<br>
 _The executable will NOT operate correctly on earlier Arduino implementations. Recompiling is nessecary.<br>
