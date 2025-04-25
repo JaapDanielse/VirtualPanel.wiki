@@ -9,7 +9,6 @@ Color special strings can be used to set colors on PanelColor, Display, Button, 
 | $PURPLE|
 | $DPURPLE***|
 | $PINK|
-| $BROWN|
 | $LBLUE***|
 | $BLUE|
 | $DBLUE***|
@@ -17,6 +16,7 @@ Color special strings can be used to set colors on PanelColor, Display, Button, 
 | $YELLOW|
 | $ORANGE|
 | $RED|
+| $BROWN|
 | $WHITE|
 
 ` *` _draw only_<br>
