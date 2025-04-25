@@ -1,23 +1,25 @@
 Color special strings can be used to set colors on PanelColor, Display, Button, Led, GraphButton, GraphText, ,GraphPen, GraphValue and GraphLabel <br>
 
-|Color name|
-|:----------|
-| $DEL(ETE)*|
-| $OFF**|
-| $BLACK|
-| $GRAY|
-| $PURPLE|
-| $DPURPLE***|
-| $PINK|
-| $LBLUE***|
-| $BLUE|
-| $DBLUE***|
-| $GREEN|
-| $YELLOW|
-| $ORANGE|
-| $RED|
-| $BROWN|
-| $WHITE|
+$\color{#f00}{\textsf{█}}$
+
+|Color name|Color|
+|:----------|:-----:|
+| $DEL(ETE)*|$\color{#000}{\textsf{█}}$|
+| $OFF**|$\color{#000}{\textsf{█}}$|
+| $BLACK|$\color{#000}{\textsf{█}}$|
+| $GRAY|$\color{#999}{\textsf{█}}$|
+| $PURPLE|$\color{#909}{\textsf{█}}$|
+| $DPURPLE***|$\color{#707}{\textsf{█}}$|
+| $PINK|$\color{#f0f}{\textsf{█}}$|
+| $LBLUE***|$\color{#99f}{\textsf{█}}$|
+| $BLUE|$\color{#00f}{\textsf{█}}$|
+| $DBLUE***|$\color{#007}{\textsf{█}}$|
+| $GREEN|$\color{#0f0}{\textsf{█}}$|
+| $YELLOW|$\color{#fc0}{\textsf{█}}$|
+| $ORANGE|$\color{#fa0}{\textsf{█}}$|
+| $RED|$\color{#f00}{\textsf{█}}$|
+| $BROWN|$\color{#a70}{\textsf{█}}$|
+| $WHITE|$\color{#000}{\textsf{█}}$|
 
 ` *` _draw only_<br>
 `**` _Led and Graph Label only_<br>
