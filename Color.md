@@ -1,7 +1,5 @@
 Color special strings can be used to set colors on PanelColor, Display, Button, Led, GraphButton, GraphText, ,GraphPen, GraphValue and GraphLabel <br>
 
-$\color{#f00}{\textsf{█}}$
-
 |Color name|Color|
 |:----------|:-----:|
 | $DEL(ETE)*|$\color{#000}{\textsf{█}}$|
