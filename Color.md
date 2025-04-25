@@ -1,5 +1,7 @@
 Color special strings can be used to set colors on PanelColor, Display, Button, Led, GraphButton, GraphText, ,GraphPen, GraphValue and GraphLabel <br>
 
+<a style="background-color:#ff0000;">TEXT</a> <br>
+
 |Color name|
 |:----------|
 | $DEL(ETE)*|
