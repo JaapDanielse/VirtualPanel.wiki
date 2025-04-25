@@ -2,7 +2,7 @@ Color special strings can be used to set colors on PanelColor, Display, Button, 
 
 |Color name| color |
 |:----------|:---|
-| $DEL(ETE)*|<div style="background-color:Orange;">&nbsp;&nbsp;</div>|
+| $DEL(ETE)*|<div style="background-color:Red;">&nbsp;&nbsp;</div>|
 | $OFF**|
 | $BLACK|
 | $GRAY|
