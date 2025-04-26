@@ -17,7 +17,7 @@ Color special strings can be used to set colors on PanelColor, Display, Button, 
 | $ORANGE|$\color{#fa0}{\textsf{█}}$|
 | $RED|$\color{#f00}{\textsf{█}}$|
 | $BROWN|$\color{#a70}{\textsf{█}}$|
-| $WHITE|$\color{#000}{\textsf{█}}$|
+| $WHITE|$\color{#fff}{\textsf{█}}$|
 
 ` *` _draw only_<br>
 `**` _Led and Graph Label only_<br>
