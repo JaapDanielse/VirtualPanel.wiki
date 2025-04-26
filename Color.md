@@ -9,9 +9,9 @@ Color special strings can be used to set colors on PanelColor, Display, Button, 
 | $PURPLE|$\color{#909}{\textsf{█}}$|
 | $DPURPLE***|$\color{#707}{\textsf{█}}$|
 | $PINK|$\color{#f0f}{\textsf{█}}$|
-| $LBLUE***|$\color{#8af}{\textsf{█}}$|
-| $BLUE|$\color{#22f}{\textsf{█}}$|
-| $DBLUE***|$\color{#007}{\textsf{█}}$|
+| $LBLUE***|$\color{#8cf}{\textsf{█}}$|
+| $BLUE|$\color{#55f}{\textsf{█}}$|
+| $DBLUE***|$\color{#009}{\textsf{█}}$|
 | $GREEN|$\color{#0c0}{\textsf{█}}$|
 | $YELLOW|$\color{#fc0}{\textsf{█}}$|
 | $ORANGE|$\color{#fa0}{\textsf{█}}$|
