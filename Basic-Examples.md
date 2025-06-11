@@ -238,7 +238,7 @@ Each example has it's own wiki page:<br>
 * [Logic Analyzer](https://github.com/JaapDanielse/VirtualPanel/wiki/Logic-Analyzer-Example)
 * [4 Channel Voltmeter](https://github.com/JaapDanielse/VirtualPanel/wiki/4-Channel-Voltmeter-Example)
 
-_These examples compile and load for Arduino Micro/Leonardo but dont work._
+_These examples compile and load for Arduino Micro/Leonardo but don't work._
 
 ***
 
