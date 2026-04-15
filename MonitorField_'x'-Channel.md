@@ -1,7 +1,7 @@
 **The MonitorFields (5) proivide a place to display additional information**<br>
 The Fields can be made visible by sending data to them and set invisible by sending a bool false.
 
-_Reserved to the [Graph Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
+_Reserved to the [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)_
 
 ### Channel data:
 
